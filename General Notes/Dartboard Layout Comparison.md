@@ -34,7 +34,7 @@ The spokes show how many points each pair of neighbors adds to the pro-weighted 
 | Pro finishing chance | Higher | 78.2% | 78.2% | 78.2% |
 | Club player finishing chance | Higher | **29.7%** | 29.4% | 29.4% |
 
-The new board is best or tied for best on 6 of 9. The comparison favors it, because it was searched for using several of these scores. Matt was working to his own rules, including some not scored here.
+The new board is best or tied for best on 6 of 9. The comparison favors it, because it was searched for using several of these scores (see [[Overfitting and Occam's Razor]]). Matt was working to his own rules, including some not scored here.
 
 ## Checkout routes
 
@@ -60,7 +60,7 @@ It has the highest pro-weighted score of any layout that meets all of these rule
 
 ## Method and assumptions
 
-- Near misses are weighted by where pros aim: triple 20 68.3%, triple 19 16.1%, all doubles 9.7%, triple 18 4.5%, triple 17 1.4%.
+- Near misses are weighted by where pros aim (a [[Expected Value|weighted average]]): triple 20 68.3%, triple 19 16.1%, all doubles 9.7%, triple 18 4.5%, triple 17 1.4%.
 - The doubles share includes the bullseye and is split evenly across the 20 doubles, because the source gives only one total.
 - Diagonal misses count half as much as sideways ones.
 - Checkout scores use the ten most common pro finishes, about half of all legs: 40, 20, 32, 16, 36, 8, 24, 60, 10 and 25.

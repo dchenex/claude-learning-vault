@@ -4,6 +4,8 @@ updated: 2026-12-26
 ---
 # Keyboards: 2022 Layouts
 
+Back to [[Keyboards - Overview]].
+
 Old layouts from March 2022, kept for reference. The current one is in [[Kyria - Overview]].
 
 ## Kyria

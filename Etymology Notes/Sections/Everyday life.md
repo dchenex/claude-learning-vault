@@ -1,3 +1,7 @@
+---
+tags: [etymology, acronyms]
+updated: 2026-12-26
+---
 # Everyday life
 
 Invitations, packages and sprained ankles.

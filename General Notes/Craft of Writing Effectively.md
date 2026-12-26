@@ -1,3 +1,7 @@
+---
+tags: [writing]
+updated: 2026-12-26
+---
 # Craft of Writing Effectively
 
 Notes from [this lecture](https://www.youtube.com/watch?v=vtIzMaLkCaM).

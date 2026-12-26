@@ -1,3 +1,7 @@
+---
+tags: [etymology, acronyms]
+updated: 2026-12-26
+---
 # Getting connected
 
 Plugs, chips and calls.
@@ -12,5 +16,7 @@ Plugs, chips and calls.
 | URL | Uniform Resource Locator | A web address |
 | USB | Universal Serial Bus | One plug meant to replace many different ones |
 | VoIP | Voice over Internet Protocol | Phone calls that travel over the internet |
+
+Related: [[Computation]] (QR codes, encryption)
 
 Back to [[Acronyms]]

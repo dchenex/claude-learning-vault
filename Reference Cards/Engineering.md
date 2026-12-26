@@ -2,6 +2,7 @@
 tags: [reference-card, engineering, physics]
 card: 1
 side: back
+updated: 2026-12-26
 ---
 
 # Engineering
@@ -19,6 +20,8 @@ Card 1, back. Front: [[Physics and Math]]. All cards: [[Reference Cards]].
 | Thin-wall hoop stress | $\sigma = pr/t$ | $p$ pressure, $r$ radius, $t$ wall thickness |
 | Thin-wall axial stress | $\sigma = pr/2t$ | as above |
 | Cantilever tip deflection | $\delta = PL^3/3EI$ | $P$ tip load, $L$ length |
+
+For a worked cantilever measurement, see [[Error Propagation]].
 
 Von Mises stress (plane stress):
 
@@ -61,6 +64,8 @@ $$i\hbar\frac{\partial\psi}{\partial t} = -\frac{\hbar^2}{2m}\nabla^2\psi + V\ps
 | 1st, energy | $dU = \delta Q - \delta W$ |
 | 2nd, isolated system | $\Delta S \ge 0$ |
 | 3rd, absolute zero | $S \to 0$ as $T \to 0$ |
+
+For how this $S$ relates to information, see [[Entropy]].
 
 ## Earth and space
 

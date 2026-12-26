@@ -4,6 +4,8 @@ updated: 2026-12-26
 ---
 # Keyboards: Sizes and Ergonomics
 
+Back to [[Keyboards - Overview]].
+
 ## Sizes
 
 ![[kb-size-guide.png|400]]
@@ -32,7 +34,7 @@ Regional variants (ANSI, ISO and others):
 
 ## Split
 
-Each half sits at shoulder width and can be angled ("splayed") to match your hands. This fixes the most common problem with standard keyboards, ulnar deviation.
+Each half sits at shoulder width and can be angled ("splayed") to match your hands. This fixes the most common problem with standard keyboards, ulnar deviation. My current split board is in [[Kyria - Overview]].
 
 ![[kb-split.png|500]]
 

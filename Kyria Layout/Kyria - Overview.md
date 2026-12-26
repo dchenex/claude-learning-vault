@@ -10,7 +10,7 @@ My everyday split keyboard. This note covers the board and the ideas behind the 
 - [[Kyria - Layers]]: what every key does
 - [[Kyria - Combos]]: symbols, brackets and shortcuts typed by pressing two keys together
 
-The version for my next keyboard is in [[Orca - Overview]].
+The version for my next keyboard is in [[Orca - Overview]]. General keyboard notes are in [[Keyboards - Overview]].
 
 ![[kyria-qwerty.png]]
 

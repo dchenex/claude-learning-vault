@@ -2,6 +2,7 @@
 tags: [reference-card, music, acoustics]
 card: 4
 side: front
+updated: 2026-12-26
 ---
 
 # Music

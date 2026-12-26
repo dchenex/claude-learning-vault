@@ -1,3 +1,7 @@
+---
+tags: [etymology, acronyms]
+updated: 2026-12-26
+---
 # At the doctor
 
 Scans, scores and tiny patients.

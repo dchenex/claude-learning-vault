@@ -1,3 +1,7 @@
+---
+tags: [etymology, acronyms]
+updated: 2026-12-26
+---
 # Files and code
 
 What computers are made to understand.
@@ -12,5 +16,7 @@ What computers are made to understand.
 | JPEG | Joint Photographic Experts Group | The photo format is named after the committee that made it |
 | NFT | Non-Fungible Token | "Non-fungible" means it can't be swapped like for like |
 | RAID | Redundant Array of Inexpensive Disks | Many drives acting as one, so most setups survive a dead one; the I was later changed to "Independent" |
+
+Related: [[Computation]] (computing timeline)
 
 Back to [[Acronyms]]

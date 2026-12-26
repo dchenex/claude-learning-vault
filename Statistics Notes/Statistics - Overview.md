@@ -18,7 +18,6 @@ Notes on the statistics ideas that already turn up in my reference cards, my oth
 
 - [[Linear Regression]]: fit a line and judge the fit
 - [[Error Propagation]]: how measurement uncertainty carries into a result
-- [[Hypothesis Testing]]: is the difference real, or luck?
 - [[Empirical Bayes]]: pull noisy averages toward the group
 - [[Overfitting and Occam's Razor]]: why the simplest good model wins
 
@@ -38,4 +37,4 @@ Notes on the statistics ideas that already turn up in my reference cards, my oth
 | [Spotispy 2025](https://docs.google.com/spreadsheets/d/1XAmPCP-b8EU_WXSzMYics9-zo_10SNrzRYC5wKjSQeI/edit) | entropy, correlation, comparing tempos, 80-20 check |
 | [GTML Season 2](https://drive.google.com/file/d/1tHUbzanC8e5uE5P3aueYbLVccmWGkLhV/view) | ranking players fairly with empirical Bayes, 80-20 check |
 | [Texas Hold 'Em](https://docs.google.com/spreadsheets/d/1EPiwLm43jWfvLCO1xtxkTZ6kx4cUBcgfd2bdn3FGjbU/edit) | pot odds, as expected value |
-| [ME 435L Lab 1](https://docs.google.com/document/d/1e8K_BSzGUMxSF-Twk8QgtTXCf6yCl3hIpGLWEHWyYV0/edit) | line fitting, R², uncertainty |
+| ME 435L Lab 1 | line fitting, R², uncertainty |

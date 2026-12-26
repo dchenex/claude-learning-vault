@@ -10,7 +10,7 @@ Occam's razor, "fewest assumptions wins", is the everyday version. In statistics
 
 ## Worked example: one bar, five curves
 
-The steel readings from [ME 435L Lab 1](https://docs.google.com/document/d/1e8K_BSzGUMxSF-Twk8QgtTXCf6yCl3hIpGLWEHWyYV0/edit), 11 weights from 0 to 1 lb, fitted with more and more complicated curves. The test error comes from hiding each point in turn and predicting it from the other ten.
+The steel readings from ME 435L Lab 1, 11 weights from 0 to 1 lb, fitted with more and more complicated curves. The test error comes from hiding each point in turn and predicting it from the other ten.
 
 | Curve | $R^2$ | Typical error on a hidden point, inches | Predicted bend at 1.2 lb, inches |
 |---|---|---|---|
@@ -47,4 +47,4 @@ If you try thousands of options and keep the one with the best score, that score
 
 - [[Philosophy]] card, under razors
 
-Related: [[Linear Regression]], [[Hypothesis Testing]]. Part of [[Statistics - Overview]].
+Related: [[Linear Regression]]. Part of [[Statistics - Overview]].

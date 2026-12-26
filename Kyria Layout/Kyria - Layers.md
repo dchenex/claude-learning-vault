@@ -41,7 +41,7 @@ PrtSc and Play sit at the two knob positions.
 
 ![[kyria-gallium.png]]
 
-GalliumV2 is an alternative letter arrangement. Only the letters and `;` move.
+GalliumV2 is an alternative letter arrangement. Only the letters and `;` move. Other arrangements are compared in [[Keyboards - Alpha Layouts]].
 
 ```
 ·  B  L  D  C  V                   J  F  O  U  ;  ·

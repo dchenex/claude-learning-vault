@@ -2,6 +2,7 @@
 tags: [reference-card, computing, logic]
 card: 4
 side: back
+updated: 2026-12-26
 ---
 
 # Computation

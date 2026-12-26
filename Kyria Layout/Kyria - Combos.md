@@ -36,7 +36,7 @@ Each row of the keyboard has its own bracket type. The left pair opens, the righ
 | Bottom | M + , = `{` | , + . = `}` | M + . = `{}` |
 
 > [!bug] `,` + `.` is assigned twice
-> The keymap gives this pair both `}` and `<>` (with the cursor inside). Only one can work. On the Orca it is just `}`.
+> The keymap gives this pair both `}` and `<>` (with the cursor inside). Only one can work. On the Orca it is just `}`. See [[Orca - Combos]].
 
 ## Editing: mostly the left bottom row
 
