@@ -5,167 +5,171 @@ Part of [[Word origins]].
 
 # Language families
 
-Each language with its word for “three” and the script it uses. Nobody has proved that the separate families share an ancestor.
+![[language-map.png]]
+
+Colored by the family of the most widely spoken home language today.
+
+Each language with how many people in the world speak it, as a first or second language, and the script it uses. The counts are rounded estimates from different years. \*Native speakers only, because no count of second-language speakers turned up. Nobody has proved that the separate families share an ancestor.
 
 ## Indo-European
 
-About 3.2 billion speakers. English is on the Germanic branch.
+About 3.2 billion native speakers. English is on the Germanic branch.
 
 - **Germanic**
-	- English: three, Latin
-	- Dutch: drie, Latin
-	- German: drei, Latin
-	- Danish: tre, Latin
-	- Norwegian: tre, Latin
-	- Swedish: tre, Latin
-	- Icelandic: þrír, Latin
-- **Romance, from Latin**
-	- French: trois, Latin
-	- Spanish: tres, Latin
-	- Portuguese: três, Latin
-	- Italian: tre, Latin
-	- Romanian: trei, Latin
-- **Celtic**
-	- Irish: trí, Latin
-	- Welsh: tri, Latin
-- **Greek**
-	- Greek: τρία (tría), Greek
-- **Albanian**
-	- Albanian: tre, Latin
-- **Armenian**
-	- Armenian: երեք (yerek), Armenian
-- **Baltic**
-	- Lithuanian: trys, Latin
-- **Slavic**
-	- Russian: три (tri), Cyrillic
-	- Ukrainian: три (try), Cyrillic
-	- Bulgarian: три (tri), Cyrillic
-	- Polish: trzy, Latin
-	- Czech: tři, Latin
-	- Serbo-Croatian: три (tri), Cyrillic and Latin
-- **Iranian**
-	- Persian: سه (se), Arabic
-	- Kurdish: sê, Latin and Arabic
+	- English: 1.5 billion, Latin
+	- German: 133 million, Latin
+	- Dutch: 30 million, Latin
+	- Swedish: 13 million, Latin
+	- Danish: 5.5 million\*, Latin
+	- Norwegian: 4.3 million\*, Latin
+	- Icelandic: 390,000\*, Latin
 - **Indo-Aryan**
-	- Hindi: तीन (tīn), Devanagari
-	- Urdu: تین (tīn), Arabic
-	- Punjabi: ਤਿੰਨ (tinn), Gurmukhi and Arabic
-	- Bengali: তিন (tin), Bengali
-	- Marathi: तीन (tīn), Devanagari
-
-## Afro-Asiatic
-
-About 500 million speakers.
-
-- **Semitic**
-	- Arabic: ثلاثة (thalātha), Arabic
-	- Hebrew: שלוש (shalosh), Hebrew
-	- Amharic: ሦስት (sost), Ethiopic
-- **Cushitic**
-	- Somali: saddex, Latin
-- **Chadic**
-	- Hausa: uku, Latin
-
-## Niger-Congo
-
-About 500 million speakers.
-
-- **Bantu**
-	- Swahili: tatu, Latin
-	- Zulu: thathu, Latin
-- **West Africa**
-	- Yoruba: ẹ̀ta, Latin
-	- Igbo: atọ, Latin
+	- Hindi: 611 million, Devanagari
+	- Bengali: 274 million, Bengali
+	- Urdu: 246 million, Arabic
+	- Punjabi: 156 million\*, Gurmukhi and Arabic
+	- Marathi: 99 million, Devanagari
+- **Romance, from Latin**
+	- Spanish: 561 million, Latin
+	- French: 334 million, Latin
+	- Portuguese: 269 million, Latin
+	- Italian: 66 million, Latin
+	- Romanian: 22 million\*, Latin
+- **Slavic**
+	- Russian: 210 million, Cyrillic
+	- Polish: 43 million, Latin
+	- Ukrainian: 39 million, Cyrillic
+	- Serbo-Croatian: 17 million\*, Cyrillic and Latin
+	- Czech: 12 million, Latin
+	- Bulgarian: 7.9 million, Cyrillic
+- **Iranian**
+	- Persian: 127 million, Arabic
+	- Kurdish: 29 million\*, Latin and Arabic
+- **Greek**
+	- Greek: 13.5 million\*, Greek
+- **Albanian**
+	- Albanian: 7.5 million\*, Latin
+- **Armenian**
+	- Armenian: 5.3 million\*, Armenian
+- **Baltic**
+	- Lithuanian: 4 million\*, Latin
+- **Celtic**
+	- Irish: 2.1 million, Latin
+	- Welsh: 650,000, Latin
 
 ## Sino-Tibetan
 
-About 1.4 billion speakers.
+About 1.4 billion native speakers.
 
 - **Chinese**
-	- Mandarin: 三 (sān), Chinese characters
-	- Cantonese: 三 (saam), Chinese characters
+	- Mandarin: 1.2 billion, Chinese characters
+	- Cantonese: 86 million, Chinese characters
 - **Tibeto-Burman**
-	- Burmese: သုံး (thone), Burmese
-	- Tibetan: གསུམ (sum), Tibetan
+	- Burmese: 43 million, Burmese
+	- Tibetan: 6 million\*, Tibetan
+
+## Afro-Asiatic
+
+More than 500 million native speakers.
+
+- **Semitic**
+	- Arabic: 480 million, Arabic
+	- Amharic: 78 million, Ethiopic
+	- Hebrew: 9 million, Hebrew
+- **Chadic**
+	- Hausa: 94 million, Latin
+- **Cushitic**
+	- Somali: 24 million\*, Latin
 
 ## Austronesian
 
-About 325 million speakers, from Madagascar to Hawaii.
+About 325 million native speakers, from Madagascar to Hawaii.
 
-- **Philippines**
-	- Tagalog: tatlo, Latin
 - **Indonesia**
-	- Indonesian: tiga, Latin
-	- Javanese: telu, Latin and Javanese
+	- Indonesian: 255 million, Latin
+	- Javanese: 69 million\*, Latin and Javanese
+- **Philippines**
+	- Tagalog: 87 million, Latin
 - **Madagascar**
-	- Malagasy: telo, Latin
+	- Malagasy: 25 million\*, Latin
 - **Polynesia**
-	- Māori: toru, Latin
-	- Hawaiian: kolu, Latin
-
-## Turkic
-
-About 180 million speakers.
-
-- Turkish: üç, Latin
-- Azerbaijani: üç, Latin
-- Uzbek: uch, Latin
-
-## Dravidian
-
-About 250 million speakers.
-
-- Tamil: மூன்று (mūṉṟu), Tamil
-- Malayalam: മൂന്ന് (mūnnu), Malayalam
-- Kannada: ಮೂರು (mūru), Kannada
-- Telugu: మూడు (mūḍu), Telugu
-
-## Uralic
-
-About 21 million speakers.
-
-- Finnish: kolme, Latin
-- Estonian: kolm, Latin
-- Hungarian: három, Latin
-
-## Austroasiatic
-
-About 115 million speakers.
-
-- Vietnamese: ba, Latin
-- Khmer: បី (bei), Khmer
-
-## Kra-Dai
-
-About 80 million speakers. Its “three” is thought to be borrowed from Chinese.
-
-- Thai: สาม (sǎam), Thai
-- Lao: ສາມ (sǎam), Lao
+	- Māori: 190,000, Latin
+	- Hawaiian: 24,000, Latin
 
 ## Families of one or a few
 
 Five separate families, or none at all.
 
 - **Japonic**
-	- Japanese: 三つ (mittsu), Kanji and kana
+	- Japanese: 126 million, Kanji and kana
 - **Koreanic**
-	- Korean: 셋 (set), Hangul
+	- Korean: 82 million, Hangul
 - **Mongolic**
-	- Mongolian: гурав (gurav), Cyrillic and Mongolian
+	- Mongolian: 5 million\*, Cyrillic and Mongolian
 - **Kartvelian**
-	- Georgian: სამი (sami), Georgian
+	- Georgian: 3.9 million, Georgian
 - **No known relatives**
-	- Basque: hiru, Latin
+	- Basque: 806,000, Latin
+
+## Austroasiatic
+
+About 115 million native speakers.
+
+- Vietnamese: 97 million, Latin
+- Khmer: 21 million, Khmer
+
+## Dravidian
+
+About 250 million native speakers.
+
+- Telugu: 96 million, Telugu
+- Tamil: 86 million, Tamil
+- Kannada: 59 million, Kannada
+- Malayalam: 38 million, Malayalam
+
+## Niger-Congo
+
+About 500 million native speakers.
+
+- **Bantu**
+	- Swahili: 95 million, Latin
+	- Zulu: 28 million, Latin
+- **West Africa**
+	- Yoruba: 53 million, Latin
+	- Igbo: 34 million\*, Latin
+
+## Turkic
+
+About 180 million native speakers.
+
+- Turkish: 94 million, Latin
+- Uzbek: 36 million\*, Latin
+- Azerbaijani: 24 million\*, Latin
+
+## Kra-Dai
+
+About 80 million native speakers.
+
+- Thai: 71 million, Thai
+- Lao: 4.5 million, Lao
+
+## Uralic
+
+About 21 million native speakers.
+
+- Hungarian: 12 million\*, Latin
+- Finnish: 5 million\*, Latin
+- Estonian: 1.2 million\*, Latin
 
 ## The Americas
 
 Three of the many separate families.
 
 - **Quechuan**
-	- Quechua: kinsa, Latin
+	- Quechua: 7.2 million\*, Latin
 - **Na-Dene**
-	- Navajo: tááʼ, Latin
+	- Navajo: 170,000\*, Latin
 - **Iroquoian**
-	- Cherokee: ᏦᎢ (tsoi), Cherokee
+	- Cherokee: 2,000\*, Cherokee
 
-Sources: [Glottolog](https://glottolog.org/), [Numeralbank](https://github.com/numeralbank). Scripts checked against [worldswritingsystems.org](https://www.worldswritingsystems.org/).
+Sources: [Glottolog](https://glottolog.org/), speakers from [Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) and each language’s article there. Scripts checked against [worldswritingsystems.org](https://www.worldswritingsystems.org/).

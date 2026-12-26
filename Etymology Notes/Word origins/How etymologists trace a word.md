@@ -27,4 +27,17 @@ No source I found counts how often each method is used. The order is a judgment:
 
 10. **Rule out coincidence.** Two words can match by chance, so a lookalike proves nothing on its own. English **have** and Latin *habere* mean the same and look related. They come from different roots.
 
-Sources: [Wikipedia on etymology](https://en.wikipedia.org/wiki/Etymology), [Durkin, *Oxford Guide to Etymology*, chapter 1](https://users.pfw.edu/dfleming/_HEL2022/Durkin_Etymologych1.pdf)
+## How to choose a branch
+
+There is no fixed recipe. These are the checks that working etymologists describe.
+
+- **Date it.** A word in Old English before about 1100 has usually always been here.
+- **Go back one stage at a time.** Each sound change should match what happened in other words.
+- **Follow the meaning too.** Each shift has to be believable.
+- **Compare the cousins.** Matches in German, Dutch and Norse point to a shared ancestor.
+- **Try home first.** If a good native explanation exists, prefer it to a loan.
+- **Distrust lookalikes.** English *care* and Latin *cura* are unrelated.
+- **Don't explain a mystery with a mystery.**
+- **Accept “unknown”.**
+
+Sources: [Liberman on method](https://blog.oup.com/2006/08/an_etymologist_/), [Merriam-Webster](https://www.merriam-webster.com/help/faq-etymology), [Wikipedia on etymology](https://en.wikipedia.org/wiki/Etymology), [Durkin, *Oxford Guide to Etymology*, chapter 1](https://users.pfw.edu/dfleming/_HEL2022/Durkin_Etymologych1.pdf)

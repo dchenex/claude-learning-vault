@@ -7,6 +7,22 @@ Part of [[Word origins]].
 
 The International Phonetic Alphabet (IPA) gives each speech sound one symbol. This runs from the lips back to the throat.
 
+![[ipa-mouth.png]]
+
+## Consonants
+
+Each number matches a spot in the drawing. In a pair, the voice buzzes on the right one. Yellow marks the sounds English uses.
+
+![[ipa-consonants.png]]
+
+## Vowels
+
+Front of the mouth on the left, tongue high at the top. In a pair, the right one has rounded lips.
+
+![[ipa-vowels.png]]
+
+## Notes
+
 | Where | IPA | As in | Note |
 | --- | --- | --- | --- |
 | **Both lips** | p b m w | pie, by, my, we | Lips are the easiest to see and copy, which is part of why babies start here: mama, papa. |
@@ -20,4 +36,6 @@ The International Phonetic Alphabet (IPA) gives each speech sound one symbol. Th
 
 **Three things describe a consonant:** where it is made (the table above), how the air flows (stopped like t, or squeezed like s), and whether the voice buzzes (z does, s does not).
 
-See [[Missing sounds by language]] and [[Phonology for beginners]].
+Diagrams redrawn from the [IPA Chart](https://www.cambridge.org/core/product/F6F557051ABF7E5F89C02F8EB7D32158), © International Phonetic Association, Creative Commons Attribution-ShareAlike.
+
+See [[Missing sounds by language]].

@@ -16,7 +16,8 @@ CL=[['ph, said “f”','of these words pass through Greek','philosophy, photo, 
 ['wr- with a silent w','come from Old English','write, wrist, wrap','wrong, from Old Norse','88'],
 ['gh','come from Old English','night, high, enough','though and tight, from Old Norse. Delight is French and only looks the part','84'],
 ['wh-','come from Old English','what, when, while','whiskey, from Gaelic','79']]
-CL=[[a,b,int(e),c,d] for a,b,c,d,e in CL]
+CL=[[a,b,int(e),c,d,'Greek' if 'Greek' in b else 'Old Norse' if 'Norse' in b else 'Old English' if 'Old English' in b else 'French and Latin'] for a,b,c,d,e in CL]
+CL.sort(key=lambda c:['Old English','Old Norse','French and Latin','Greek'].index(c[5]))
 ME=[['Read old texts','Find the earliest written uses and follow the spelling and meaning forward. This is called philology.','<b class="h">sad</b> was Old English <i>sæd</i>, “satisfied, full”. Later texts show it drifting to “weary”, then “sorrowful”.'],
 ['Compare related languages','Line up matching words in sister languages to work out the ancestor. This is the comparative method.','English <b class="h">three</b>, German <i>drei</i>, Latin <i>tres</i> and Sanskrit <i>trayas</i> point back to *tréyes.'],
 ['Apply sound laws','Sounds shift in regular patterns, so a real match has to follow the pattern. This is where phonetics comes in.','Latin p, t, k match English f, th, h: <i>pater</i> and <b class="h">father</b>, <i>tres</i> and <b class="h">three</b>, <i>cornu</i> and <b class="h">horn</b>.'],
@@ -44,7 +45,7 @@ TW=[['Mama and papa','Languages with no link to each other have these. Babies st
 ['Speak of the devil','Chinese says “speak of Cao Cao and Cao Cao arrives”, after a warlord. The two seem to match by chance, but idioms do travel, so separate origins are likely rather than proven.'],
 ['Tones','Pitch that changes a word’s meaning seems to have developed separately in East Asia, Africa and the Americas. In Vietnamese, one leading account is that lost consonants left their pitch behind. About 23% of the languages in the sound database are listed with tones.']]
 KEY={'r':['rolled r','the trill in Spanish perro'],'ɾ':['tapped r','Spanish pero. Americans say it in “water”'],'ɲ':['ñ (ɲ)','Spanish señor'],'x':['raspy ch (x)','Scottish loch, German Bach'],'ɣ':['soft gh (ɣ)','a voiced version of the ch in loch'],'ʁ':['French r (ʁ)','made at the very back of the mouth'],'ɸ':['two-lip f (ɸ)','like blowing out a candle'],'β':['two-lip v (β)','the soft b in Spanish saber'],'ʔ':['glottal stop (ʔ)','the catch in “uh-oh”'],'q':['deep k (q)','a k made further back'],'ts':['ts','the start of tsar, as one sound'],'dz':['dz','the end of “kids”, as one sound'],'ʎ':['ly (ʎ)','Italian gli'],'ɬ':['hissed l (ɬ)','Welsh ll'],'ɮ':['buzzed l (ɮ)','a voiced version of Welsh ll'],'tɬ':['tl (tɬ)','t released into a hissed l'],'ħ':['strong h (ħ)','h squeezed in the throat'],'ʕ':['throat squeeze (ʕ)','the Arabic letter ayn'],'ɓ':['inward b (ɓ)','b with air drawn slightly in'],'ɗ':['inward d (ɗ)','d with air drawn slightly in'],'kp':['kp','k and p at the same moment'],'ɡb':['gb','g and b at the same moment'],'retro':['curled-tongue sounds','tongue tip curled back, as in Hindi ṭ and ḍ'],'ç':['soft ch (ç)','German ich'],'ejective':['popped consonants','ejectives, made with a pop from the throat'],'click':['clicks','like “tsk-tsk”, used inside words'],'aspirated':['puffed vs plain pairs','a puff of air changes the word. English has both, but never uses them to tell words apart'],'breathy':['breathy consonants','Hindi bh, dh'],'nasalV':['nasal vowels','French bon'],'frontround':['rounded front vowels','French tu, German ü'],'ř':['Czech ř','a rolled r and zh together'],'tense':['tense consonants','Korean ㅃ ㄸ ㄲ'],'ɧ':['Swedish sj (ɧ)','a breathy sh'],'tones':['tones','pitch that changes the meaning of a word']}
-FN={'Indo-European':'About 3.2 billion speakers. English is on the Germanic branch.','Sino-Tibetan':'About 1.4 billion speakers.','Niger-Congo':'About 500 million speakers.','Afro-Asiatic':'About 500 million speakers.','Austronesian':'About 325 million speakers, from Madagascar to Hawaii.','Dravidian':'About 250 million speakers.','Turkic':'About 180 million speakers.','Austroasiatic':'About 115 million speakers.','Kra-Dai':'About 80 million speakers. Its “three” is thought to be borrowed from Chinese.','Uralic':'About 21 million speakers.','Families of one or a few':'Five separate families, or none at all.','The Americas':'Three of the many separate families.'}
+FN={'Indo-European':'About 3.2 billion native speakers. English is on the Germanic branch.','Sino-Tibetan':'About 1.4 billion native speakers.','Niger-Congo':'About 500 million native speakers.','Afro-Asiatic':'More than 500 million native speakers.','Austronesian':'About 325 million native speakers, from Madagascar to Hawaii.','Dravidian':'About 250 million native speakers.','Turkic':'About 180 million native speakers.','Austroasiatic':'About 115 million native speakers.','Kra-Dai':'About 80 million native speakers.','Uralic':'About 21 million native speakers.','Families of one or a few':'Five separate families, or none at all.','The Americas':'Three of the many separate families.'}
 import chart
 ACC=json.load(open('page/acc.json'))
 STEP=[['Does it have Greek spelling?','ph, rh or ps. ch said “k”. y in the middle, as in system. Parts like -ology, -gram, poly-, tele-, bio-.'],
@@ -61,14 +62,58 @@ PG=[['The sounds that count','A <b>phoneme</b> is a sound that can change one wo
 ['Rules for combining','Each language limits which sounds go together. English ends words in “ng”, as in <i>sing</i>, but never starts one that way. Vietnamese does.'],
 ['Sounds that change by their neighbors','Latin <i>in-</i> turns to <i>im-</i> before p, b and m: <i>impossible</i>, <i>imbalance</i>. The lips get ready early for the next sound.'],
 ['Why it helps with word origins','A combination that breaks the rules hints at a loan. English does not start its own words with “ts”, so <i>tsunami</i> stands out. It also explains sound laws, since a change hits every word with that sound.']]
-ORD=[['SVO','Doer, action, thing','SVO','English is here. So are most of its sources in modern form, French included.','I eat apples'],
+ORD=[['SVO','Doer, action, thing','SVO','English is here, along with modern French.','I eat apples'],
 ['SOV','Doer, thing, action','SOV','The most common order in the atlas: 564 of 1,376 languages, against 488 for the English order. Latin usually leaned this way too.','I apples eat'],
 ['VSO','Action first','VSO','The verb opens the sentence.','Eat I apples'],
 ['VOS','Action first, doer last','VOS','Rare: 25 languages in the atlas.','Eat apples I'],
 ['split','Verb second, then verb last','SVO','A main sentence puts the verb second. In a clause after a word like “because”, it moves to the end. Old English did much the same.','I eat apples, but “because I apples eat”'],
 ['free','No single usual order','','Word endings or context show who did what, so the order can shift for emphasis. Old English had such endings. As they wore away, English came to rely on order.','flexible']]
+Y,B,P,L,G_='#ffd24a','#a3daf4','#ffc9c2','#c9c6ea','#8fe0c8'
+nd=lambda id,c,r,t,p,l='',bg='',s=0:dict(id=id,c=c,r=r,t=t,p=p,l=l,bg=bg,s=s)
+PL=[['Both lips','p b m','The lips close or nearly touch.','Lips are the easiest to see and copy, which is part of why babies start here: <b>mama</b>, <b>papa</b>.','Bilabial'],
+['Lip and teeth','f v','The lower lip touches the upper teeth.','Greek <i>ph</i> words landed here. It was once a puff of p, and became f.','Labio-dental'],
+['Tongue and teeth','θ ð','The tongue tip meets the teeth: <i>thin</i>, <i>this</i>.','Rare worldwide. Each of these turns up in only about 1 language in 20.','Dental'],
+['Ridge behind the teeth','t d n s z l r','The tongue tip meets the bumpy ridge.','The busiest spot. About 97% of languages have a t and an n.','Alveolar'],
+['Just behind the ridge','ʃ ʒ','The tongue pulls back a little: <i>she</i>, <i>vision</i>.','Old English <i>sk</i> slid here and became <i>sh</i>. Norse kept <i>sk</i>.','Post-alveolar'],
+['Tongue curled back','ʈ ɖ','The tip curls up toward the roof of the mouth.','Common in India. Hindi keeps these apart from plain t and d.','Retroflex'],
+['Roof of the mouth','j ɲ','The middle of the tongue rises: <i>yes</i>, Spanish <i>señor</i>.','The IPA uses j for the y sound, as German spelling does.','Palatal'],
+['Soft palate','k ɡ ŋ','The back of the tongue rises: <i>key</i>, <i>go</i>, <i>sing</i>.','The silent <i>gh</i> in <i>night</i> was once a rasp made near here, like German <i>ch</i>.','Velar'],
+['Uvula','q ʁ','The back of the tongue meets the bit that dangles.','French r is made here.','Uvular'],
+['Upper throat','ħ ʕ','The throat itself squeezes.','Arabic uses both of these.','Pharyngeal'],
+['Vocal cords','h ʔ','Only breath, or a full stop, as in <i>uh-oh</i>.','French lost its h, though the spelling keeps it.','Glottal']]
+GR=[['Stop','air blocked, then released',['p b','','','t d','','ʈ ɖ','c ɟ','k ɡ','q ɢ','','ʔ']],
+['Nasal','air through the nose',['- m','- ɱ','','- n','','- ɳ','- ɲ','- ŋ','- ɴ','x','x']],
+['Trill','rolled',['- ʙ','','','- r','','','','x','- ʀ','','x']],
+['Tap','one quick touch',['','- ⱱ','','- ɾ','','- ɽ','','x','','','x']],
+['Fricative','squeezed through a gap',['ɸ β','f v','θ ð','s z','ʃ ʒ','ʂ ʐ','ç ʝ','x ɣ','χ ʁ','ħ ʕ','h ɦ']],
+['Side fricative','squeezed past the sides',['x','x','','ɬ ɮ','','','','','','x','x']],
+['Approximant','almost touching',['','- ʋ','','- ɹ','','- ɻ','- j','- ɰ','','','x']],
+['Side approximant','flows past the sides',['x','x','','- l','','- ɭ','- ʎ','- ʟ','','x','x']]]
+EX=dict(zip('p b t d k ɡ m n ŋ f v θ ð s z ʃ ʒ h ɹ j l ʔ r ɾ ɲ x ɣ ʁ ɸ β q ɬ ɮ ħ ʕ ç'.split(),['pie','by','tie','die','key','go','my','no','sing','fee','very','thin','this','see','zoo','she','vision','he','red','yes','low','the catch in uh-oh','rolled r, Spanish perro','tapped r, Spanish pero','Spanish señor','Scottish loch','a voiced loch sound, Greek gamma','French r','like blowing out a candle','the soft b in Spanish saber','a k made further back, Arabic qāf','Welsh ll','a buzzed Welsh ll, in Zulu','Arabic ḥ','Arabic ayn','German ich']))
+VW=[[0,0,'i','y','see',''],[.5,0,'ɨ','ʉ','',''],[1,0,'ɯ','u','','too'],[.2,1/6,'ɪ','ʏ','sit',''],[.84,1/6,'ʊ','','book',''],[0,1/3,'e','ø','',''],[.5,1/3,'ɘ','ɵ','',''],[1,1/3,'ɤ','o','',''],[.5,.5,'ə','','about',''],[0,2/3,'ɛ','œ','bed',''],[.5,2/3,'ɜ','ɞ','',''],[1,2/3,'ʌ','ɔ','cup','law'],[0,5/6,'æ','','cat',''],[.5,5/6,'ɐ','','',''],[0,1,'a','ɶ','',''],[1,1,'ɑ','ɒ','father','']]
+ND=[nd('w',1,'3/7','Your word','Find its oldest written form and date. Then ask how it got into English.'),
+nd('inh',2,'1/2','Always here','Old English, with German kin.','<b>Looks like:</b> kn-, wh-, gh, th, short',Y),
+nd('pgm',4,'1/2','Proto-Germanic','The unwritten parent, rebuilt from <i>water</i>, <i>Wasser</i> and <i>vatn</i>.','',Y),
+nd('pie',5,'2/6','Proto-Indo-European','The oldest layer anyone can rebuild, about 4000 BC. Sounds must match by rule, as in <i>father</i> and <i>pater</i>.','',L),
+nd('bor',2,'2/6','Borrowed','Turns up after English met the people who had it, in a matching form and meaning.','',B),
+nd('on',3,'2/3','Old Norse','Vikings, from the 800s.','<b>Looks like:</b> sk-, hard g. <i>sky, egg, get</i>',Y),
+nd('nl',3,'3/4','Dutch or German','Sailors, traders, brewers.','<b>Such as:</b> <i>deck, boss, lager</i>',Y),
+nd('fr',3,'4/5','French','Normans, from 1066.','<b>Looks like:</b> -age, -ment. <i>court, beef</i>',B),
+nd('la',4,'3/5','Latin','Church, scholars, or via French.','<b>Looks like:</b> -tion, -ate, -ct. <i>exit, fact</i>',B),
+nd('gr',4,'5/6','Greek','Science, often through Latin.','<b>Looks like:</b> ph, rh, y, ch as “k”. <i>photo</i>',G_),
+nd('far',3,'6/7','Everywhere else','Trade, travel and food. Often ends in a, i, o or u. <i>piano, tsunami</i>','',P,2),
+nd('made',2,'7/9','Made in English','No older match, but its pieces or its maker are known.','',P),
+nd('parts',3,'7/8','Parts joined','<i>sunflower, unhappy</i>. Trace each part.','',P,2),
+nd('cut',3,'8/9','Cut or blended','<i>flu, exam, brunch, motel</i>','',P,2),
+nd('name',3,'9/10','A name','<i>sandwich, denim, silhouette</i>','',P,2),
+nd('snd',3,'10/11','Sounds or initials','<i>buzz, hiss, radar</i>','',P,2),
+nd('unk',2,'9/11','Nobody knows','No theory has enough evidence. <i>boy, bad, big</i>','',L)]
+ED=['w inh','w bor','w made','w unk','inh pgm','pgm pie','bor on','bor nl','bor fr','bor far','bor la','bor gr','on pgm','nl pgm','fr la','la gr','la pie','gr pie','made parts','made cut','made name','made snd'];ED=[e.split() for e in ED]
 t=open('page/template.html').read()
 J=lambda x:json.dumps(x,ensure_ascii=False)
-for k,v in {'__B__':f"{ACC['base']:,}",'__ACC__':str(ACC['all']),'__RULES__':J(chart.RULES),'__PEEL__':J(chart.PEEL.pattern),'__ACCR__':J(ACC['r']),'__STEP__':J(STEP),'__PG__':J(PG),'__SY__':J(json.load(open('page/syntax.json'))),'__ORD__':J(ORD),'__N__':n,'__SHARES__':J(W['share']),'__LANGS__':J(json.load(open('page/langs.json'))),'__CLUES__':J(CL),'__METHODS__':J(ME),'__MOUTH__':J(MO),'__TWINS__':J(TW),'__KEY__':J(KEY),'__FN__':J(FN)}.items():t=t.replace(k,v)
+from speakers import SPK,SPN
+from made import MADE
+from roots import LAT,GRE
+for k,v in {'__ROOTS__':J([['From Latin','#a3daf4',LAT],['From Greek','#8fe0c8',GRE]]),'__MADE__':J(MADE),'__SPK__':J(SPK),'__SPN__':SPN,'__BOX__':J([[528,48,205,130,'Europe below'],[762,115,298,265,'Asia below']]),'__PL__':J(PL),'__GR__':J(GR),'__EX__':J(EX),'__VW__':J(VW),'__MAP__':open('page/map.json').read(),'__ND__':J(ND),'__ED__':J(ED),'__ACS__':str(ACC['r']['short']),'__B__':f"{ACC['base']:,}",'__ACC__':str(ACC['all']),'__RULES__':J(chart.RULES),'__PEEL__':J(chart.PEEL.pattern),'__ACCR__':J(ACC['r']),'__STEP__':J(STEP),'__PG__':J(PG),'__SY__':J(json.load(open('page/syntax.json'))),'__ORD__':J(ORD),'__N__':n,'__SHARES__':J(W['share']),'__LANGS__':J(json.load(open('page/langs.json'))),'__CLUES__':J(CL),'__METHODS__':J(ME),'__MOUTH__':J(MO),'__TWINS__':J(TW),'__KEY__':J(KEY),'__FN__':J(FN)}.items():t=t.replace(k,v)
 open('page/index.html','w').write(t)
-json.dump({'CL':CL,'ME':ME,'MO':MO,'TW':TW,'KEY':KEY,'FN':FN,'STEP':STEP,'PG':PG,'ORD':ORD},open('page/content.json','w'),ensure_ascii=False)
+json.dump({'CL':CL,'ME':ME,'MO':MO,'TW':TW,'KEY':KEY,'FN':FN,'STEP':STEP,'ND':ND,'PG':PG,'ORD':ORD},open('page/content.json','w'),ensure_ascii=False)

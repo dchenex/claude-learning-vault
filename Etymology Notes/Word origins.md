@@ -6,30 +6,27 @@ tags: [etymology]
 
 ![[word-origins-chart.png]]
 
-## The chart
+Etymologists find the oldest written form of a word, then ask how it got into English. That splits into four branches.
 
-Take off English endings first (-s, -ed, -ing, -ly, -ness, -ful) and split compounds. Then go down the list and stop at the first yes.
+- **Always here.** Already in Old English, with cousins in German or Dutch. Looks like kn-, wr-, wh-, gh, sh, th, or short and plain. See [[Old English words]].
+	- Older: Proto-Germanic, then Proto-Indo-European
+- **Borrowed.** Turns up after English met the people who had it, in a matching form and meaning.
+	- [[Old Norse words|Old Norse]]: sk-, hard g
+	- [[Dutch words|Dutch]] or German: sea, trade and craft words
+	- [[French words|French]]: -age, -ance, -ment. Most go back to Latin
+	- [[Latin words|Latin]]: -tion, -ate, -ct
+	- [[Greek words|Greek]]: ph, rh, y in the middle, ch said “k”
+	- [[Words from everywhere else|Everywhere else]]: ends in a, i, o or u
+- **Made in English.** No older match, but its pieces or its maker are known.
+	- Parts joined: *sunflower, unhappy*
+	- Cut or blended: *flu, brunch*
+	- A name: *sandwich, denim*
+	- Sounds or initials: *buzz, radar*
+- **Nobody knows.** No theory has enough evidence: *boy, bad, big*
 
-| Step | Question | Likely source | Right |
-| --- | --- | --- | --- |
-| 1 | **Does it have Greek spelling?** ph, rh or ps. ch said “k”. y in the middle, as in system. Parts like -ology, -gram, poly-, tele-, bio-. | Greek, often through Latin | 72% |
-| 2 | **Does a longer word end the French or Latin way?** -tion, -ity, -ment, -ous, -ance, -ence, -age, -ive, -able, -ate, -al, -ic, -ary, -ry, -ure, -or, -ant, -ent, -ice, -ize, -ist, -ct. | French or Latin | 95% |
-| 3 | **Does it look Old English?** kn-, wr-, wh-, sh, th, gh, ck, w, or a final k. Double oo, ee, tt, dd, ll, ff. | Old English, or a Germanic cousin | 77% |
-| 4 | **Does a longer word end in a, i, o or u?** English rarely ends its own words this way: idea, piano, tsunami. | Taken whole from Latin, Greek, Italian, Spanish or farther away | 82% |
-| 5 | **Does a longer word start with a Latin prefix?** con-, de-, dis-, ex-, in-, inter-, pre-, pro-, re-, sub-, trans-. | French or Latin | 92% |
-| 6 | **Does it have v, j, qu, oi or au, or a soft c or g?** voice, judge, quiet, city, gentle. | French or Latin | 74% |
-| 7 | **Is it one syllable?** Short plain words lean Old English: hand, bone, sun. This is a weak clue, so check it. | Old English, or a Germanic cousin | 59% |
-| 8 | **Is it longer than that?** Longer words with no other clue lean French or Latin. Also weak, so check it. | French or Latin | 63% |
+Spelling is only a hint. Used together, the [[Spelling clues]] picked the right source for 80% of 4,263 words they had not been tuned on, but only 59% of short plain words. [[How etymologists trace a word]] has the checks that settle it.
 
-On 4,263 words it was not tuned on, the chart named the right source **80%** of the time. Always guessing "French or Latin" would get 66%. Steps 7 and 8 are weak, so check those words.
-
-## Confirm the guess
-
-1. Find the oldest spelling in a dictionary or on [Etymonline](https://www.etymonline.com/).
-2. Compare German and French. A German lookalike points to Old English, a French one to a loan.
-3. Look for a sound swap: English f, th, h against Latin p, t, k (*father* and *pater*). See [[How etymologists trace a word]].
-
-The page [index.html](<Word origins/page/index.html>) does this for any word you type and traces 17,351 common words back to their roots. It is also [online](https://claude.ai/artifact/DkLfH22gDdyefYWPCSLRnx), private to you.
+The page [index.html](<Word origins/page/index.html>) lights up the path of any word you type, with 17,351 common words on record. It is also [online](https://claude.ai/artifact/DkLfH22gDdyefYWPCSLRnx), private to you.
 
 ## Where English got its words
 
@@ -48,14 +45,14 @@ The rest is in [[Words from everywhere else]]. Each word counts once, under the 
 
 ## Notes behind the chart
 
-- [[Spelling clues]]
+- [[Language families]]
+- [[Root words]]
 - [[How etymologists trace a word]]
+- [[Spelling clues]]
+- [[Same idea, separate origins]]
+- [[Sentence order by language]]
 - [[Mouth sounds]]
 - [[Missing sounds by language]]
-- [[Phonology for beginners]]
-- [[Sentence order by language]]
-- [[Same idea, separate origins]]
-- [[Language families]]
 
 ## Sources
 

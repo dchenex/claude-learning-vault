@@ -1,0 +1,8 @@
+// checks every map label: room between text and its box, overlaps, and boxes off the map. "node fit.js save" stores text widths per 1px of font for mapdata.py
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch();for(const w of[1300,390]){const p=await b.newPage({viewport:{width:w,height:900}});await p.goto('file://'+__dirname+'/page/index.html#families',{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
+const r=await p.evaluate(()=>[...document.querySelectorAll('.mp')].map(s=>({W:s.viewBox.baseVal.width,H:s.viewBox.baseVal.height,g:[...s.querySelectorAll('g')].map(g=>{const q=g.querySelector('rect').getBBox(),t=[...g.querySelectorAll('text')],f=+t[0].getAttribute('font-size');return{n:t[0].textContent,q:[q.x,q.y,q.width,q.height],t:t.map(e=>{const c=e.getBBox();return[c.x,c.y,c.width,c.height]}),u:t.map(e=>e.getComputedTextLength()/f)}})})));
+if(process.argv[2]=='save'){fs.writeFileSync('page/widths.json',JSON.stringify(Object.fromEntries(r.flatMap(m=>m.g.map(g=>[g.n,Math.max(...g.u)])))));break}
+let side=1e9,sn='',bad=[];for(const m of r)m.g.forEach((g,i)=>{for(const t of g.t){const s=Math.min(t[0]-g.q[0],g.q[0]+g.q[2]-t[0]-t[2]);if(s<side){side=s;sn=g.n}if(s<4)bad.push(g.n+' '+s.toFixed(1))}
+if(g.q[0]<0||g.q[1]<0||g.q[0]+g.q[2]>m.W||g.q[1]+g.q[3]>m.H)bad.push(g.n+' off map');
+for(const h of m.g.slice(i+1)){const ox=Math.min(g.q[0]+g.q[2],h.q[0]+h.q[2])-Math.max(g.q[0],h.q[0]),oy=Math.min(g.q[1]+g.q[3],h.q[1]+h.q[3])-Math.max(g.q[1],h.q[1]);if(ox>0&&oy>0)bad.push(g.n+' overlaps '+h.n)}});
+console.log(w,'labels',r.reduce((a,m)=>a+m.g.length,0),'tightest side',side.toFixed(1),sn,'problems',bad.length,bad.join('; '))}await b.close()})()
