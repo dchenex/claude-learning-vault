@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trace English word origins</title>
+<meta name="claude:search" content="A guiding chart for working out where an English word comes from: check its spelling, sounds and parts, get a likely source language, then confirm it against a record of 17,000 traced words. Look up a common English word to trace it back through Old English, French, Latin, Greek and other languages to its root, see what share of English comes from each language, phonology, sentence order, etymology methods, mouth sounds and language families. Bold poster look in navy, yellow, pink and teal.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{--in:#1c1a52;--sky:#a3daf4;--yel:#ffd24a;--sea:#0b5f7d;--pink:#ffc9c2;--red:#b0103c;--vio:#3a3870;--w:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--in);color:var(--w);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+section,header{padding:clamp(30px,4.5vw,64px) max(5vw,16px)}
+section>*,header>*{max-width:1240px;margin-inline:auto}
+h1,h2{font-family:'Bowlby One','Arial Black',sans-serif;font-weight:400;line-height:1.08;margin:0 auto 10px;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(27px,3.6vw,40px)}h3{margin:0 0 4px;font-size:20px;font-weight:800;line-height:1.25}
+p{margin:0 auto 14px}.lead{font-size:18px}.lead>span{display:block;max-width:70ch}
+a{color:inherit}button,input,select{font:inherit}
+button{cursor:pointer;min-height:44px;padding:8px 16px;border:2px solid currentColor;border-radius:24px;background:none;color:inherit;font-weight:600}
+button[aria-pressed=true]{background:var(--yel);color:var(--in);border-color:var(--yel)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}header :focus-visible{outline-color:var(--sky)}
+.row{display:flex;flex-wrap:wrap;gap:8px}.scroll{overflow-x:auto}
+nav.scroll{display:flex;gap:18px;margin-bottom:22px;font-weight:600}nav a{flex:none;padding:10px 0}
+#tree{display:block;width:100%;min-width:820px;height:auto}#tree text{font-family:Figtree,sans-serif;fill:#fff}#tree g[role=button]{cursor:pointer}#tree g[role=button]:focus{outline:none}#tree g:focus-visible rect{stroke:var(--yel);stroke-width:5}
+#panel{background:var(--vio);padding:20px 22px;margin-top:14px}#panel p:last-child{margin:0}
+.w{display:inline-block;margin:0 6px 6px 0;min-height:36px;padding:3px 12px;border-width:1.5px;font-weight:600}
+.a{background:var(--w);color:var(--in)}.b{background:var(--yel);color:var(--in)}.c{background:var(--pink);color:var(--in)}.d{background:var(--sea)}.e{background:var(--sky);color:var(--in)}.f{background:var(--vio)}
+.a,.b,.c,.e{--hi:var(--red)}.d,.f,header{--hi:var(--yel)}
+b.h,.grid b{color:var(--hi)}
+#q{width:min(100%,460px);height:56px;font-size:22px;padding:0 18px;border:3px solid var(--in);border-radius:0;background:#fff;color:var(--in)}
+#sug{min-height:44px;margin:10px auto 0}
+.steps{display:flex;flex-wrap:wrap;gap:10px 0;margin:16px auto;padding:0;list-style:none}
+.steps li{background:var(--sky);padding:14px 34px 14px 30px;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%,18px 50%);margin-right:-8px;min-width:120px}
+.steps li:first-child{background:var(--in);color:#fff;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%);padding-left:18px}.steps li.rt{background:var(--yel)}
+.steps small{display:block;font-size:14px}.steps strong{font-size:22px;line-height:1.2;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:26px 34px;margin-top:22px}.grid p{margin:0 0 6px}
+.meter{height:12px;background:color-mix(in srgb,currentColor 18%,transparent);margin:6px 0 8px}.meter i{display:block;height:100%;background:var(--hi)}
+ol.m{list-style:none;padding:0;counter-reset:n;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 44px;margin-top:22px}ol.m li{counter-increment:n;display:grid;grid-template-columns:52px 1fr}ol.m li::before{content:counter(n);font:400 34px/1 'Bowlby One',sans-serif;color:var(--hi)}ol.m p{margin:0 0 6px}
+.mouth{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:4px;margin:20px auto}.mouth div{background:var(--in);padding:16px}.mouth p{margin:6px 0 0;font-size:16px}
+.ipa{font-size:26px;font-weight:600;color:var(--yel);line-height:1.2}
+table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;vertical-align:top;padding:9px 14px 9px 0;border-bottom:1px solid color-mix(in srgb,currentColor 30%,transparent)}th{font-weight:800}
+td.i{font-size:18px}
+select,.filter{height:46px;padding:0 12px;border:2px solid currentColor;background:#fff;color:var(--in);border-radius:0}
+.fam{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:34px 44px;margin-top:22px}.fam>div.big{grid-column:1/-1}.big .br{columns:3 280px;column-gap:44px}
+#families{--hi:var(--red)}.br ul{list-style:none;margin:0 0 14px;padding:0 0 0 18px;border-left:5px solid var(--in)}.br section{padding:0;break-inside:avoid}.br li{position:relative;padding:3px 0;line-height:1.35}.br li::before{content:'';position:absolute;left:-18px;top:15px;width:12px;border-top:3px solid var(--in)}
+.br small{font-size:14px}.own{font-weight:800;color:var(--red);font-size:18px}
+.note{font-size:15px;max-width:80ch;margin-inline:0}
+footer{padding:36px max(5vw,16px)}footer>*{max-width:1240px;margin-inline:auto}footer li{margin-bottom:6px}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid currentColor}.stack td{border:0;padding:2px 0}.stack td:first-child{font-weight:800;font-size:18px}.stack td+td::before{content:attr(data-l) ": ";font-weight:600;font-size:15px}}
+
+.flow{list-style:none;margin:20px auto 0;padding:0}
+.flow>li{display:grid;grid-template-columns:44px minmax(0,1.5fr) 40px minmax(0,1fr);align-items:stretch;padding-bottom:12px;position:relative}
+.flow>li:not(:last-child)::before{content:'';position:absolute;left:20px;top:20px;bottom:-20px;border-left:4px solid #8d8ac4}
+.flow .n{position:relative;width:44px;height:44px;border-radius:50%;background:var(--vio);display:grid;place-items:center;font:400 18px 'Bowlby One',sans-serif;align-self:center}
+.flow .q{background:var(--vio);padding:12px 16px;margin-left:12px}.flow .q p,.flow .ans p{margin:0;font-size:16px}
+.flow .arr{align-self:center;height:4px;background:#8d8ac4;position:relative}.flow .arr::after{content:'';position:absolute;right:0;top:-6px;border:8px solid transparent;border-left-color:#8d8ac4;border-right:0}
+.flow .ans{padding:12px 16px;color:var(--in);align-self:stretch;display:flex;flex-direction:column;justify-content:center}.flow .ans strong{font-size:18px;line-height:1.2}
+.flow li.no .n{background:#8d8ac4;color:var(--in)}.flow li.hit .n{background:var(--red)}.flow li.hit .q{outline:4px solid var(--yel)}.flow li.hit .arr{background:var(--yel)}.flow li.hit .arr::after{border-left-color:var(--yel)}.flow li.hit .ans{outline:4px solid #fff}
+.flow .m{color:var(--yel);font-weight:800}
+#verdict{font-size:20px;min-height:62px;margin:14px auto 0}#verdict strong{color:var(--yel)}
+details.big{margin-top:30px}details.big>summary{cursor:pointer;font-weight:800;font-size:20px;padding:10px 0}
+.tests{columns:2 340px;column-gap:44px;padding-left:20px}.tests li{margin-bottom:10px;break-inside:avoid}
+ol.m li{grid-template-columns:64px 1fr!important}
+.ord{display:inline-flex;gap:4px;margin:4px 0 12px;font-weight:800}.ord span{padding:6px 12px;color:var(--in)}.ord .S{background:var(--yel)}.ord .V{background:var(--pink)}.ord .O{background:var(--sky)}
+@media(max-width:600px){.flow>li{grid-template-columns:36px minmax(0,1fr)}.flow .n{width:36px;height:36px;grid-row:1/3}.flow>li:not(:last-child)::before{left:16px}.flow .arr{display:none}.flow .ans{margin-left:12px;grid-column:2}}
+</style></head><body>
+<header>
+<nav class="scroll" aria-label="Sections"><a href="#tree-s">Tree</a><a href="#clues">Spelling clues</a><a href="#methods">Methods</a><a href="#sounds">Mouth sounds</a><a href="#phonology">Phonology</a><a href="#syntax">Sentence order</a><a href="#twins">Separate origins</a><a href="#families">Families</a></nav>
+<h1>Work out where a word comes from</h1>
+<p class="lead"><span>Type a word to see which clue decides it, or follow the steps yourself from the top and stop at the first yes. On words it had never been tuned on, the chart named the right source __ACC__% of the time.</span></p>
+<div><input id="q" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="English word to trace" placeholder="Try window"></div>
+<div id="sug" class="row"></div><div id="verdict" aria-live="polite"></div>
+<ol class="flow" id="flow"></ol></header>
+<section class="a" id="look"><h2>Confirm it against the record</h2>
+<p id="load">Loading the word list…</p><div id="res" aria-live="polite"></div>
+<h3 style="margin-top:30px">Checking a word yourself</h3><ul class="tests">
+<li><b class="h">Find the oldest spelling.</b> A dictionary entry gives it. Old forms often show what the modern spelling hides.</li>
+<li><b class="h">Compare German and French.</b> If German has a lookalike (house, <i>Haus</i>), the word is likely Germanic. If French has one (table, <i>table</i>), it is likely borrowed.</li>
+<li><b class="h">Look for a sound swap.</b> English f, th, h often match Latin p, t, k: <b>f</b>ather and <i>pater</i>, <b>h</b>orn and <i>cornu</i>.</li>
+<li><b class="h">Look for a plain twin.</b> English often kept both: ask beside inquire, kingly beside royal. The plain one is usually Old English.</li></ul></section>
+<section class="d" id="tree-s"><h2>English at the center of its sources</h2>
+<p class="lead"><span>The everyday core is Old English. The further you go from it, the more French and Latin take over. Switch word lists to watch the branches change, and tap a language to see its words.</span></p>
+<div class="row" id="bands"></div>
+<div class="scroll"><svg id="tree" viewBox="0 0 1240 690" role="group" aria-label="Tree of the languages English words came from"></svg></div>
+<div id="panel" aria-live="polite"></div></section>
+<section class="b" id="clues"><h2>Spelling clues in more detail</h2>
+<p class="lead"><span>Each clue was tested against the __N__ traced words, endings and all. The bar shows how often it was right. They are hints, so every one has exceptions.</span></p><div class="grid" id="cl"></div></section>
+<section class="c" id="methods"><h2>How etymologists trace a word</h2>
+<p class="lead"><span>No source I found counts how often each method is used. This order is a judgment: first the methods that standard descriptions of the field name and lean on most, then the supporting ones.</span></p><ol class="m" id="me"></ol></section>
+<section class="f" id="sounds"><h2>The sounds a mouth can make</h2>
+<p class="lead"><span>The International Phonetic Alphabet (IPA) gives each speech sound one symbol, sorted by where in the mouth it is made. This runs from the lips back to the throat.</span></p><div class="mouth" id="mo"></div>
+<details class="big" open><summary>Which sounds are missing from each language</summary>
+<p class="lead"><span>Consonants compared with English. English is the odd one: its two “th” sounds each turn up in only about 1 language in 20, and so does its r.</span></p>
+<p><label>Show <select id="pick"></select></label></p>
+<div class="scroll"><table class="stack"><thead><tr><th>Language</th><th>English sounds it lacks</th><th>Sounds it has that English lacks</th></tr></thead><tbody id="ph"></tbody></table></div>
+<p class="note" style="margin-top:16px">From PHOIBLE, a database of sound inventories. Linguists analyze the same language differently, so where its sources disagree this follows the majority. A close match counts as having the sound, and some “missing” sounds still turn up in loanwords. “b d g” listed as missing usually means the language has similar sounds made without the voice.</p></details>
+<details><summary style="cursor:pointer;font-weight:800;padding:10px 0">What the symbols mean</summary><div class="grid" id="key"></div></details></section>
+<section class="e" id="phonology"><h2>Phonology for beginners</h2>
+<p class="lead"><span>Phonetics asks how a sound is physically made. Phonology asks which differences a language cares about, and what its rules are for combining sounds.</span></p><div class="grid" id="pg"></div></section>
+<section class="a" id="syntax"><h2>How each language orders a sentence</h2>
+<p class="lead"><span>Syntax is the system for building sentences. The simplest way to compare languages is the usual order of three parts: who does it, the action, and what it is done to.</span></p><div class="grid" id="sy"></div>
+<details class="big" open><summary>Every language beside English</summary><p>English says “red house” and “in the house”. This shows which languages do the same.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Language</th><th>Usual order</th><th>Adjective goes</th><th>Words like “in” go</th></tr></thead><tbody id="st"></tbody></table></div>
+<p class="note" style="margin-top:16px">From the World Atlas of Language Structures (WALS). Blank means the atlas has no entry. Languages allow other orders for emphasis or in questions. Javanese was not in the atlas, so its order is from general knowledge.</p></details></section>
+<section class="f" id="twins"><h2>Same idea, separate origins</h2>
+<p class="lead"><span>Sometimes unrelated cultures land on the same word, sound or saying. Some of it is biology, some is shared experience, and some is pure luck.</span></p><div class="grid" id="tw"></div></section>
+<section class="b" id="families"><h2>The world’s major language families</h2>
+<p class="lead"><span>Each language is shown with the script it uses and its word for “three”. Relatives look alike because they inherited the word. Nobody has proved that the separate families share an ancestor, so this is a forest, not one tree.</span></p><div class="fam" id="fa"></div></section>
+<footer><h3>Sources and limits</h3><ul>
+<li>Word histories: <a href="https://github.com/jmsv/ety-python">Etymological Wordnet via ety</a> and <a href="https://github.com/huangxp12/rootdict">RootDict</a>, both drawn from <a href="https://en.wiktionary.org/">Wiktionary</a> (CC BY-SA), and Webster’s 1913 dictionary via GCIDE, with about 500 common words corrected by hand. The paths were traced automatically, so expect some mistakes. Check anything important on <a href="https://www.etymonline.com/">Etymonline</a> or in the OED.</li>
+<li>Each word is counted once, under the language it entered English from. A Latin word that arrived through French counts as French.</li>
+<li>1973 dictionary survey: Finkenstaedt and Wolff, <i>Ordered Profusion</i>, as reported by <a href="https://en.wikipedia.org/wiki/Foreign-language_influences_in_English">Wikipedia</a>.</li>
+<li>Methods: <a href="https://en.wikipedia.org/wiki/Etymology">Wikipedia on etymology</a> and Philip Durkin’s <a href="https://users.pfw.edu/dfleming/_HEL2022/Durkin_Etymologych1.pdf"><i>Oxford Guide to Etymology</i>, chapter 1</a>.</li>
+<li>Separate origins: <a href="https://en.wikipedia.org/wiki/False_cognate">false cognates</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3832628/">the “Huh?” study</a>, <a href="https://en.wikipedia.org/wiki/Tone_(linguistics)">tone</a> and <a href="https://www.theworldofchinese.com/2021/10/parallel-idioms-that-cross-language-barriers/">parallel idioms</a>.</li>
+<li>Sentence order: <a href="https://wals.info/chapter/81">WALS</a>, chapters 81, 85 and 87. Phonology: <a href="https://opentextbc.ca/psyclanguage/chapter/describing-sounds/">Psychology of Language</a>. Old English word order: <a href="https://www.cambridge.org/core/product/68E972218DBF4C81F6FDEFC21C1E2881">Los on verb-second</a>.</li>
+<li>The chart was tuned on half of the __B__ base words and scored on the other half. A guess counts as right when the record shows that source.</li>
+<li>Sounds: <a href="https://phoible.org/">PHOIBLE</a>. Families: <a href="https://glottolog.org/">Glottolog</a>. Words for “three”: <a href="https://github.com/numeralbank">Numeralbank</a>. Scripts checked against <a href="https://www.worldswritingsystems.org/">worldswritingsystems.org</a>, which lists scripts rather than languages.</li></ul></footer>
+<script>
+{
+const S=__SHARES__,LANGS=__LANGS__,CL=__CLUES__;
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const NAME={oe:'Old English',me:'Middle English',on:'Old Norse',fr:'French',la:'Latin',gr:'Greek',nl:'Dutch and Low German',de:'German',it:'Italian',es:'Spanish and Portuguese',ce:'Celtic',ar:'Arabic',fa:'Persian',in:'Languages of India',tu:'Turkish',he:'Hebrew',ja:'Japanese',zh:'Chinese',ml:'Malay',ru:'Russian',na:'Languages of the Americas',yi:'Yiddish',cs:'Czech',other:'Another language',un:'Coined or uncertain'};
+const INFO={oe:'What the Angles and Saxons spoke. It supplies the small words and the body, home and farm: the, water, hand, house.',on:'Brought by Viking settlers from the 800s on. It gave English they, sky, egg, take and wrong.',fr:'Arrived with the Normans after 1066, then kept coming. Law, government, food and fashion are full of it.',la:'Came in through the church, then in floods through scholars from the 1500s. Most French words go back to it too.',gr:'Mostly science, medicine and ideas, often passed along through Latin and French first.',nl:'Traders, sailors and brewers across the North Sea: boss, deck, skipper, cookie.',de:'Later borrowings, often about food, minerals and thought.',it:'Music, art, banking and food.',es:'Often words picked up in the Americas and passed on.',rest:'Celtic, Arabic, Persian, Japanese, the languages of India and more, plus words that were coined or that nobody can trace.'};
+const BANDS=[['100','100 most common words'],['1000','1,000 most common'],['all','All __N__ traced words'],['fw','1973 dictionary survey']];
+S.fw={oe:20.1,on:1.8,nl:1.1,fr:28.3,la:28.2,gr:5.3};
+const N={oe:[170,330,'l'],on:[190,190,'l'],nl:[200,480,'l'],de:[330,600,'l'],fr:[1060,240,'r'],la:[1060,390,'r'],gr:[1020,530,'r'],it:[905,120,'r'],es:[890,630,'r'],rest:[620,640,'b']};
+const COL={oe:'#ffd24a',on:'#ffe9a8',nl:'#ffb59f',de:'#ffc9c2',fr:'#a3daf4',la:'#6cc3e8',gr:'#8fe0c8',it:'#cfe9f7',es:'#cfe9f7',rest:'#c9c6ea'};
+const RULES=__RULES__.map(r=>[r[0],r[1],new RegExp(r[2]),r[3]]),PEEL=new RegExp(__PEEL__),ACC=__ACCR__,STEP=__STEP__;
+const CLS={G:['Old English, or a Germanic cousin','#ffd24a'],R:['French or Latin','#a3daf4'],K:['Greek, often through Latin','#8fe0c8'],O:['Taken whole from Latin, Greek, Italian, Spanish or farther away','#ffc9c2']};
+let band='1000',cur='oe',W=null,IX={},RO={};
+const val=(b,k)=>k=='rest'?Math.max(0,100-Object.keys(N).filter(x=>x!='rest').reduce((n,x)=>n+(S[b][x]||0),0)):S[b][k]||0;
+const pct=v=>v==0?'0%':v<1?'under 1%':Math.round(v)+'%';
+function draw(){
+ const cx=620,cy=350;let o='',n='';
+ const arc=(x1,y1,x2,y2,c,w,d)=>{const m=(x1+x2)/2;return `<path d="M${x1} ${y1}C${m} ${y1} ${m} ${y2} ${x2} ${y2}" fill="none" stroke="${c}" stroke-width="${w}" ${d?'stroke-dasharray="2 9"':''} stroke-linecap="round"/>`};
+ o+=`<path d="M620 62C400 62 170 90 170 290M620 62C840 62 1060 80 1060 200M1105 280C1190 300 1190 350 1125 385" fill="none" stroke="#8d8ac4" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>`;
+ for(const k in N){const[x,y,s]=N[k],v=val(band,k);o+=s=='b'?`<path d="M${x} ${y}V${cy}" stroke="${COL[k]}" stroke-width="${Math.max(2,v*1.5)}"/>`:arc(x,y,cx,cy,COL[k],Math.max(2,v*1.5),v==0)}
+ for(const k in N){const[x,y]=N[k],nm=k=='rest'?'Everywhere else':k=='nl'?'Dutch, Low German':k=='es'?'Spanish, Portuguese':NAME[k],w=Math.max(150,nm.length*11+34),v=val(band,k);
+  n+=`<g role="button" tabindex="0" data-k="${k}" aria-label="${nm}, ${pct(v)}"><rect x="${x-w/2}" y="${y-38}" width="${w}" height="76" rx="10" fill="${COL[k]}" ${k==cur?'stroke="#fff" stroke-width="6"':''}/><text x="${x}" y="${y-8}" text-anchor="middle" font-size="19" font-weight="600" style="fill:#1c1a52">${nm}</text><text x="${x}" y="${y+24}" text-anchor="middle" font-size="27" font-weight="800" style="fill:#1c1a52">${pct(v)}</text></g>`}
+ $('tree').innerHTML=o+n+`<circle cx="${cx}" cy="${cy}" r="92" fill="#b0103c"/><text x="${cx}" y="${cy+12}" text-anchor="middle" font-size="38" style="font-family:'Bowlby One'">English</text><rect x="470" y="30" width="300" height="64" rx="10" fill="#3a3870"/><text x="620" y="57" text-anchor="middle" font-size="19" font-weight="600">Proto-Indo-European</text><text x="620" y="81" text-anchor="middle" font-size="16">shared ancestor, about 4000 BC</text><text x="292" y="92" font-size="16" text-anchor="middle">Germanic branch</text><text x="1010" y="66" font-size="16" text-anchor="middle">Italic branch</text>`;
+ $('bands').innerHTML=BANDS.map(([k,t])=>`<button type="button" data-b="${k}" aria-pressed="${k==band}">${t}</button>`).join('');panel()}
+const src=w=>w[1].split('.')[0],grp=k=>k in N?k:'rest';
+const btn=w=>`<button type="button" class="w" data-w="${esc(w)}">${esc(w)}</button>`;
+function panel(){let ex='';if(W){const l=W.filter(w=>!w[4]&&w[0].length>2&&grp(src(w))==cur).slice(0,26);ex=`<div>${l.map(w=>btn(w[0])).join('')}</div>`}
+ $('panel').innerHTML=`<h3>${cur=='rest'?'Everywhere else':NAME[cur]}</h3><p>${INFO[cur]}</p>${ex}`}
+const root=w=>w[5]?`<li class="rt"><small>Proto-Indo-European</small><strong>${esc(w[5])}</strong><small>“${esc(RO[w[5]])}”</small></li>`:'';
+
+const syl=w=>{w=w.replace(/([^aeiouyl])es?$/,'$1');return Math.max(1,(w.match(/[aeiouy]+/g)||[]).length)};
+const peel=w=>{for(let i=0;i<2;i++){const m=w.match(PEEL);if(!m||(w.endsWith('ss')&&m[0]=='s')||/(ous|us|is)$/.test(w))return w;const s=w.slice(0,m.index),n=s.length;let k=null;for(const c of[s,s+'e',n>1&&s[n-1]==s[n-2]?s.slice(0,-1):s,s.endsWith('i')?s.slice(0,-1)+'y':s])if(IX[c]&&c.length>2){k=c;break}if(!k)return w;w=k}return w};
+const guess=w=>{const p=peel(w),s=syl(p);for(const[i,r]of RULES.entries())if((r[3]==-1&&s==1)||(r[3]>0&&s>=r[3]&&r[2].test(p)))return{i,p,a:r[1],m:r[2].source=='(?:)'?'':p.match(r[2])[0]}};
+window.guess=guess;
+function flow(g,q){$('flow').innerHTML=`<li class="${g?'no':''}"><span class="n">0</span><div class="q"><h3>Peel it first</h3><p>Take off English endings (-s, -ed, -ing, -ly, -ness, -ful) and split compounds.</p>${g&&g.p!=q?`<p class="m">${esc(q)} becomes ${esc(g.p)}</p>`:''}</div></li>`+STEP.map((s,i)=>{const r=RULES[i],c=CLS[r[1]],h=g&&g.i==i;return `<li class="${h?'hit':g&&i<g.i?'no':''}"><span class="n">${i+1}</span><div class="q"><h3>${s[0]}</h3><p>${s[1].replace(/-\w+|\w+-/g,x=>`<span style="white-space:nowrap">${x}</span>`)}</p>${h&&g.m?`<p class="m">${esc(g.p)} has “${esc(g.m)}”</p>`:h?`<p class="m">${esc(g.p)} stops here</p>`:''}</div><span class="arr"></span><div class="ans" style="background:${c[1]}"><strong>${c[0]}</strong><p>Right ${ACC[r[0]]}% of the time</p></div></li>`}).join('')}
+const fits=(a,w)=>{const c=w[1].split('.'),s=c[0],G=['oe','on','nl','de','yi'].includes(s);return{G,R:s=='fr'||s=='la',K:c.includes('gr'),O:!G&&s!='fr'}[a]};
+const find=q=>{if(IX[q])return[IX[q],''];const p=peel(q);if(IX[p])return[IX[p],p];const m=q.match(/^(un|re|dis|mis|over|out|non)(.{3,})$/);if(m){const b=IX[m[2]]||IX[peel(m[2])];if(b)return[b,b[0]]}return[]};
+function show(q,scroll){q=q.trim().toLowerCase().replace(/[^a-z'-]/g,'');if(!W)return;if(!q){flow();$('verdict').textContent='';$('res').textContent='';return}
+ const[w,via]=find(q),g=guess(q);flow(g,q);
+ $('verdict').innerHTML=`Step ${g.i+1} decides it. Likely source: <strong>${CLS[g.a][0]}</strong>. `+(!w?'No record to check it against.':w[1]=='un'?'The record says it was coined or its origin is uncertain.':`The record says <strong>${NAME[w[1].split('.')[0]]}</strong>${w[1].includes('.')?', and '+NAME[w[1].split('.').pop()]+' before that':''}, ${fits(g.a,w)?'so the chart is right about where English got it.':'so this word fools the chart.'}`);
+ if(!w){$('res').innerHTML=`<p>“${esc(q)}” isn’t in the record. Try its basic form, or look on <a href="https://www.etymonline.com/search?q=${encodeURIComponent(q)}">Etymonline</a>.</p>`;return}
+ const s=w[1].split('.'),f=w[2].split('|');let li=`<li><small>English</small><strong>${esc(w[0])}</strong></li>`;
+ if(w[4])li+=`<li><small>built on</small><strong>${esc(w[4])}</strong></li>`;
+ if(w[3]&&w[3]!=f[0])li+=`<li><small>Middle English</small><strong>${esc(w[3])}</strong></li>`;
+ s.forEach((k,i)=>li+=`<li><small>${NAME[k]}</small>${f[i]&&k!='un'?`<strong dir="auto">${esc(f[i])}</strong>`:''}</li>`);li+=root(w);
+ const sib=w[5]?W.filter(x=>x[5]==w[5]&&x[0]!=w[0]&&!x[4]&&x[0]!=w[4]).slice(0,14):[];
+ $('res').innerHTML=`${via?`<p>“${esc(q)}” isn’t listed on its own. This is <strong>${esc(via)}</strong>, the word inside it.</p>`:''}<ol class="steps">${li}</ol>${w[6]?`<p style="max-width:80ch;margin-inline:0"><b class="h">Webster’s, 1913:</b> ${esc(w[6])}</p>`:''}${sib.length?`<h3>Distant relatives from the same root</h3><div>${sib.map(x=>btn(x[0])).join('')}</div>`:''}<p class="note">${w[7]==2?'Checked by hand, or at least two sources agree on where English got this word.':'Traced automatically, and the sources differ or only one covers it.'}</p>`;
+ if($('q').value.trim().toLowerCase()!=q)$('q').value=q;if(scroll)$('q').scrollIntoView({block:'center'})}
+const go=w=>{history.replaceState(null,'','#word-'+w);show(w,1)};
+function sug(){const q=$('q').value.trim().toLowerCase();if(!W)return;const l=q?W.filter(w=>w[0].startsWith(q)).slice(0,8).map(w=>w[0]):['window','coffee','disaster','knight','robot','philosophy','three','government'].filter(w=>IX[w]);$('sug').innerHTML=l.map(btn).join('')}
+$('cl').innerHTML=CL.map(c=>`<div><h3>${c[0]}</h3><div class="meter"><i style="width:${c[2]}%"></i></div><p><b>${c[2]}%</b> ${c[1]}</p><p>${c[3]}</p>${c[4]?`<p>Exceptions: ${c[4]}</p>`:''}</div>`).join('');
+$('me').innerHTML=__METHODS__.map(m=>`<li><div><h3>${m[0]}</h3><p>${m[1]}</p><p>${m[2]}</p></div></li>`).join('');
+$('mo').innerHTML=__MOUTH__.map(m=>`<div><h3>${m[0]}</h3><div class="ipa">${m[1]}</div><p>${m[2]}</p><p>${m[3]}</p></div>`).join('');
+$('tw').innerHTML=__TWINS__.map(m=>`<div><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join('');
+const KEY=__KEY__,SY=__SY__;
+$('pg').innerHTML=__PG__.map(m=>`<div><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join('');
+const ORD=__ORD__,ow=(o)=>[...o].map(c=>`<span class="${c}">${{S:'I',V:'eat',O:'apples'}[c]}</span>`).join('');
+$('sy').innerHTML=ORD.map(o=>`<div><h3>${o[1]}</h3>${o[2]?`<div class="ord">${ow(o[2])}</div>`:''}<p>${o[3]}</p><p>${LANGS.filter(l=>SY[l[2]][0]==o[0]).map(l=>l[2]).join(', ')}.</p></div>`).join('');
+$('st').innerHTML=LANGS.map(l=>{const s=SY[l[2]],o=ORD.find(x=>x[0]==s[0]);return `<tr><td><strong>${l[2]}</strong></td><td data-l="Order">${o?o[4]:''}</td><td data-l="Adjective">${s[1]?{before:'before the noun',after:'after the noun',either:'either side'}[s[1]]:''}</td><td data-l="In">${s[2]?{before:'before the noun',after:'after the noun',both:'both ways'}[s[2]]:''}</td></tr>`}).join('');
+$('key').innerHTML=Object.entries(KEY).map(([k,v])=>`<p><b>${v[0]}</b> ${v[1]}</p>`).join('');
+const pl=LANGS.filter(l=>l[6]);
+$('pick').innerHTML='<option value="">all languages</option>'+pl.map(l=>l[2]).sort().map(n=>`<option>${n}</option>`).join('');
+const phr=()=>{const v=$('pick').value;$('ph').innerHTML=pl.filter(l=>!v||l[2]==v).map(l=>`<tr><td><strong>${l[2]}</strong></td><td class="i" data-l="Lacks">${l[6].map(x=>x=='ɹ'?'English r':x).join(' &nbsp;')}</td><td data-l="Has extra">${l[7].map(x=>KEY[x][0]).join(', ')}</td></tr>`).join('')};phr();if(innerWidth<600)for(const d of document.querySelectorAll('details.big'))d.open=false;$('pick').onchange=phr;
+const F={};for(const l of LANGS)((F[l[0]]??={})[l[1]]??=[]).push(l);
+$('fa').innerHTML=Object.entries(F).map(([f,b])=>`<div class="${f=='Indo-European'?'big':''}"><h3 style="font:400 26px/1.15 'Bowlby One',sans-serif">${f}</h3><p>${__FN__[f]||''}</p><div class="br">${Object.entries(b).map(([n,l])=>`<section>${n?`<h3>${n}</h3>`:''}<ul>${l.map(x=>`<li>${x[2]} <span class="own" dir="auto">${x[4]}</span>${x[5]?' '+x[5]:''} <small>${x[3]}</small></li>`).join('')}</ul></section>`).join('')}</div></div>`).join('');
+document.addEventListener('click',e=>{const t=e.target.closest('[data-w],[data-b],[data-k]');if(!t)return;const d=t.dataset;if(d.w)go(d.w);else if(d.b){band=d.b;draw()}else{cur=d.k;draw()}});
+$('tree').addEventListener('keydown',e=>{const g=e.target.closest('[data-k]');if(g&&(e.key=='Enter'||e.key==' ')){e.preventDefault();cur=g.dataset.k;draw();$('tree').querySelector(`[data-k=${cur}]`).focus()}});
+$('q').addEventListener('input',()=>{sug();show($('q').value)});flow();
+$('q').addEventListener('keydown',e=>{if(e.key=='Enter'){const q=$('q').value.trim().toLowerCase();if(q)go(q.replace(/[^a-z-]/g,''))}});
+const fromHash=s=>{const m=location.hash.match(/^#word-([a-z-]+)$/);if(m)show(m[1],s)};addEventListener('hashchange',()=>fromHash(1));
+draw();
+const sc=document.createElement('script');sc.src='words.js';sc.onload=()=>{const d=window.WORDS;W=d.words;RO=d.roots;for(const w of W)IX[w[0]]=w;$('load').textContent=W.length.toLocaleString('en-US')+' words are in the record.';panel();sug();if(/^#word-/.test(location.hash))fromHash(1);else if($('q').value)show($('q').value);else show('window')};sc.onerror=()=>$('load').textContent='The word list did not load. Keep words.js beside this page, then reload.';document.body.append(sc);
+}
+</script></body></html>

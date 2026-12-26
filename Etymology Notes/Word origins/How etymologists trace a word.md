@@ -1,0 +1,30 @@
+---
+tags: [etymology]
+---
+Part of [[Word origins]].
+
+# How etymologists trace a word
+
+No source I found counts how often each method is used. The order is a judgment: first the methods that standard descriptions of the field lean on most.
+
+1. **Read old texts.** Find the earliest written uses and follow the spelling and meaning forward. This is called philology. **sad** was Old English *sæd*, “satisfied, full”. Later texts show it drifting to “weary”, then “sorrowful”.
+
+2. **Compare related languages.** Line up matching words in sister languages to work out the ancestor. This is the comparative method. English **three**, German *drei*, Latin *tres* and Sanskrit *trayas* point back to *tréyes.
+
+3. **Apply sound laws.** Sounds shift in regular patterns, so a real match has to follow the pattern. This is where phonetics comes in. Latin p, t, k match English f, th, h: *pater* and **father**, *tres* and **three**, *cornu* and **horn**.
+
+4. **Track loanwords.** Work out who borrowed the word, from whom and when. **friar** came from Old French *frere*, from Latin *frater*, “brother”.
+
+5. **Break the word into parts.** Split off prefixes, suffixes and compounds. This is morphology. **window** is Old Norse *vindauga*: *vindr* “wind” plus *auga* “eye”.
+
+6. **Study shifts in meaning.** Check that the change in sense is a kind that happens elsewhere. This is semantics. **bead** first meant “prayer”, then the small balls used to count prayers.
+
+7. **Use dialects and maps.** Regional forms keep older sounds and show where a word spread. Old English gave southern England *ey* for “egg”. The Norse form **egg** spread from the north and won.
+
+8. **Look at the thing itself.** History and objects explain names. German scholars call this *Wörter und Sachen*, “words and things”. **sandwich** is named after the Earl of Sandwich, which no sound law could tell you.
+
+9. **Look at how people use it.** Everyday use wears words down. This is pragmatics, and it supports the other methods. **goodbye** is a worn-down “God be with ye”.
+
+10. **Rule out coincidence.** Two words can match by chance, so a lookalike proves nothing on its own. English **have** and Latin *habere* mean the same and look related. They come from different roots.
+
+Sources: [Wikipedia on etymology](https://en.wikipedia.org/wiki/Etymology), [Durkin, *Oxford Guide to Etymology*, chapter 1](https://users.pfw.edu/dfleming/_HEL2022/Durkin_Etymologych1.pdf)

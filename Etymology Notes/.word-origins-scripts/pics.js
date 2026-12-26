@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:900},deviceScaleFactor:2});await p.goto('file://'+__dirname+'/page/index.html',{waitUntil:'networkidle'});await p.waitForTimeout(800);
+await p.click('[data-b=all]');await p.locator('#tree').screenshot({path:'english-word-tree.png'});
+await p.fill('#q','');await p.evaluate(()=>{document.activeElement.blur();for(const s of ['nav','#q','#sug','#verdict','.lead'])document.querySelector('header '+s).style.display='none'});await p.locator('header').screenshot({path:'word-origins-chart.png'});await b.close()})()
