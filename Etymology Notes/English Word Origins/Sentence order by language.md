@@ -1,39 +1,39 @@
 ---
 tags: [etymology]
 ---
-Part of [[Word origins]].
+Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
 
 # Sentence order by language
 
-The usual order of three parts: who does it, the action, and what it is done to.
+The usual order of three parts. The subject (S) does it, the verb (V) is the action, and the object (O) is what it is done to.
 
 ## I eat apples
 
-**Doer, action, thing.** English is here, along with modern French.
+**SVO: subject, verb, object.** English is here, along with modern French. Danish, Swedish, Norwegian and Icelandic also keep the verb second when something other than the subject comes first.
 
 English, Danish, Norwegian, Swedish, Icelandic, French, Spanish, Portuguese, Italian, Romanian, Albanian, Lithuanian, Russian, Ukrainian, Bulgarian, Polish, Czech, Serbo-Croatian, Hebrew, Hausa, Swahili, Zulu, Yoruba, Igbo, Mandarin, Cantonese, Indonesian, Javanese, Finnish, Estonian, Vietnamese, Khmer, Thai, Lao
 
 ## I apples eat
 
-**Doer, thing, action.** The most common order in the atlas: 564 of 1,376 languages, against 488 for the English order. Latin usually leaned this way too.
+**SOV: subject, object, verb.** The most common order in the atlas: 564 of 1,376 languages, against 488 for SVO. Latin usually leaned this way too.
 
 Persian, Kurdish, Hindi, Urdu, Punjabi, Bengali, Marathi, Amharic, Somali, Burmese, Tibetan, Turkish, Azerbaijani, Uzbek, Tamil, Malayalam, Kannada, Telugu, Japanese, Korean, Mongolian, Georgian, Basque, Quechua, Navajo
 
 ## Eat I apples
 
-**Action first.** The verb opens the sentence.
+**VSO: verb, subject, object.** The verb opens the sentence. Arabic here means the formal, written kind. Everyday spoken Arabic leans toward SVO.
 
 Irish, Welsh, Arabic, Tagalog, Māori, Hawaiian
 
 ## Eat apples I
 
-**Action first, doer last.** Rare: 25 languages in the atlas.
+**VOS: verb, object, subject.** Rare: 25 languages in the atlas.
 
 Malagasy
 
-## I eat apples, but “because I apples eat”
+## I eat apples, … because I apples eat
 
-**Verb second, then verb last.** A main sentence puts the verb second. In a clause after a word like “because”, it moves to the end. Old English did much the same.
+**SVO, then SOV after words like “because”.** A main sentence puts the verb second. After a word like “because”, the verb moves to the end. Old English was partly like this.
 
 Dutch, German
 

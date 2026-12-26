@@ -44,6 +44,10 @@ def gc(w,depth=0):
             if c and (not seq or seq[-1]!=c):seq.append(c)
         if seq==['me'] :seq=[]
         s=[x for x in seq if x!='me']
+        if 'in' in s[1:]:s=s[:s.index('in',1)]
+        for z,nm in(('gr','Gr'),('de','G'),('nl','D|LG|OD'),('es','Sp|Pg'),('ce','W|Ir|Gael|Celt')):
+            if z in s[1:] and not re.search(r'(?:fr\.|from|,)\s+(?:'+nm+r')\.',head):s=s[:s.index(z,1)]
+        if s and s[0]=='la' and re.match(r'(It|Sp|Pg)\. ',head):s=[{'It':'it'}.get(head[:2],'es')]+s
         if s:return s,e
         m=re.search(r'(?:See|From|Fr\.|fr\.)\s+\{([A-Za-z\-]+)\}',e) or (re.search(r'\{([A-Za-z\-]+)\}',e) if depth==0 else None)
         if m and depth<3 and m[1].lower()!=w:

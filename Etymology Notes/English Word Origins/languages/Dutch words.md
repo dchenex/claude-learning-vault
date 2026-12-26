@@ -1,7 +1,7 @@
 ---
 tags: [etymology]
 ---
-Part of [[Word origins]].
+Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
 
 # Dutch and Low German
 
@@ -11,7 +11,7 @@ Traders, sailors and brewers across the North Sea.
 | --- | --- |
 | 100 most common words | 0% |
 | 1,000 most common | under 1% |
-| All 17,351 traced words | 2% |
+| All 17,350 traced words | 2% |
 | 1973 dictionary survey of about 75,000 words | 1% |
 
 **Clues:** No reliable spelling clue. Sea, trade and craft words are worth checking.
@@ -20,32 +20,32 @@ Traders, sailors and brewers across the North Sea.
 
 | Word | Form in Dutch and Low German | Proto-Indo-European root |
 | --- | --- | --- |
-| fuck | fokken |  |
-| kill | kil | *gʷelH-*, “throw, pierce” |
+| trade | trade |  |
 | luck | luc |  |
+| spot | spotte |  |
 | coffee | koffie |  |
 | boss | baas |  |
 | tea | thee |  |
 | pack | pak |  |
 | split | splitten |  |
+| switch | swijch |  |
+| mate | maet |  |
+| tip | tip |  |
 | grab | grabben |  |
 | package | pak |  |
+| clock | clocke |  |
+| kit | kitte |  |
 | deck | deck |  |
 | crap | krappen |  |
 | landscape | landschap | *lendʰ-*, “land, open country” |
+| strip | strippe |  |
 | poll | polle |  |
 | boom | boom |  |
 | packed | pak |  |
 | cruise | kruisen |  |
 | plug | plugge |  |
 | tattoo | taptoe |  |
-| drill | drillen |  |
-| cookie | koekje |  |
-| slim | slim |  |
-| sketch | schets | *seǵʰ-*, “hold” |
-| dope | doop | *dʰewbʰ-*, “deep” |
-| wagon | wagen | *weǵʰ-*, “ride, carry” |
 
-**More:** yacht
+**More:** drill, cookie, slim, sketch, dope, wagon, reef, yacht
 
-The words were traced automatically from the sources in [[Word origins]], so expect a few mistakes.
+The words were traced automatically from the sources in [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]], so expect a few mistakes.

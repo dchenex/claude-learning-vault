@@ -1,11 +1,11 @@
 ---
 tags: [etymology]
 ---
-Part of [[Word origins]].
+Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
 
 # Language families
 
-![[language-map.png]]
+![[Etymology Notes/English Word Origins/images/language-map.png]]
 
 Colored by the family of the most widely spoken home language today.
 
@@ -70,7 +70,7 @@ About 1.4 billion native speakers.
 
 ## Afro-Asiatic
 
-More than 500 million native speakers.
+About 500 million native speakers.
 
 - **Semitic**
 	- Arabic: 480 million, Arabic

@@ -1,7 +1,7 @@
 ---
 tags: [etymology]
 ---
-Part of [[Word origins]].
+Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
 
 # Greek
 
@@ -11,7 +11,7 @@ Mostly science, medicine and ideas, often passed along through Latin and French 
 | --- | --- |
 | 100 most common words | 0% |
 | 1,000 most common | under 1% |
-| All 17,351 traced words | 2% |
+| All 17,350 traced words | 2% |
 | 1973 dictionary survey of about 75,000 words | 5% |
 
 **Clues:** ph, rh, ps-, ch said “k”, -ology.
@@ -48,4 +48,4 @@ Mostly science, medicine and ideas, often passed along through Latin and French 
 
 **More:** pneumonia, asthma, energetic, tactic, exodus, perimeter, protagonist, pornography, drastic, symposium, gymnastics, archaeology, oasis, logos, pediatric, thyroid, cosmos, anthology, diaspora, kudos, taxis, chlorine, eureka, hypocritical, gastric, sclerosis, pediatrics, tau, orthodoxy, prosthetic, synergy, misogyny, magma, esoteric, anorexia, neuron, anthrax, pancreas, hegemony, nomadic, mantis
 
-The words were traced automatically from the sources in [[Word origins]], so expect a few mistakes.
+The words were traced automatically from the sources in [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]], so expect a few mistakes.

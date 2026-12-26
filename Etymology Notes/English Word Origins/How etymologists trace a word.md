@@ -1,7 +1,7 @@
 ---
 tags: [etymology]
 ---
-Part of [[Word origins]].
+Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
 
 # How etymologists trace a word
 

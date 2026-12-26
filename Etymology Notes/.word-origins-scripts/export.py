@@ -6,7 +6,7 @@ for x in open('gloss.txt').read().strip().split('|'):
 for r,v in json.load(open('dl/rd/rootdict-main/data/en/roots.en.json')).items():
     if r[0]=='*':GL[r]=v['gloss']
 AB=[(r'\bOE\.','Middle English'),(r'\bAS\.','Old English'),(r'\bOF\.','Old French'),(r'\bOHG\.','Old High German'),(r'\bMHG\.','Middle High German'),(r'\bLG\.','Low German'),(r'\bLL\.','Late Latin'),(r'\bNL\.','New Latin'),(r'\bOS\.','Old Saxon'),(r'\bOD\.','Old Dutch'),(r'\bOFries\.','Old Frisian'),(r'\bIcel\.','Icelandic'),(r'\bGoth\.','Gothic'),(r'\bSkr\.','Sanskrit'),(r'\bGr\.','Greek'),(r'\bDan\.','Danish'),(r'\bSw\.','Swedish'),(r'\bRuss\.','Russian'),(r'\bLith\.','Lithuanian'),(r'\bPg\.','Portuguese'),(r'\bPr\.','Provençal'),(r'\bSp\.','Spanish'),(r'\bIt\.','Italian'),(r'\bIr\.','Irish'),(r'\bGael\.','Scottish Gaelic'),(r'\bAr\.','Arabic'),(r'\bPer\.','Persian'),(r'\bTurk\.','Turkish'),(r'\bHind\.','Hindi'),(r'\bHeb\.','Hebrew'),(r'\bScand\.','Scandinavian'),(r'\bProv\.','dialect'),(r'\bprob\.','probably'),(r'\bperh\.','perhaps'),(r'\borig\.','originally'),(r'\bcf\.','compare'),(r'\bCf\.','Compare'),(r'\bfr\.','from'),(r'\bFr\.','From'),(r'\bp\. ?p\.','past participle'),(r'\bp\. ?pr\.','present participle'),(r'\bdim\.','diminutive'),(r'\bequiv\.','equivalent'),(r'\bL\.','Latin'),(r'\bF\.','French'),(r'\bG\.','German'),(r'\bD\.','Dutch'),(r'\bW\.','Welsh'),(r'\bE\.','English')]
-DI={'thorn':'þ','eth':'ð','ae':'æ','AE':'Æ','oe':'œ','root':'','imac':'ī','amac':'ā'}
+DI={'thorn':'þ','eth':'ð','ae':'æ','AE':'Æ','oe':'œ','root':'','aum':'ä','uum':'ü','oum':'ö','eum':'ë','ium':'ï','aring':'å','adeg':'å','imac':'ī','amac':'ā'}
 import unicodedata as U
 CM={'=':'\u0304','`':'\u0300',"'":'\u0301','^':'\u0302','"':'\u0308','~':'\u0303',',':'\u0327','.':'\u0323','u':'\u0306'}
 def dec(t):
@@ -18,6 +18,7 @@ def dec(t):
     for a,b in AB:t=re.sub(a,b,t)
     t=re.sub(r'\s*\?{2,}\.?','',t)  # cleangk
     t=re.sub(r"(?<=Greek )['`]?[a-z`^~'*,]+",lambda m:re.sub(r"[`^~'*]",'',m[0]),t)
+    t=re.sub(r'compareF\.','compare French',t)
     return re.sub(r'\s+',' ',t).strip()
 W=words(20000);out=[];cnt={}
 SRC={}
@@ -29,6 +30,14 @@ for i,w in enumerate(W):
     for x in s:
         y=next((q for a,q in r['forms'] if a==x),'')
         f.append(y if not y.startswith('-') else '')
+    # fill an empty first form from Webster's when it names one
+    g0=G.get(w) or G.get(b or '') or []
+    if g0 and not f[0]:
+        nm={'oe':'AS','fr':'OF|F','la':'L|LL|NL','on':'Icel','nl':'D|LG|OD','it':'It','es':'Sp|Pg','de':'G'}.get(s[0])
+        m=nm and re.search(r"\b(?:"+nm+r")\. ([^\s,;:.?()]{2,})",g0[0].split('kin to')[0])
+        if m:
+            q=dec(m[1])
+            if q.islower() and q.isalpha() and q not in('and','or','from','fr','word','origin','of','also','the'):f[0]=q
     me=next((q for a,q in r['forms'] if a=='me'),'')
     rootv=''
     for q in (w,b):

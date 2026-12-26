@@ -1,7 +1,7 @@
 ---
 tags: [etymology]
 ---
-Part of [[Word origins]].
+Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
 
 # Old Norse
 
@@ -9,9 +9,9 @@ Brought by Viking settlers from the 800s on. It gave English everyday words, eve
 
 | Word list | From Old Norse |
 | --- | --- |
-| 100 most common words | 6% |
+| 100 most common words | 5% |
 | 1,000 most common | 4% |
-| All 17,351 traced words | 3% |
+| All 17,350 traced words | 3% |
 | 1973 dictionary survey of about 75,000 words | 2% |
 
 **Clues:** sk- at the start, though only about half are Norse. A hard g before e or i, as in *get* and *gift*.
@@ -40,12 +40,12 @@ Brought by Viking settlers from the 800s on. It gave English everyday words, eve
 | club | klubba |  |
 | likely | líkligr |  |
 | happen | happ |  |
-| rate | hrata |  |
 | trust | traust |  |
 | seem | sœma |  |
+| crazy | krasa |  |
 | die | deyja |  |
-| husband | húsbóndi |  |
+| ball | bǫllr |  |
 
-**More:** kid, calling, gun, awesome, band, skin, score, window, bag, cast, till, gift, fellow, raise, sky, angry, leg, weak, wing, bond, guest, tight, cake, gap, awful, egg, gear, loose, anger, odd, skill, ugly, knife, root, drag, bulk, ski, booth, scare, sheer, steak, skirt, scrap, thrust, bait, slaughter, rotten, crawl, thrive, rift, tang, rag, wand, thrift, skid, slag, filly
+**More:** husband, kid, link, calling, gun, sister, awesome, band, skin, score, seat, window, bag, cast, till, gift, birth, fellow, raise, links, sky, loan, mistake, angry, leg, weak, smile, wing, bond, guest, tight, cake, lift, rid, gap, awful, egg, gear, loose, anger, odd, skill, ugly, knife, root, tho, creek, drag, bulk, ski, booth, skull, scare, sheer, steak, skirt, spike, scrap, thrust, bait, slaughter, rotten, crawl, thrive, rift
 
-The words were traced automatically from the sources in [[Word origins]], so expect a few mistakes.
+The words were traced automatically from the sources in [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]], so expect a few mistakes.
