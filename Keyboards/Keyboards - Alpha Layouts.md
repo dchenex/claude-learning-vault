@@ -1,0 +1,58 @@
+---
+tags: [keyboard, layout]
+updated: 2026-12-26
+---
+# Keyboards: Alpha Layouts
+
+| Layout | Made by | Keys changed from QWERTY | Main idea |
+|---|---|---|---|
+| Dvorak | August Dvorak, 1936 | 31 | Vowels on the left, consonants on the right |
+| Colemak | Shai Coleman, 2006 | 17 | Keeps QWERTY shortcuts, 74% of typing on the home row |
+| Colemak-DH | Colemak offshoot | | Moves D and H out of the center column |
+| Workman | OJ Bucao, 2010 | 21 | Less finger travel, fewer center-column reaches |
+
+## Drawbacks of QWERTY
+
+- Common letter pairs use the same finger ("ed"), one hand, or a jump over the home row.
+- Most typing falls on the left hand, which is the weaker one for most people.
+- Only 32% of typing is on the home row, with 52% on the top row and 16% on the bottom.
+
+![[heatmap-qwerty.png]]
+
+## Dvorak
+
+![[alpha-dvorak.png|700]]
+
+- 70% of typing is on the home row, 22% on the top row and 8% on the bottom.
+- The right hand does more of the work, and common letter pairs avoid adjacent fingers.
+- The original number row ran 7 5 3 1 9 0 2 4 6 8. Programmer Dvorak still uses that order:
+
+![[alpha-programmer-dvorak.png|700]]
+
+## Colemak
+
+![[alpha-colemak.png|700]]
+
+- Keeps all the non-letter keys and most common shortcuts.
+- Caps Lock becomes a second Backspace.
+- The name combines Coleman and Dvorak.
+
+Letter frequency:
+
+![[heatmap-colemak.png]]
+
+## Colemak-DH
+
+![[alpha-colemak-dh.png]]
+
+- D and H move to more comfortable positions.
+- G goes back to its QWERTY position.
+- The center column is used less.
+
+## Workman
+
+![[alpha-workman.png|700]]
+
+- Built on the idea that each finger has preferred movements. The index finger would rather curl in than stretch sideways.
+- Gives the two center columns low priority, like Colemak-DH.
+- Trade-off: more same-finger letter pairs.

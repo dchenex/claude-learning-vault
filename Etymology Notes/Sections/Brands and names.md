@@ -1,0 +1,16 @@
+# Brands and names
+
+Teflon, burrs and a Tom Swift novel.
+
+| Acronym | Stands for | Note |
+|---|---|---|
+| 3M | Minnesota Mining and Manufacturing | The three Ms; it started out as a mining company |
+| EPCOT | Experimental Prototype Community Of Tomorrow | Walt Disney first planned it as a real city |
+| FICO score | Fair, Isaac and COmpany | Named for two people, Bill Fair and Earl Isaac |
+| LEGO | LEg GOdt | Danish for "play well"; more of a blend than a strict acronym |
+| PTFE | PolyTetraFluoroEthylene | Better known as Teflon, the nonstick coating |
+| TASER | Thomas A. Swift's Electric Rifle | Named after a Tom Swift adventure book |
+| Velcro | VELours + CROchet | A blend of the French for "velvet" and "hook"; inspired by burrs stuck to a dog |
+| WD-40 | Water Displacement, 40th formula | It took 40 tries to get right |
+
+Back to [[Acronyms]]

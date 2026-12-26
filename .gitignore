@@ -1,0 +1,12 @@
+# Obsidian window layout: changes constantly and differs per computer
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Deleted notes, if Obsidian keeps them in the vault
+.trash/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

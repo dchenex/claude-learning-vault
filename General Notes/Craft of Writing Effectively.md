@@ -1,0 +1,10 @@
+# Craft of Writing Effectively
+
+Notes from [this lecture](https://www.youtube.com/watch?v=vtIzMaLkCaM).
+
+- **School teaches it wrong.** You learned to write for teachers who are paid to read you, to show what you know. Real-world writing is meant to change the reader's mind.
+- **Show value first.** Above all, the reader has to see that the writing is valuable to them.
+- **Write for specific readers,** not for everyone. Think about readers, not rules.
+- **Use their words.** Value words signal community and importance, and jargon shows you belong.
+- **Bring conflict.** Writing that introduces disagreement does better.
+- **Separate thinking from presenting.** Writing to work out your ideas is good, but it isn't necessarily what the reader wants to read.

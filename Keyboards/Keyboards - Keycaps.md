@@ -1,0 +1,48 @@
+---
+tags: [keyboard, keycaps]
+updated: 2026-12-26
+---
+# Keyboards: Keycaps
+
+## Profiles
+
+- **Sculpted:** each row has its own shape and height, so a cap only fits the row it was made for.
+- **Uniform:** every row is the same, so caps can go anywhere.
+
+| Profile | Height | Notes |
+|---|:-:|---|
+| SA | 16.5 mm | Spherical All-rows |
+| KAT | 13.5 mm | Sculpted. Keyreative All Touch, the brand's first profile |
+| OEM | 11.9 mm | Angled tops, common on pre-built keyboards |
+| Cherry | 9.4 mm | Like OEM but shorter |
+| XDA | 9.1 mm | |
+| KAM | 9.1 mm | By Keyreative with zFrontier |
+| DSA | 7.6 mm | DIN-compliant Spherical All-rows |
+| MT3 | | Deep sculpted dish. By Matteo Spinelli (Matt3o) |
+| DSS | | DIN-compliant Spherical Sculptured |
+| DCS | | DIN-compliant Cylindrical Sculptured |
+
+![[keycap-profiles.png|700]]
+
+## Materials
+
+- **ABS:** crisp legends and more colors, but goes shiny with use.
+- **PBT:** harder, rougher and deeper-sounding. Doesn't go shiny.
+- **POM (Delrin):** very hard-wearing, but expensive and uncommon.
+- **PC:** usually used for translucent caps.
+
+## Printing methods
+
+- **Doubleshot:** two plastics molded together, one for the legend. Needs a mold for each key.
+- **Dye-sublimation:** heat sets dye into the plastic to form the legend.
+- **Reverse dye-sublimation:** dyes the area around the legend instead.
+- **Pad printing:** ink pressed on with a rubber pad.
+- **Laser etching:** legends etched so light shines through, mostly for backlit caps.
+- **UV printing:** lacquer cured with UV light.
+
+## Other terms
+
+- **WoB / BoW:** white legends on black caps, or black on white.
+- **R2:** round 2, a second run of a keyset.
+- **ANSI / ISO:** the two main standards for physical layout.
+- **O-rings:** small rubber rings fitted to keycaps to soften the noise of bottoming out.

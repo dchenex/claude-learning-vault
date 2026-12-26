@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const R=process.argv[2];const b=await chromium.launch();const p=await b.newPage({viewport:{width:4400,height:6600}});await p.goto('file://'+R+'/canvas/project/Main.dc.html');await p.waitForTimeout(2500);
+console.log(await p.evaluate(()=>{const o=[...document.querySelectorAll('section')].map(s=>s.offsetWidth+'x'+s.offsetHeight);const f=[...document.querySelectorAll('section h3')].map(h=>h.parentElement).map(d=>[d.querySelector('h3').textContent,Math.round(d.lastElementChild.getBoundingClientRect().bottom-d.getBoundingClientRect().bottom)]).filter(x=>x[1]>0);return JSON.stringify([o[0],new Set(o).size,f])}));
+await p.screenshot({path:R+'/w.png'});await b.close()})()
