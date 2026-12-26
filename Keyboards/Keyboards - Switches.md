@@ -4,6 +4,8 @@ updated: 2026-12-26
 ---
 # Keyboards: Switches
 
+Back to [[Keyboards - Overview]].
+
 ## Types
 
 | Type | Feel | Good for |

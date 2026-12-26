@@ -47,4 +47,4 @@ If you try thousands of options and keep the one with the best score, that score
 
 - [[Philosophy]] card, under razors
 
-Related: [[Linear Regression]], [[Hypothesis Testing]]. Part of [[Statistics - Overview]].
+Related: [[Linear Regression]]. Part of [[Statistics - Overview]].

@@ -4,6 +4,8 @@ updated: 2026-12-26
 ---
 # Keyboards: Alpha Layouts
 
+Back to [[Keyboards - Overview]].
+
 | Layout | Made by | Keys changed from QWERTY | Main idea |
 |---|---|---|---|
 | Dvorak | August Dvorak, 1936 | 31 | Vowels on the left, consonants on the right |
@@ -48,6 +50,7 @@ Letter frequency:
 - D and H move to more comfortable positions.
 - G goes back to its QWERTY position.
 - The center column is used less.
+- For Vim on this layout, see [[Vim Commands]].
 
 ## Workman
 

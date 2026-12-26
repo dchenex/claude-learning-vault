@@ -1,3 +1,7 @@
+---
+tags: [etymology, acronyms]
+updated: 2026-12-26
+---
 # Detection and signals
 
 Send out a signal, or listen for one.

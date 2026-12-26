@@ -1,3 +1,7 @@
+---
+tags: [etymology, acronyms]
+updated: 2026-12-26
+---
 # Space and physics
 
 From the darkest matter to the darkest paint.
@@ -12,5 +16,7 @@ From the darkest matter to the darkest paint.
 | Tokamak | TOroidal'naya KAmera s MAgnitnymi Katushkami | Russian for "toroidal chamber with magnetic coils"; a doughnut-shaped fusion reactor |
 | Vantablack | Vertically Aligned NanoTube Array + black | An extremely dark black coating |
 | WIMP | Weakly Interacting Massive Particle | A dark matter candidate; its rival, MACHO, was named in reply |
+
+Related: [[Astronomy]], [[Physics and Math]] (the Higgs boson), [[Chemistry]] (fusion)
 
 Back to [[Acronyms]]

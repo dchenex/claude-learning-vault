@@ -1,3 +1,7 @@
+---
+tags: [etymology, acronyms, index]
+updated: 2026-12-26
+---
 # Acronyms
 
 88 acronyms worth remembering, and 7 impostors that never stood for anything.

@@ -70,4 +70,4 @@ The darts paper behind [[Dartboard Layout Comparison]] uses this method. Pros th
 - [Haugh and Wang, skill models for professional darts players](https://arxiv.org/abs/2302.10750v3)
 - [Efron and Morris, Stein's Paradox in Statistics (1977)](https://www.gwern.net/doc/statistics/bayes/1977-efron.pdf)
 
-Related: [[Hypothesis Testing]]. Part of [[Statistics - Overview]].
+Part of [[Statistics - Overview]].

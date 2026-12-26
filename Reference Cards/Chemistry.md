@@ -2,6 +2,7 @@
 tags: [reference-card, chemistry, nuclear]
 card: 2
 side: front
+updated: 2026-12-26
 ---
 
 # Chemistry

@@ -4,6 +4,8 @@ updated: 2026-12-26
 ---
 # Keyboards: Keycaps
 
+Back to [[Keyboards - Overview]].
+
 ## Profiles
 
 - **Sculpted:** each row has its own shape and height, so a cap only fits the row it was made for.
@@ -44,5 +46,5 @@ updated: 2026-12-26
 
 - **WoB / BoW:** white legends on black caps, or black on white.
 - **R2:** round 2, a second run of a keyset.
-- **ANSI / ISO:** the two main standards for physical layout.
+- **ANSI / ISO:** the two main standards for physical layout. See [[Keyboards - Sizes and Ergonomics]].
 - **O-rings:** small rubber rings fitted to keycaps to soften the noise of bottoming out.

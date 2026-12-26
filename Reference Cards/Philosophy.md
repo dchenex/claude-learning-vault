@@ -2,6 +2,7 @@
 tags: [reference-card, philosophy]
 card: 3
 side: back
+updated: 2026-12-26
 ---
 
 # Philosophy
@@ -37,7 +38,7 @@ Quotation marks are quotes; a leading ~ is a paraphrase.
 | Pragmatism | James | "Truth happens to an idea" |
 | Nihilism | Nietzsche | "God is dead" |
 | Language | Wittgenstein | \~ a word's meaning is its use |
-| [[Hypothesis Testing\|Falsifiability]] | Popper | "…to be refuted by experience" |
+| Falsifiability | Popper | "…to be refuted by experience" |
 | Existentialism | Sartre | "Existence precedes essence" |
 | Feminism | Beauvoir | \~ one becomes a woman |
 | Absurdism | Camus | "…imagine Sisyphus happy" |

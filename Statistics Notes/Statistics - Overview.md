@@ -18,7 +18,6 @@ Notes on the statistics ideas that already turn up in my reference cards, my oth
 
 - [[Linear Regression]]: fit a line and judge the fit
 - [[Error Propagation]]: how measurement uncertainty carries into a result
-- [[Hypothesis Testing]]: is the difference real, or luck?
 - [[Empirical Bayes]]: pull noisy averages toward the group
 - [[Overfitting and Occam's Razor]]: why the simplest good model wins
 

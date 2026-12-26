@@ -45,7 +45,7 @@ $$\text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V$$
 
 ## Link to physics
 
-It has the same form as the Boltzmann distribution, where the chance of a state with energy $E$ is proportional to $e^{-E/kT}$. That is where the name "temperature" comes from.
+It has the same form as the Boltzmann distribution, where the chance of a state with energy $E$ is proportional to $e^{-E/kT}$ ($k$ is on the [[Physics and Math]] card). That is where the name "temperature" comes from.
 
 ## Common mistakes
 

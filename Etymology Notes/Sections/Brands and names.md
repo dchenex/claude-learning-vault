@@ -1,3 +1,7 @@
+---
+tags: [etymology, acronyms]
+updated: 2026-12-26
+---
 # Brands and names
 
 Teflon, burrs and a Tom Swift novel.

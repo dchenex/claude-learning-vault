@@ -1,3 +1,7 @@
+---
+tags: [vim, shortcuts]
+updated: 2026-12-26
+---
 # Vim Commands
 
 ## Basics
@@ -65,6 +69,8 @@
 Example: `ciw` changes the word under the cursor.
 
 ## Colemak-DH version
+
+The layout is described in [[Keyboards - Alpha Layouts]].
 
 ![[vim-colemak-dh.png]]
 

@@ -1,3 +1,7 @@
+---
+tags: [etymology, acronyms]
+updated: 2026-12-26
+---
 # Body and thrills
 
 Sneezes, jumps and tingles.
@@ -12,5 +16,7 @@ Sneezes, jumps and tingles.
 | SCUBA | Self-Contained Underwater Breathing Apparatus | |
 | TENS unit | Transcutaneous Electrical Nerve Stimulation | The sticky pads that buzz sore muscles |
 | TKO | Technical KnockOut | The referee stops the fight, even if nobody is out cold |
+
+Related: [[Biology]] (DNA)
 
 Back to [[Acronyms]]

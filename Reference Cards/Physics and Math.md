@@ -2,6 +2,7 @@
 tags: [reference-card, physics, math]
 card: 1
 side: front
+updated: 2026-12-26
 ---
 
 # Physics and Math

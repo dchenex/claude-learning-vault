@@ -11,7 +11,7 @@ My Kyria layout, moved to the Keychron Orca Echo. The details are in:
 - [[Orca - Combos]]: symbols, brackets and shortcuts
 - [[Orca - Changes from the Kyria]]: what moved, what's new and what's gone
 
-The original is in [[Kyria - Overview]]. There is also an [interactive layout page](https://dchenex.github.io/zmk-config-orca/).
+The original is in [[Kyria - Overview]]. General keyboard notes are in [[Keyboards - Overview]]. There is also an [interactive layout page](https://dchenex.github.io/zmk-config-orca/).
 
 > [!info] Status
 > The keymap is written but hasn't been built or tested on a real board. When last checked (13 December 2026), Keychron hadn't published the ZMK board files it needs, and shipping was estimated for March to April 2027.

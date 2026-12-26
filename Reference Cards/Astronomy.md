@@ -2,6 +2,7 @@
 tags: [reference-card, astronomy, physics]
 card: 3
 side: front
+updated: 2026-12-26
 ---
 
 # Astronomy
@@ -54,7 +55,7 @@ Earth = 1 in every column.
 | Hubble's law                       | $v = H_0d$, $H_0 = 70$ km/s/Mpc                     |
 | Matter + dark matter + dark energy | 5% + 27% + 68%                                      |
 
-Constants are in [[Physics and Math]].
+Constants are in [[Physics and Math]]. Hubble's law is a fitted line, see [[Linear Regression]].
 
 ## Distances
 

@@ -8,7 +8,7 @@ Back to [[Orca - Overview]].
 
 A combo is two keys pressed at the same moment. Each one only fires if nothing was typed in the last 250 ms, so fast typing doesn't set them off by accident. `U` + `O` waits 500 ms, because "ou" is so common in normal words.
 
-All of these are on the same keys as on the Kyria.
+All of these are on the same keys as on the Kyria. See [[Kyria - Combos]].
 
 ![[orca-combos.png]]
 
