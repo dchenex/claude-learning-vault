@@ -18,7 +18,7 @@ $$\left(\frac{u_y}{y}\right)^2 = \left(a\,\frac{u_1}{x_1}\right)^2 + \left(b\,\f
 
 ## Worked example: stiffness of a steel bar
 
-In [ME 435L Lab 1](https://docs.google.com/document/d/1e8K_BSzGUMxSF-Twk8QgtTXCf6yCl3hIpGLWEHWyYV0/edit) we loaded a cantilever and worked out the modulus from the deflection:
+In ME 435L Lab 1 we loaded a cantilever and worked out the modulus from the deflection:
 
 $$E = \frac{F L^3}{3\,\delta\,I} \qquad I = \frac{b h^3}{12}$$
 

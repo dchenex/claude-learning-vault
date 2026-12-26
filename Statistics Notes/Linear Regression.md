@@ -15,7 +15,7 @@ $$y = mx + c \qquad m = \frac{\sum (x_i-\bar{x})(y_i-\bar{y})}{\sum (x_i-\bar{x}
 
 ## Worked example: bending three bars
 
-[ME 435L Lab 1](https://docs.google.com/document/d/1e8K_BSzGUMxSF-Twk8QgtTXCf6yCl3hIpGLWEHWyYV0/edit) hung weights from 0 to 1 lb on each bar and measured how far it bent. The slope, in inches per pound, gives the modulus.
+ME 435L Lab 1 hung weights from 0 to 1 lb on each bar and measured how far it bent. The slope, in inches per pound, gives the modulus.
 
 | Bar | Slope, in/lb | $R^2$ | $E$, million psi | Error against book value |
 |---|---|---|---|---|
