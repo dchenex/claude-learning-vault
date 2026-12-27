@@ -55,7 +55,7 @@ Earth = 1 in every column.
 | Hubble's law                       | $v = H_0d$, $H_0 = 70\ \text{km/s/Mpc}$                     |
 | Matter + dark matter + dark energy | $5\% + 27\% + 68\%$                                      |
 
-Constants are in [[Physics and Math]]. Hubble's law is a fitted line, see [[Linear Regression]].
+Constants are in [[Physics and Math]]. Hubble's law is a fitted line, see [[Statistics - Linear Regression]].
 
 ## Distances
 

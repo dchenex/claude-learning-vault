@@ -33,7 +33,7 @@ NOT uses input A only.
 
 ## Computing equations
 
-[[Entropy]]:
+[[Statistics - Entropy|Entropy]]:
 
 $$H = -\sum p\log_2 p$$
 
@@ -49,11 +49,11 @@ Nyquist sampling:
 
 $$f_s > 2f_{max}$$
 
-[[Bayes' Theorem|Bayes' theorem]]:
+[[Statistics - Bayes' Theorem|Bayes' theorem]]:
 
 $$P(A \mid B) = \frac{P(B \mid A)\,P(A)}{P(B)}$$
 
-Attention (uses [[Softmax|softmax]]):
+Attention (uses [[Statistics - Softmax|softmax]]):
 
 $$\text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V$$
 

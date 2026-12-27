@@ -51,12 +51,12 @@ Quotation marks are quotes; a leading ~ is a paraphrase.
 
 | Razor | Cue |
 |---|---|
-| [[Overfitting and Occam's Razor\|Occam]] | fewest assumptions wins |
+| [[Statistics - Linear Regression#Overfitting\|Occam]] | fewest assumptions wins |
 | Hanlon | stupidity before malice |
 | Hitchens | free to claim, free to dismiss |
 | Hume's guillotine | "is" can't prove "ought" |
 | Alder's laser sword | no experiment, no debate |
-| [[Bayes' Theorem\|Sagan]] | wild claims need wild proof |
+| [[Statistics - Bayes' Theorem\|Sagan]] | wild claims need wild proof |
 | Grice | hear meaning, not words |
 
 ## Thought experiments
@@ -68,9 +68,9 @@ Quotation marks are quotes; a leading ~ is a paraphrase.
 | Bootstrap | who wrote it first? |
 | Zeno's dichotomy | half, then half again… |
 | Liar | this sentence is false |
-| [[Monty Hall Problem\|Monty Hall]] | switch or stay? |
+| [[Statistics - Monty Hall Problem\|Monty Hall]] | switch or stay? |
 | Grandfather | undo your birth? |
-| [[Expected Value\|Prisoner's dilemma]] | betray or trust? |
+| [[Statistics - Expected Value\|Prisoner's dilemma]] | betray or trust? |
 | Hilbert's hotel | room for one more? |
 | Twins | which one is older? |
 | Olbers | why is night dark? |
@@ -78,7 +78,7 @@ Quotation marks are quotes; a leading ~ is a paraphrase.
 
 ## Fermi paradox and the Drake equation
 
-Where is everybody? For how uncertain the answer is, see [[Error Propagation]].
+Where is everybody? For how uncertain the answer is, see [[Statistics - Error Propagation]].
 
 $$N = R_* \times f_p \times n_e \times f_l \times f_i \times f_c \times L$$
 

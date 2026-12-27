@@ -34,7 +34,7 @@ The spokes show how many points each pair of neighbors adds to the pro-weighted 
 | Pro finishing chance | Higher | 78.2% | 78.2% | 78.2% |
 | Club player finishing chance | Higher | **29.7%** | 29.4% | 29.4% |
 
-The new board is best or tied for best on 6 of 9. The comparison favors it, because it was searched for using several of these scores (see [[Overfitting and Occam's Razor]]). Matt was working to his own rules, including some not scored here.
+The new board is best or tied for best on 6 of 9. The comparison favors it, because it was searched for using several of these scores (see [[Statistics - Linear Regression#Overfitting|overfitting]]). Matt was working to his own rules, including some not scored here.
 
 ## Checkout routes
 
@@ -55,12 +55,12 @@ It has the highest pro-weighted score of any layout that meets all of these rule
 
 - **Total penalty:** add up the differences between neighboring numbers. The maximum is 200, reached only when high numbers (11–20) and low numbers (1–10) alternate all the way round. That leaves 658,409,472,000 boards.
 - **Its weakness:** it ignores where the big gaps are and which numbers players aim at. That's why balance and pro weighting were added.
-- **[[Pareto Front and 80-20 Rule|Pareto front]]:** the set of options where improving one goal means making another worse. The math finds the front, and choosing a point on it is a judgment call.
+- **[[Statistics - Pareto Front and 80-20 Rule|Pareto front]]:** the set of options where improving one goal means making another worse. The math finds the front, and choosing a point on it is a judgment call.
 - **Layout and finishing:** a pro's misses nearly always stay inside the number they aimed at, so the layout barely changes their chance of finishing. It mostly changes how far they move between targets.
 
 ## Method and assumptions
 
-- Near misses are weighted by where pros aim (a [[Expected Value|weighted average]]): triple 20 68.3%, triple 19 16.1%, all doubles 9.7%, triple 18 4.5%, triple 17 1.4%.
+- Near misses are weighted by where pros aim (a [[Statistics - Expected Value|weighted average]]): triple 20 68.3%, triple 19 16.1%, all doubles 9.7%, triple 18 4.5%, triple 17 1.4%.
 - The doubles share includes the bullseye and is split evenly across the 20 doubles, because the source gives only one total.
 - Diagonal misses count half as much as sideways ones.
 - Checkout scores use the ten most common pro finishes, about half of all legs: 40, 20, 32, 16, 36, 8, 24, 60, 10 and 25.
@@ -69,5 +69,5 @@ It has the highest pro-weighted score of any layout that meets all of these rule
 
 ## Sources
 
-- [Skill models for professional darts players](https://www.researchgate.net/publication/368687944_An_Empirical_Bayes_Approach_for_Estimating_Skill_Models_for_Professional_Darts_Players): how often pros attempt each target (method explained in [[Empirical Bayes]])
+- [Skill models for professional darts players](https://www.researchgate.net/publication/368687944_An_Empirical_Bayes_Approach_for_Estimating_Skill_Models_for_Professional_Darts_Players): how often pros attempt each target (method explained in [[Statistics - Empirical Bayes]])
 - [Darts Nightly checkout chart](https://dartsnightly.com/checkout-chart): finish counts from 664,688 pro legs since January 2023

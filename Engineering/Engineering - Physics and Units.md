@@ -60,7 +60,7 @@ Between 800 K and 300 K, that is 62.5%. A freezer can lower the entropy inside o
 
 $$S \to 0 \text{ as } T \to 0$$
 
-[[Entropy]] links this to information.
+[[Statistics - Entropy]] links this to information.
 
 ## Earth and space
 

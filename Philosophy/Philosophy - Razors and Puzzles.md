@@ -14,12 +14,12 @@ A razor shaves away weak explanations. It tells you where to look first. It is n
 
 | Razor | Example | Where it fails |
 |---|---|---|
-| **Occam:** prefer the explanation with fewer assumptions | Hoofbeats in Ohio: horses, not zebras | When the simple one fits the facts worse. See [[Overfitting and Occam's Razor]]. |
+| **Occam:** prefer the explanation with fewer assumptions | Hoofbeats in Ohio: horses, not zebras | When the simple one fits the facts worse. See [[Statistics - Linear Regression#Overfitting|overfitting]]. |
 | **Hanlon:** don't blame malice for what carelessness explains | They forgot to reply | When the "mistakes" always help one side |
 | **Hitchens:** a claim made without evidence can be dismissed without evidence | "There's a ghost, prove me wrong." The proof is the claimer's job. | Dismissed is not disproved |
 | **Hume's guillotine:** facts alone never give a "should" | "It's natural, so it's good" skips a step: why is natural good? | Facts still matter once you add a value |
 | **Alder's laser sword:** if no experiment could settle it, don't debate it | "Do we all see the same red?" | It would rule out ethics, and itself |
-| **Sagan:** extraordinary claims need extraordinary evidence | A miracle cure needs more than one story. [[Bayes' Theorem]] shows why. | "Extraordinary" depends on what you already believe |
+| **Sagan:** extraordinary claims need extraordinary evidence | A miracle cure needs more than one story. [[Statistics - Bayes' Theorem]] shows why. | "Extraordinary" depends on what you already believe |
 | **Grice:** people try to be helpful, so hear what they mean | "Can you pass the salt?" is a request | Contracts and code, where the exact words count |
 
 ## Thought experiments
@@ -30,7 +30,7 @@ A razor shaves away weak explanations. It tells you where to look first. It is n
 
 $$\tfrac12 + \tfrac14 + \tfrac18 + \dots = 1$$
 
-- **Monty Hall.** Pick one of three doors. The host, who knows where the car is, opens another door with a goat. Switch? Yes. Your first pick is wrong 2 times in 3, and then the car is behind the other door. See [[Monty Hall Problem]].
+- **Monty Hall.** Pick one of three doors. The host, who knows where the car is, opens another door with a goat. Switch? Yes. Your first pick is wrong 2 times in 3, and then the car is behind the other door. See [[Statistics - Monty Hall Problem]].
 - **Hilbert's hotel.** Infinitely many rooms, all full. Move every guest up one room and room 1 is free. Infinity plus one is still the same infinity.
 - **Twins.** One flies off near light speed and returns younger. Each sees the other's clock run slow, but only the traveler turned around, so the two aren't equivalent. See [[Physics and Math - Equations and Unit Circle]].
 - **Olbers.** In an endless, ageless universe, every line of sight would end on a star. The night is dark mostly because the universe has a finite age, so most starlight hasn't reached us.
@@ -78,7 +78,7 @@ $$N = R_* \times f_p \times n_e \times f_l \times f_i \times f_c \times L$$
 
 $$N = 2 \times 1 \times 0.2 \times 0.1^3 \times 10{,}000 = 4$$
 
-With 1 in 1,000 instead, $N$ is 0.000004 and we are alone. Both guesses are defensible, so the equation mainly shows what we don't know. See [[Error Propagation]].
+With 1 in 1,000 instead, $N$ is 0.000004 and we are alone. Both guesses are defensible, so the equation mainly shows what we don't know. See [[Statistics - Error Propagation]].
 
 ## Test yourself
 

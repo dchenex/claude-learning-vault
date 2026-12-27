@@ -31,7 +31,7 @@ Put that NOT after a NAND and you have AND. Put one on each input and you have O
 
 ## Computing equations
 
-**Entropy.** The average surprise in a message, in bits, where $p$ is the probability of each outcome. A fair coin gives 1 bit, a certain outcome 0. It is the limit on how far data can be compressed. See [[Entropy]].
+**Entropy.** The average surprise in a message, in bits, where $p$ is the probability of each outcome. A fair coin gives 1 bit, a certain outcome 0. It is the limit on how far data can be compressed. See [[Statistics - Entropy]].
 
 $$H = -\sum p\log_2 p$$
 
@@ -47,7 +47,7 @@ $$N = N_0\,2^{t/2\,\text{yr}}$$
 
 $$f_s > 2f_{max}$$
 
-**Bayes' theorem.** Updates a belief $A$ after seeing evidence $B$. Read $P(A \mid B)$ as the probability of $A$ given $B$. See [[Bayes' Theorem]].
+**Bayes' theorem.** Updates a belief $A$ after seeing evidence $B$. Read $P(A \mid B)$ as the probability of $A$ given $B$. See [[Statistics - Bayes' Theorem]].
 
 $$P(A \mid B) = \frac{P(B \mid A)\,P(A)}{P(B)}$$
 
@@ -57,7 +57,7 @@ $$P(A \mid B) = \frac{0.9 \times 0.01}{0.9 \times 0.01 + 0.09 \times 0.99} = 9\%
 
 It is that low because healthy people are so much more common.
 
-**Attention.** The core of language models. Each word sends a query $Q$, which is compared with every word's key $K$. [[Softmax]] turns the scores into weights that add to 1, and the output is that blend of the words' contents $V$. In "the cat sat because it was tired", "it" can draw mostly on "cat". Dividing by $\sqrt{d_k}$, where $d_k$ is the length of each key, keeps scores from getting too large to learn from.
+**Attention.** The core of language models. Each word sends a query $Q$, which is compared with every word's key $K$. [[Statistics - Softmax]] turns the scores into weights that add to 1, and the output is that blend of the words' contents $V$. In "the cat sat because it was tired", "it" can draw mostly on "cat". Dividing by $\sqrt{d_k}$, where $d_k$ is the length of each key, keeps scores from getting too large to learn from.
 
 $$\text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V$$
 

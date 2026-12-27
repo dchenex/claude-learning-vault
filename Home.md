@@ -23,7 +23,7 @@ My reference vault. Start here, open a topic's starting notes, then follow its l
 | Music | Explains my Music card | [[Music - Keys and Chords]], [[Music - Sound and Rhythm]] |
 | Philosophy | Explains my Philosophy card | [[Philosophy - Schools of Thought]], [[Philosophy - Razors and Puzzles]] |
 | Physics and Math | Explains my Physics and Math card | [[Physics and Math - Constants and Particles]], [[Physics and Math - Equations and Unit Circle]] |
-| Statistics Notes | Statistics ideas with equations and worked examples | [[Statistics - Overview]] |
+| Statistics | Statistics ideas with equations and worked examples | [[Statistics - Overview]] |
 
 ## General notes
 

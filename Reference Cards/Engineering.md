@@ -21,7 +21,7 @@ Card 1, back. Front: [[Physics and Math]]. All cards: [[Reference Cards]].
 | Thin-wall axial stress | $\sigma = \dfrac{pr}{2t}$ | as above |
 | Cantilever tip deflection | $\delta = \dfrac{PL^3}{3EI}$ | $P$ tip load, $L$ length |
 
-For a worked cantilever measurement, see [[Error Propagation]].
+For a worked cantilever measurement, see [[Statistics - Error Propagation]].
 
 Von Mises stress (plane stress):
 
@@ -65,7 +65,7 @@ $$i\hbar\frac{\partial\psi}{\partial t} = -\frac{\hbar^2}{2m}\nabla^2\psi + V\ps
 | 2nd, isolated system | $\Delta S \ge 0$           |
 | 3rd, absolute zero   | $S \to 0$ as $T \to 0$     |
 
-For how this $S$ relates to information, see [[Entropy]].
+For how this $S$ relates to information, see [[Statistics - Entropy]].
 
 ## Earth and space
 
