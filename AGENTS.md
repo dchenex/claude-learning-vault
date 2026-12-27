@@ -19,3 +19,12 @@ This is Daniel's personal reference vault: plain Markdown notes, read in Obsidia
 - Link new notes from the folder's overview note, or from `Home.md` if the folder has none.
 - Use Markdown that reads well without any plugin.
 - Never store passwords, keys or account numbers.
+
+## Helping Daniel learn
+
+These are defaults, not steps. Skip them for quick questions, and use your judgment.
+
+- Aim for what Daniel wants to be able to do, not just the topic named.
+- Prefer original sources, real data and worked problems over summaries of summaries.
+- Say what you checked and what you are unsure of.
+- When it would help, suggest a harder next step, a view from another field, or a way for Daniel to test their understanding.

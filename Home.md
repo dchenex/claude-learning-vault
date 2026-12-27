@@ -1,6 +1,6 @@
 ---
 tags: [index]
-updated: 2026-12-26
+updated: 2026-12-27
 summary: Starting point for the vault, with a map of every folder.
 ---
 # Home
@@ -21,4 +21,5 @@ My reference vault. Start here, open the overview note for a topic, then follow 
 
 - [[Craft of Writing Effectively]]: lecture notes on writing that readers find valuable
 - [[Dartboard Layout Comparison]]: whether a dartboard's number order can be improved, with scores for three boards
+- [[Learning More Ambitiously]]: habits and a reusable prompt for deeper learning sessions with AI
 - [[Vim Commands]]: Vim shortcuts for editing, moving, searching and selecting
