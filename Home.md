@@ -15,14 +15,14 @@ My reference vault. Start here, open a topic's starting notes, then follow its l
 | Kyria Layout | Layers and combos of my current split keyboard | [[Kyria - Overview]] |
 | Keychron Orca Echo Layout | The layout for my next keyboard, and what changes from the Kyria | [[Orca - Overview]] |
 | Reference Cards | Science, music, philosophy and computing notes from my engraved wallet cards | [[Reference Cards]] |
-| Astronomy | Explains my Astronomy card | [[Astronomy - Stars]], [[Astronomy - Planets and Universe]] |
-| Biology | Explains my Biology card | [[Biology - Timeline of Life]], [[Biology - DNA and Classification]] |
-| Chemistry | Explains my Chemistry card | [[Chemistry - Atoms and Bonds]], [[Chemistry - Nuclear]] |
-| Computation | Explains my Computation card | [[Computation - Logic and Limits]], [[Computation - Encryption and QR Codes]], [[Computation - Timeline]] |
-| Engineering | Explains my Engineering card | [[Engineering - Structures and Materials]], [[Engineering - Physics and Units]] |
-| Music | Explains my Music card | [[Music - Keys and Chords]], [[Music - Sound and Rhythm]] |
-| Philosophy | Explains my Philosophy card | [[Philosophy - Schools of Thought]], [[Philosophy - Razors and Puzzles]] |
-| Physics and Math | Explains my Physics and Math card | [[Physics and Math - Constants and Particles]], [[Physics and Math - Equations and Unit Circle]] |
+| Astronomy | Explains my Astronomy card | [[Astronomy - Stars\|Stars]], [[Astronomy - Planets\|Planets]], [[Astronomy - Distances and Expansion\|Distances and Expansion]] |
+| Biology | Explains my Biology card | [[Biology - Timeline of Life\|Timeline of Life]], [[Biology - Geologic Periods and Mass Extinctions\|Geologic Periods and Mass Extinctions]], [[Biology - DNA and RNA\|DNA and RNA]], [[Biology - Classification\|Classification]] |
+| Chemistry | Explains my Chemistry card | [[Chemistry - Periodic Table and Bonds\|Periodic Table and Bonds]], [[Chemistry - pH Scale\|pH Scale]], [[Chemistry - Nuclide Chart and Decay\|Nuclide Chart and Decay]], [[Chemistry - Fusion and Fission\|Fusion and Fission]] |
+| Computation | Explains my Computation card | [[Computation - Logic Gates\|Logic Gates]], [[Computation - Big O and Computing Limits\|Big O and Computing Limits]], [[Computation - Encryption\|Encryption]], [[Computation - QR Codes\|QR Codes]], [[Computation - Equations\|Equations]], [[Computation - Timeline\|Timeline]] |
+| Engineering | Explains my Engineering card | [[Engineering - Structures\|Structures]], [[Engineering - Materials\|Materials]], [[Engineering - Physics Equations\|Physics Equations]], [[Engineering - Thermodynamics\|Thermodynamics]], [[Engineering - Units and Reference Values\|Units and Reference Values]] |
+| Music | Explains my Music card | [[Music - Circle of Fifths\|Circle of Fifths]], [[Music - Frequencies, Intervals and Harmonics\|Frequencies, Intervals and Harmonics]], [[Music - Chords\|Chords]], [[Music - Guitar Modes\|Guitar Modes]], [[Music - Rhythm\|Rhythm]], [[Music - Voice Ranges\|Voice Ranges]], [[Music - Sound and Hearing\|Sound and Hearing]] |
+| Philosophy | Explains my Philosophy card | [[Philosophy - Schools of Thought\|Schools of Thought]], [[Philosophy - Razors\|Razors]], [[Philosophy - Thought Experiments\|Thought Experiments]], [[Philosophy - Fermi Paradox and Drake Equation\|Fermi Paradox and Drake Equation]] |
+| Physics and Math | Explains my Physics and Math card | [[Physics and Math - Constants\|Constants]], [[Physics and Math - Standard Model\|Standard Model]], [[Physics and Math - Maxwell's Equations\|Maxwell's Equations]], [[Physics and Math - Relativity\|Relativity]], [[Physics and Math - Unit Circle and Euler's Identity\|Unit Circle and Euler's Identity]] |
 | Statistics | Statistics ideas with equations and worked examples | [[Statistics - Overview]] |
 
 ## General notes

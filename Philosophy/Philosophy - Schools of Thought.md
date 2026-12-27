@@ -1,69 +1,51 @@
 ---
 tags: [reference-card, explained, philosophy]
 updated: 2026-12-27
-summary: Twenty-four ideas, each with an objection
+summary: The card's 24 schools of thought, each with its main idea and its card quote explained
 written_by: ai
 ---
 # Philosophy - Schools of Thought
 
-Explains my [[Philosophy]] card (card 3, back). See also [[Philosophy - Razors and Puzzles]].
+Explains part of my [[Philosophy]] card (card 3, back).
+
+Entries follow the card's order. Quotation marks are real quotes and ~ marks a paraphrase.
 
 ## Schools of thought: early
 
-**How should I live?**
-
-- **Taoism, Laozi.** Water yields, yet wears down rock. Act without forcing, as a swimmer uses the current. *Objection:* some currents should be fought.
-- **Confucianism, Confucius.** "Do not impose on others what you yourself do not desire." A good society grows from people treating each other well in their roles, such as parent and child. *Objection:* it can protect unfair hierarchies.
-- **Buddhism, Buddha.** We suffer because we cling to things that change, including our idea of a fixed self. Loosen the grip and suffering eases. *Objection:* some attachments are worth the pain.
-- **Virtue ethics, Aristotle.** Virtue is the middle between two faults: courage lies between cowardice and recklessness. You become good by practice. *Objection:* it gives little help when good people disagree.
-- **Stoicism, Aurelius.** Put your effort into what you control, your judgments and actions. An obstacle then becomes something to act on. *Objection:* it can excuse accepting what should be changed.
-
-**How do I know anything?**
-
-- **Socratic method, Socrates.** "The unexamined life is not worth living." Ask for a definition, find a case that breaks it, repeat. *Objection:* it knocks ideas down better than it builds them.
-- **Platonism, Plato.** Prisoners who see only shadows take them for reality. What we sense is like that: an imperfect copy of perfect Forms, as every drawn circle is of the ideal circle. *Objection:* where are the Forms, and how would we know them?
-- **Rationalism, Descartes.** Doubt everything, and one thing survives: something is doing the doubting. Reason alone can reach some certain knowledge. *Objection:* it shows that thinking happens, not much more.
-- **Empiricism, Locke.** The mind starts as blank paper, and experience writes on it. *Objection:* babies seem born with some expectations.
-- **Skepticism, Hume.** The sun has always risen, but logic can't prove it will tomorrow. We expect it from habit ("custom"). *Objection:* if habit is all we have, why does science work so well?
-
-**What makes an act right?**
-
-- **Duty ethics, Kant.** Act only on a rule you could want everyone to follow. If everyone made false promises, promises would mean nothing. *Objection:* must you tell the truth to a murderer hunting your friend?
-- **Utilitarianism, Mill.** The right act brings the most happiness, with everyone counted equally. *Objection:* it could allow harming one person to please many.
-
-**Compare them.** Lying to spare a friend's feelings: Kant says no, Mill weighs the results, Aristotle asks what an honest and kind person would do.
+- **Taoism, Laozi.** *~ flow like water.* Act without forcing, as a swimmer uses the current.
+- **Confucianism, Confucius.** *"Do not impose on others what you yourself do not desire."* Society works when people treat each other well in their roles, such as parent and child.
+- **Buddhism, Buddha.** *~ all things are impermanent.* We suffer because we cling to things that change, including our idea of a fixed self.
+- **Socratic method, Socrates.** *"The unexamined life is not worth living."* Ask for a definition, find a case that breaks it, repeat. "Courage is standing firm." Even when retreat is wiser?
+- **Platonism, Plato.** *"Nothing but the shadows…"* is all that prisoners in a cave see, so they take shadows for reality. Our senses fool us the same way: every drawn circle is a flawed copy of the perfect circle, its Form, and only Forms are truly real.
+- **Virtue ethics, Aristotle.** *"Virtue is a kind of mean"* between two faults: courage lies between cowardice and recklessness. You become brave by doing brave things.
+- **Stoicism, Aurelius.** *~ the obstacle is the way.* You control your actions, not events. If a flight is canceled, use the day.
+- **Rationalism, Descartes.** *"I think, therefore I am."* Reason alone can find truths. Doubt everything, and one thing survives: you are there, doubting.
+- **Empiricism, Locke.** *"In one word, from experience"* is where knowledge comes from. The mind starts as blank paper, and the senses write on it.
+- **Skepticism, Hume.** *"Custom is the great guide…"* of human life. Custom means habit. We expect the sun to rise because it always has, but that proves nothing unless the future must be like the past.
+- **Duty ethics, Kant.** Act only on a rule you could want to *"become a universal law"*, followed by everyone. If everyone made false promises, nobody would believe a promise, so that rule defeats itself.
+- **Utilitarianism, Mill.** *"The greatest happiness…"* The right act brings the most happiness, with everyone counted equally.
 
 ## Schools of thought: modern
 
-**Meaning and how to live**
-
-- **Nihilism, Nietzsche.** "God is dead" means shared belief has faded, and values built on it will collapse. He saw nihilism, the view that nothing matters, as a danger and wanted new values. *Objection:* values may not need religion at all.
-- **Existentialism, Sartre.** A knife's purpose, its essence, comes before it is made. People exist first, then choose their purpose, and own the choice. *Objection:* poverty and upbringing limit choice more than he allowed.
-- **Absurdism, Camus.** We want meaning and the universe offers none. Sisyphus must push his boulder forever, yet the struggle can be his own. Sartre says create meaning. Camus says live fully without it. *Objection:* if nothing matters, why is that better than despair?
-
-**Society**
-
-- **Marxism, Marx.** History is driven by conflict between those who own the workplaces and those who work in them. Hence "Workers of the world, unite!" *Objection:* states ruled in his name were often brutal, and rich countries didn't revolt as he predicted.
-- **Feminism, Beauvoir.** Much of what is called women's nature is taught, with men treated as the default. *Objection:* critics say she underplayed the body and spoke mostly for women like herself.
-- **Liberalism, Rawls.** Design society from behind a "veil of ignorance", not knowing who you'll be in it. You would protect everyone's basic freedoms and the worst off, in case it's you. *Objection:* it ignores how wealth was earned.
-- **Animal rights, Singer.** Suffering counts the same whoever feels it. That means equal concern, not equal treatment. *Objection:* perhaps duties only hold between beings who can owe them back.
-
-**Truth and science**
-
-- **Pragmatism, James.** An idea becomes true by proving itself in use. *Objection:* a comforting falsehood can be useful too.
-- **Language, Wittgenstein.** A word's meaning is how it is used, like a chess piece. No single definition covers every "game", yet you use the word without trouble. *Objection:* people can use a word wrongly, so use can't be everything.
-- **Falsifiability, Popper.** No number of white swans proves "all swans are white", but one black swan disproves it. Scientific claims are those that could be shown wrong. *Objection:* a bad result can be blamed on the equipment.
-- **Paradigm shifts, Kuhn.** Scientists work inside a shared framework until oddities pile up and it is replaced, as Einstein's replaced Newton's. *Objection:* much carries over. Newton still flies spacecraft.
-- **Simulation, Bostrom.** At least one is true: civilizations die before they can simulate minds, or they choose not to, or we are almost certainly simulated. He doesn't say which. *Objection:* a simulated mind might not be conscious.
+- **Marxism, Marx.** *"Workers of the world, unite!"* Owners profit by paying workers less than their work is worth. That conflict drives history, so workers should take over together.
+- **Pragmatism, James.** *"Truth happens to an idea."* An idea becomes true by proving itself in use, as a map does by getting you there.
+- **Nihilism, Nietzsche.** *"God is dead"*: shared belief in God has faded, and values built on it will collapse. The danger is nihilism, the view that nothing matters. Nietzsche wanted new values instead.
+- **Language, Wittgenstein.** *~ a word's meaning is its use.* A chess bishop is defined by its moves, not its shape, and a word by how people use it.
+- **Falsifiability, Popper.** A scientific theory must be able *"to be refuted by experience"*. No number of white swans proves "all swans are white", but one black swan disproves it.
+- **Existentialism, Sartre.** *"Existence precedes essence."* A knife's purpose (its essence) comes before the knife. People exist first, then choose their purpose, and own the choice.
+- **Feminism, Beauvoir.** *~ one becomes a woman.* Girls are taught to be gentle, then gentleness is called their nature.
+- **Absurdism, Camus.** *"One must imagine Sisyphus happy."* We want meaning and the universe offers none. Live fully anyway. In Greek myth, Sisyphus must push a boulder uphill forever, and it always rolls back. He expects nothing more, so the climb itself can fill his heart.
+- **Liberalism, Rawls.** Design society from *"behind a veil of ignorance"*, not knowing who you'll be in it. You would protect basic freedoms and the worst off, in case it's you.
+- **Paradigm shifts, Kuhn.** *~ science leaps, not creeps.* Scientists share a framework (a paradigm). Popper would drop a theory after one failed test. Kuhn says scientists keep it until oddities pile up and a new framework replaces it, as Einstein's did Newton's.
+- **Animal rights, Singer.** *"All animals are equal"* means equal concern, not equal treatment. A pig needs no vote, but its pain counts as much as the same pain in a person.
+- **Simulation, Bostrom.** *~ are we living in a simulation?* If many civilizations each ran many simulated worlds, simulated minds would far outnumber real ones, and you would almost certainly be one. So either almost no civilization gets that far, almost none choose to run them, or we are almost certainly simulated. [He doesn't say which](https://simulation-argument.com/simulation.pdf).
 
 ## Test yourself
 
-Is "everything happens for a reason" falsifiable?
+1. Is "everything happens for a reason" scientific, by Popper's test?
+2. Should you lie to spare a friend's feelings? Answer as Kant, Mill and Aristotle.
 
-*Answer:* No. Nothing that could happen would count against it.
+**Answers**
 
-## Sources
-
-- [Hume's *Enquiry*](https://historyofeconomicthought.mcmaster.ca/hume/enquiry.pdf): the full line is "Custom, then, is the great guide of human life"
-- [Bostrom's paper](https://simulation-argument.com/simulation.pdf)
-- [Nietzsche](https://plato.stanford.edu/entries/nietzsche/), Stanford Encyclopedia of Philosophy
+1. No. Nothing that could happen would count against it.
+2. Kant: no. If everyone did it, nobody would believe kind words, so the lie would fail. Mill: weigh the results. Aristotle: do what an honest and kind person would.

@@ -1,88 +1,79 @@
 ---
 tags: [reference-card, explained, astronomy, physics]
 updated: 2026-12-27
-summary: How stars live, die, and are measured
+summary: Reading the H-R diagram, how stars live and die, and the equations for their size, color and end state
 written_by: ai
 ---
 # Astronomy - Stars
 
-Explains my [[Astronomy]] card (card 3, front). See also [[Astronomy - Planets and Universe]].
+Explains part of my [[Astronomy]] card (card 3, front).
 
 ## Stars (H-R diagram)
 
-Each dot is a star. Left is hotter. Up is brighter, meaning total power given off, and each labeled step is 100 times.
-
-**Where a star sits tells you its life stage:**
+**Each dot is a star, and where it sits tells you its life stage.** Up is brighter (total power, Sun = 1). Left is hotter (surface temperature). A cool surface gives little light per square meter, so a cool but bright star, upper right, must be huge.
 
 | Region | What is happening |
 |---|---|
-| Main sequence | Fusing hydrogen in the core, as most stars are. Heavy ones sit top left, light ones bottom right (Proxima). Sirius and the Sun are between. |
-| Giants | Core hydrogen used up. The core shrinks while the outside swells and cools. The Sun will do this in about 5 billion years. |
-| Supergiants | Heavy stars after leaving the main sequence. They can be hot (Rigel), medium (Polaris) or cool (Betelgeuse). |
+| Main sequence | Fusing hydrogen in the core, as most stars are. Heavy stars are top left, light ones bottom right. In order: Sirius, the Sun, Proxima. |
+| Giants | Core hydrogen used up. The outside swells and cools. |
+| Supergiants | Heavy stars after the main sequence, hot (Rigel) to cool (Betelgeuse), with Polaris between |
 | White dwarfs | The bare core left when the outer layers drift off (Sirius B). Hot, but dim because it is only Earth-sized. |
 
-A star doesn't slide along the main sequence. It sits near one spot, then leaves.
+**O B A F G K M** runs from hot to cool: O is above 30,000 K, the Sun is a G near 5,800 K, and M is below about 3,900 K.
 
-**Size grows toward the upper right.** A cool surface is dim, so a star that is cool yet very bright must be huge.
-
-**Heavy stars die young.** Ten Suns of mass burn thousands of times faster. The Sun lasts about 10 billion years, and the heaviest stars a few million.
-
-**O B A F G K M** is temperature from hot to cool: O is above 30,000 K, the Sun is a G near 5,800 K, and M is below about 3,900 K.
+**Heavy stars die young.** Ten Suns of mass is 10 times the fuel, burned thousands of times faster: tens of millions of years, against 10 billion for the Sun.
 
 ## Stellar evolution
 
-No star goes through all seven stages. **Starting mass picks the path:**
+**Starting mass picks the path.** All start in a nebula, a gas cloud that gravity pulls together until fusion starts.
 
-| Starting mass | After the nebula and main sequence |
+| Starting mass | After the main sequence |
 |---|---|
-| Under about 8 Suns | Red giant → white dwarf |
+| About 0.5 to 8 Suns | Red giant → white dwarf, which no longer fuses and slowly cools |
 | About 8 to 20 Suns | Supergiant → supernova → neutron star |
-| Heavier | Supergiant → supernova → black hole |
+| Heavier (the 20 is uncertain) | Supergiant → supernova → black hole |
 
-The upper boundary is uncertain.
-
-- **Nebula:** a gas cloud that gravity pulls together until fusion starts
-- **Supernova:** fusion stops paying at iron, so the core collapses and the outer star is blasted away
-- **Neutron star:** what the collapsed core becomes. More than a Sun's mass in a ball about 20 km across.
+- **Supernova:** energy from fusion holds a star up, but fusing iron uses energy. So an iron core collapses, and the outer star is blasted away.
+- **Neutron star:** the collapsed core, more than a Sun's mass in a ball about 20 km across
 - **Pulsar:** a spinning neutron star whose beam sweeps past us like a lighthouse
-- **Black hole:** the core is too heavy for anything to stop its collapse
-
-Most of the carbon, oxygen and iron in your body was made in stars, then scattered by supernovae and dying red giants.
+- **Black hole:** a collapsed core over roughly 2 to 3 Suns, too heavy for anything to hold up
 
 ## Star equations
 
-$G$, $c$, $\hbar$, $k$ and $\sigma$ are constants from the [[Physics and Math]] card.
+$G$, $c$, $\hbar$, $k$ and $\sigma$ are in [[Physics and Math - Constants]].
 
-**Stefan–Boltzmann.** Power $L$ is surface area times glow per area. If you know power and temperature, you get the star's radius $R$.
+**Stefan–Boltzmann, star brightness.** Power $L$ is surface area ($4\pi R^2$ for radius $R$) times power per square meter ($\sigma T^4$ for surface temperature $T$):
 
 $$L = 4\pi R^2\sigma T^4$$
 
-**Wien's law.** Hotter means a shorter peak wavelength $\lambda$, so bluer. The Sun (5,772 K) peaks at 502 nm, in visible light.
+With $L$, $R$ and $T$ as multiples of the Sun's, the constants drop out: $L = R^2T^4$. So brightness and temperature give size, $R = \sqrt{L}/T^2$.
+
+*Example:* [Rigel](https://www.star-facts.com/rigel/) gives off 120,000 Suns of power at 12,100 K, 2.1 times the Sun's temperature. Its radius is $\sqrt{120{,}000}/2.1^2 = 79$ Suns.
+
+**Wien's law, star color.** The hotter a star, the shorter its brightest wavelength $\lambda$, so the bluer it looks:
 
 $$\lambda T = 2.9\ \text{mm·K}$$
 
-**Chandrasekhar limit.** The heaviest a white dwarf can be. Its electrons resist being squeezed together, but past 1.4 Suns gravity wins. $\mu_e$ is nucleons per electron (about 2) and $m_H$ is the mass of a hydrogen atom.
+*Example:* for the Sun, $2.9/5{,}772 = 0.00050$ mm, or 500 nm, in the middle of visible light.
+
+**Chandrasekhar limit.** The heaviest a white dwarf can be. No two of its electrons can be in the same state, so they resist being squeezed together, but past 1.4 Suns gravity wins:
 
 $$M = \frac{3.1\,(\hbar c/G)^{3/2}}{(\mu_e m_H)^2} = 1.4\ \text{Suns}$$
 
-**Schwarzschild radius.** Squeeze mass $M$ inside this and not even light escapes. For the Sun it is 3 km, for Earth 9 mm.
+$\mu_e$ is the number of protons and neutrons per electron, about 2. $m_H$ is the mass of a hydrogen atom. The 3.1 comes from how density falls from center to surface.
+
+**Schwarzschild radius.** Squeeze mass $M$ inside this radius and not even light escapes. For the Sun it is 3 km.
 
 $$r_s = \frac{2GM}{c^2}$$
 
-**Hawking temperature.** Black holes should glow faintly, and smaller ones are hotter. For one Sun of mass it is $6\times10^{-8}$ K, far too cold to detect.
+**Hawking temperature.** Quantum theory predicts a faint glow from just outside that radius, colder for heavier holes:
 
 $$T = \frac{\hbar c^3}{8\pi GMk}$$
 
+For one Sun of mass it is $6\times10^{-8}$ K, far too faint to have been detected.
+
 ## Test yourself
 
-1. Two stars have the same temperature, but one is 100 times brighter. How do their radii compare?
-2. A black hole doubles its mass. What happens to its radius and temperature?
+A black hole doubles its mass. What happens to its radius and temperature?
 
-## Answers
-
-1. 10 times larger, because $L \propto R^2$
-2. The radius doubles, the temperature halves.
-
-## Sources
-
-- [Lives of stars](https://science.nasa.gov/universe/the-lives-times-and-deaths-of-stars/), NASA
+**Answer:** the radius doubles, the temperature halves.

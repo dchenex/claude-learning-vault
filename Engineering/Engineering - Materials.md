@@ -1,0 +1,57 @@
+---
+tags: [reference-card, explained, engineering, physics]
+updated: 2026-12-27
+summary: Density, stiffness and strength of the card's seven materials, what their names mean, and how to choose between them
+written_by: ai
+---
+# Engineering - Materials
+
+Explains part of my [[Engineering]] card (card 1, back). See also [[Engineering - Structures]].
+
+**Stiffness is how little a part deforms. Strength is how much load it takes before damage.** Between alloys of the same metal, strength changes a lot and stiffness hardly at all.
+
+## Materials (typical)
+
+| Material | Density $\rho$, lb/in³ | $E$, Msi | Yield, ksi | Ultimate, ksi |
+|---|---|---|---|---|
+| Al 6061-T6 | 0.098 | 9.9 | 35 | 38 |
+| Al 7075-T6 | 0.101 | 10.3 | 68 | 78 |
+| CFRP quasi | 0.057 | 8.4 | – | 105 |
+| Ti-6Al-4V | 0.160 | 16.0 | 120 | 130 |
+| 304L, half hard | 0.289 | 28.0 | 110 | 150 |
+| 17-4 PH, H1025 | 0.282 | 28.5 | 145 | 155 |
+| Inconel 718, aged | 0.297 | 29.4 | 150 | 180 |
+
+- **$E$, modulus:** stiffness, which is stress divided by stretch (as a fraction of length). 1 Msi is 1,000 ksi, so at 9.9 ksi, 6061 stretches $9.9/9{,}900 = 0.1\%$.
+- **Yield:** the stress where it starts to bend permanently, in ksi (1,000 lbf per square inch). Carbon fiber snaps first.
+- **Ultimate:** the most stress it can take
+
+### What the names mean
+
+**Aged**, or **precipitation hardened**, means held hot so tiny particles form in the metal. They block the sliding that lets it bend, so it gets stronger.
+
+- **Al 6061-T6:** aluminum with magnesium and silicon. T6 means heated to dissolve those elements, cooled fast, then aged. Cheap, easy to machine and weld.
+- **Al 7075-T6:** aluminum with zinc. Twice the yield of 6061, but hard to weld.
+- **CFRP quasi:** carbon fiber reinforced polymer. Quasi-isotropic means layers at 0°, ±45° and 90°, so it is about equally stiff in every direction along the sheet.
+- **Ti-6Al-4V:** titanium, 6% aluminum, 4% vanadium. Resists corrosion.
+- **304L, half hard:** stainless steel. L is low carbon, so welds resist corrosion. Half hard means strengthened by cold rolling.
+- **17-4 PH, H1025:** strong stainless steel, about 17% chromium and 4% nickel, precipitation hardened at 1025 °F.
+- **Inconel 718, aged:** nickel alloy that stays strong when very hot.
+
+### Choosing for low weight
+
+Divide by density. The units don't matter, only the comparison.
+
+**Stiffness, $E/\rho$.** For 6061, $9.9/0.098 = 101$. Every metal here lands near 100, so only carbon fiber, at 147, makes a rod in tension stiffer for its weight. In bending, a lighter metal wins: for the same weight it can be thicker, and bending stiffness grows with thickness cubed.
+
+**Strength, yield$/\rho$.** Titanium is the best metal here at $120/0.160 = 750$, against 673 for 7075 and 357 for 6061. Carbon fiber has no yield, but by ultimate it wins easily: $105/0.057 = 1{,}842$, against titanium's 813.
+
+## Test yourself
+
+A 6061 bracket bends too much. Will the same shape in 7075 fix it if the bracket springs back? If it stays bent?
+
+**Answer:** Springs back: no, $E$ rises only 4%, so make it thicker. Stays bent: yes, it passed yield, and 7075's is about twice as high.
+
+## Sources
+
+Specification minimums, which the metal yields match: [6061 and 7075](https://www.aluminum.org/sites/default/files/2022-12/Table_11.1.pdf), [titanium](https://www.upmet.com/sites/default/files/products/datasheet/ti-6al-4v-datasheet.pdf), [304L](https://nks.com/coil/304-stainless-steel/), [17-4](https://www.ssa-corp.com/documents/Data%20Sheet%2017-4-Stainless-Steel-AMS-5643-UNSS17400.pdf), [718](https://www.ssa-corp.com/documents/Data%20Sheet%20718-Nickel-Inconel-718-AMS-5662-UNSN07718.pdf)
