@@ -1,6 +1,6 @@
 ---
 tags: [statistics, information-theory]
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Entropy
 
@@ -48,7 +48,7 @@ It counts how many microscopic arrangements fit what you can see. More possible 
 ## Common mistakes
 
 - **Reading it as "disorder".** Unpredictability is closer.
-- **Mixing units.** $\log_2$ gives bits and $\ln$ gives nats (1 nat = 1.44 bits).
+- **Mixing units.** $\log_2$ gives bits and $\ln$ gives nats ($1\ \text{nat} = 1.44\ \text{bits}$).
 - **Trusting it on small samples.** Rare outcomes you never saw are missing, so the estimate tends to come out low.
 - **Forgetting context.** Single letters are less predictable than letters in a sentence. English drops to about 0.6 to 1.3 bits per letter once context is used.
 

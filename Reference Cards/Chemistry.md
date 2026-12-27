@@ -2,7 +2,7 @@
 tags: [reference-card, chemistry, nuclear]
 card: 2
 side: front
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # Chemistry
@@ -83,7 +83,7 @@ Uranium decay: U-238 → Pb-206 in 8 alpha and 6 beta decays.
 |---|---|---|---|
 | beta − | $n \to p + e^- + \bar\nu$ | too many neutrons | up 1, left 1 |
 | beta + | $p \to n + e^+ + \nu$ | too many protons | down 1, right 1 |
-| alpha | loses 2p + 2n | too heavy | down 2, left 2 |
+| alpha | loses $2p + 2n$ | too heavy | down 2, left 2 |
 | gamma | γ out | too much energy | no move |
 
 ## Binding energy
@@ -94,4 +94,4 @@ MeV per nucleon against nucleus size. The curve peaks near Fe-56 at almost 9 MeV
 
 $$n\,T\,\tau \ge 3\times10^{21}\ \text{keV·s/m}^3$$
 
-Density × temperature × confinement time, for D-T fuel.
+$\text{Density}\times\text{temperature}\times\text{confinement time}$, for D-T fuel.

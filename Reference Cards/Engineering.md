@@ -2,7 +2,7 @@
 tags: [reference-card, engineering, physics]
 card: 1
 side: back
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # Engineering
@@ -15,11 +15,11 @@ Card 1, back. Front: [[Physics and Math]]. All cards: [[Reference Cards]].
 
 | Case | Equation | Symbols |
 |---|---|---|
-| Bending stress | $\sigma = My/I$ | $M$ moment, $y$ distance from neutral axis, $I$ second moment of area |
-| Euler buckling | $P = \pi^2EI/(KL)^2$ | $P$ load, $E$ modulus, $L$ length, $K$ end-condition factor |
-| Thin-wall hoop stress | $\sigma = pr/t$ | $p$ pressure, $r$ radius, $t$ wall thickness |
-| Thin-wall axial stress | $\sigma = pr/2t$ | as above |
-| Cantilever tip deflection | $\delta = PL^3/3EI$ | $P$ tip load, $L$ length |
+| Bending stress | $\sigma = \dfrac{My}{I}$ | $M$ moment, $y$ distance from neutral axis, $I$ second moment of area |
+| Euler buckling | $P = \dfrac{\pi^2EI}{(KL)^2}$ | $P$ load, $E$ modulus, $L$ length, $K$ end-condition factor |
+| Thin-wall hoop stress | $\sigma = \dfrac{pr}{t}$ | $p$ pressure, $r$ radius, $t$ wall thickness |
+| Thin-wall axial stress | $\sigma = \dfrac{pr}{2t}$ | as above |
+| Cantilever tip deflection | $\delta = \dfrac{PL^3}{3EI}$ | $P$ tip load, $L$ length |
 
 For a worked cantilever measurement, see [[Error Propagation]].
 
@@ -47,7 +47,7 @@ $$\Delta v = v_e \ln\frac{m_0}{m_1}$$
 
 Uncertainty:
 
-$$\Delta x\,\Delta p \ge \hbar/2$$
+$$\Delta x\,\Delta p \ge \frac{\hbar}{2}$$
 
 Navier–Stokes:
 
@@ -59,11 +59,11 @@ $$i\hbar\frac{\partial\psi}{\partial t} = -\frac{\hbar^2}{2m}\nabla^2\psi + V\ps
 
 ## Laws of thermodynamics
 
-| Law | Equation |
-|---|---|
-| 1st, energy | $dU = \delta Q - \delta W$ |
-| 2nd, isolated system | $\Delta S \ge 0$ |
-| 3rd, absolute zero | $S \to 0$ as $T \to 0$ |
+| Law                  | Equation                   |
+| -------------------- | -------------------------- |
+| 1st, energy          | $dU = \delta Q - \delta W$ |
+| 2nd, isolated system | $\Delta S \ge 0$           |
+| 3rd, absolute zero   | $S \to 0$ as $T \to 0$     |
 
 For how this $S$ relates to information, see [[Entropy]].
 
@@ -73,7 +73,7 @@ Air at 15 °C.
 
 | Quantity | Value |
 |---|---|
-| Gravity | 9.81 m/s² |
+| Gravity | $9.81\ \text{m/s}^2$ |
 | Pressure | $1.01\times10^{5}$ Pa |
 | Speed of sound | 340 m/s |
 | Earth radius | $6.38\times10^{6}$ m |
@@ -84,14 +84,14 @@ Air at 15 °C.
 
 | Length and volume | Mass, force, stress | Torque, energy, power |
 |---|---|---|
-| in = 25.4 mm | lb = 0.454 kg | lbf ft = 1.36 N m |
-| ft = 0.305 m | slug = 14.6 kg | Btu = 1.06 kJ |
-| mi = 1.61 km | lbf = 4.45 N | cal = 4.18 J |
-| gal = 3.79 L | ksi = 6.89 MPa | hp = 746 W |
+| $\text{in} = 25.4\ \text{mm}$ | $\text{lb} = 0.454\ \text{kg}$ | $\text{lbf ft} = 1.36\ \text{N m}$ |
+| $\text{ft} = 0.305\ \text{m}$ | $\text{slug} = 14.6\ \text{kg}$ | $\text{Btu} = 1.06\ \text{kJ}$ |
+| $\text{mi} = 1.61\ \text{km}$ | $\text{lbf} = 4.45\ \text{N}$ | $\text{cal} = 4.18\ \text{J}$ |
+| $\text{gal} = 3.79\ \text{L}$ | $\text{ksi} = 6.89\ \text{MPa}$ | $\text{hp} = 746\ \text{W}$ |
 
 ## Materials (typical)
 
-| Material | ρ, lb/in³ | E, Msi | Yield, ksi | Ultimate, ksi |
+| Material | $\rho$, $\text{lb/in}^3$ | $E$, Msi | Yield, ksi | Ultimate, ksi |
 |---|---|---|---|---|
 | Al 6061-T6 | 0.098 | 9.9 | 35 | 38 |
 | Al 7075-T6 | 0.101 | 10.3 | 68 | 78 |

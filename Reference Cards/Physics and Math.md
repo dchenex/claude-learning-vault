@@ -2,7 +2,7 @@
 tags: [reference-card, physics, math]
 card: 1
 side: front
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # Physics and Math
@@ -27,12 +27,12 @@ Card 1, front. Back: [[Engineering]]. All cards: [[Reference Cards]].
 | Symbol | Quantity | Value | Unit |
 |---|---|---|---|
 | $c$ | speed of light | $3.00\times10^{8}$ | m/s |
-| $G$ | gravitation | $6.67\times10^{-11}$ | N m²/kg² |
+| $G$ | gravitation | $6.67\times10^{-11}$ | $\text{N m}^2/\text{kg}^2$ |
 | $k$ | Boltzmann | $1.38\times10^{-23}$ | J/K |
-| $\sigma$ | Stefan–Boltzmann | $5.67\times10^{-8}$ | W/(m² K⁴) |
+| $\sigma$ | Stefan–Boltzmann | $5.67\times10^{-8}$ | $\text{W}/(\text{m}^2\ \text{K}^4)$ |
 | $R$ | molar gas | 8.31 | J/(mol K) |
 | $\varepsilon_0$ | permittivity | $8.85\times10^{-12}$ | F/m |
-| $\mu_0$ | permeability | $1.26\times10^{-6}$ | N/A² |
+| $\mu_0$ | permeability | $1.26\times10^{-6}$ | $\text{N/A}^2$ |
 | $Z_0$ | impedance | 377 | Ω |
 | $\alpha$ | fine structure | $7.30\times10^{-3}$ | none |
 
@@ -42,10 +42,10 @@ Card 1, front. Back: [[Engineering]]. All cards: [[Reference Cards]].
 |---|---|---|---|
 | $m_p$ | proton mass | 0.938 | GeV |
 | $m_n$ | neutron mass | 0.940 | GeV |
-| 1 eV | electron volt | $1.60\times10^{-19}$ | J |
-| 1 eV/c² | eV as a mass | $1.78\times10^{-36}$ | kg |
+| $1\ \text{eV}$ | electron volt | $1.60\times10^{-19}$ | J |
+| $1\ \text{eV}/c^2$ | eV as a mass | $1.78\times10^{-36}$ | kg |
 | $e$ | charge | $1.60\times10^{-19}$ | C |
-| $N_A$ | Avogadro | $6.02\times10^{23}$ | mol⁻¹ |
+| $N_A$ | Avogadro | $6.02\times10^{23}$ | $\text{mol}^{-1}$ |
 
 ## Standard Model masses (GeV)
 
@@ -67,14 +67,14 @@ Gauge symmetry: $SU(3)_C \times SU(2)_L \times U(1)_Y$
 
 ## Maxwell's equations
 
-Current density: $\mathbf{J} = I/A$
+Current density: $\mathbf{J} = \dfrac{I}{A}$
 
 | Law | Equation |
 |---|---|
-| Gauss | $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$ |
+| Gauss | $\nabla\cdot\mathbf{E} = \dfrac{\rho}{\varepsilon_0}$ |
 | Gauss, magnetic | $\nabla\cdot\mathbf{B} = 0$ |
-| Faraday | $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t$ |
-| Ampère–Maxwell | $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ |
+| Faraday | $\nabla\times\mathbf{E} = -\dfrac{\partial\mathbf{B}}{\partial t}$ |
+| Ampère–Maxwell | $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\dfrac{\partial\mathbf{E}}{\partial t}$ |
 
 ## Relativity
 
@@ -84,7 +84,7 @@ $$E^2 = p^2c^2 + m^2c^4$$
 
 Time dilation and length contraction:
 
-$$\Delta t = \gamma\,\Delta t_0 \qquad L = L_0/\gamma \qquad \gamma = \frac{1}{\sqrt{1 - v^2/c^2}}$$
+$$\Delta t = \gamma\,\Delta t_0 \qquad L = \frac{L_0}{\gamma} \qquad \gamma = \frac{1}{\sqrt{1 - v^2/c^2}}$$
 
 Einstein field equations:
 
@@ -100,12 +100,12 @@ $$e^{i\pi} + 1 = 0$$
 
 $\pi = 3.1416$, $e = 2.7183$, $\varphi = 1.6180$
 
-| θ | Radians | sin | cos |
+| $\theta$ | Radians | sin | cos |
 |---|---|---|---|
-| 0° | 0 | 0 | 1 |
-| 30° | π/6 | 1/2 | √3/2 |
-| 45° | π/4 | √2/2 | √2/2 |
-| 60° | π/3 | √3/2 | 1/2 |
-| 90° | π/2 | 1 | 0 |
+| $0°$ | $0$ | $0$ | $1$ |
+| $30°$ | $\dfrac{\pi}{6}$ | $\dfrac{1}{2}$ | $\dfrac{\sqrt{3}}{2}$ |
+| $45°$ | $\dfrac{\pi}{4}$ | $\dfrac{\sqrt{2}}{2}$ | $\dfrac{\sqrt{2}}{2}$ |
+| $60°$ | $\dfrac{\pi}{3}$ | $\dfrac{\sqrt{3}}{2}$ | $\dfrac{1}{2}$ |
+| $90°$ | $\dfrac{\pi}{2}$ | $1$ | $0$ |
 
-The unit circle also marks 2π/3, 3π/4, 5π/6, π, 7π/6, 5π/4, 4π/3, 3π/2, 5π/3, 7π/4 and 11π/6.
+The unit circle also marks $2\pi/3$, $3\pi/4$, $5\pi/6$, $\pi$, $7\pi/6$, $5\pi/4$, $4\pi/3$, $3\pi/2$, $5\pi/3$, $7\pi/4$ and $11\pi/6$.

@@ -18,6 +18,7 @@ This is Daniel's personal reference vault: plain Markdown notes, read in Obsidia
 - Give each note a unique name, because links use only the name.
 - Link new notes from the folder's overview note, or from `Home.md` if the folder has none.
 - Use Markdown that reads well without any plugin.
+- Write all equations in LaTeX: `$...$` inline, `$$...$$` on their own line.
 - Never store passwords, keys or account numbers.
 
 ## Helping Daniel learn

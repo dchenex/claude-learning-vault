@@ -2,7 +2,7 @@
 tags: [reference-card, astronomy, physics]
 card: 3
 side: front
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # Astronomy
@@ -45,15 +45,15 @@ Earth = 1 in every column.
 
 | Name                               | Equation                                            |
 | ---------------------------------- | --------------------------------------------------- |
-| Kepler's third law, orbits         | $T^2 = 4\pi^2a^3/GM$                                |
-| Roche limit, moon breaks up        | $d = 2.4R(\rho_M/\rho_m)^{1/3}$                     |
+| Kepler's third law, orbits         | $T^2 = \dfrac{4\pi^2a^3}{GM}$                                |
+| Roche limit, moon breaks up        | $d = 2.4R\left(\dfrac{\rho_M}{\rho_m}\right)^{1/3}$                     |
 | Stefan–Boltzmann, star brightness  | $L = 4\pi R^2\sigma T^4$                            |
-| Wien's law, star color             | $\lambda T = 2.9$ mm·K                              |
-| Chandrasekhar limit                | $M = 3.1(\hbar c/G)^{3/2}/(\mu_e m_H)^2 = 1.4$ Suns |
-| Schwarzschild radius               | $r_s = 2GM/c^2$                                     |
-| Hawking temperature                | $T = \hbar c^3/8\pi GMk$                            |
-| Hubble's law                       | $v = H_0d$, $H_0 = 70$ km/s/Mpc                     |
-| Matter + dark matter + dark energy | 5% + 27% + 68%                                      |
+| Wien's law, star color             | $\lambda T = 2.9\ \text{mm·K}$                              |
+| Chandrasekhar limit                | $M = \dfrac{3.1(\hbar c/G)^{3/2}}{(\mu_e m_H)^2} = 1.4\ \text{Suns}$ |
+| Schwarzschild radius               | $r_s = \dfrac{2GM}{c^2}$                                     |
+| Hawking temperature                | $T = \dfrac{\hbar c^3}{8\pi GMk}$                            |
+| Hubble's law                       | $v = H_0d$, $H_0 = 70\ \text{km/s/Mpc}$                     |
+| Matter + dark matter + dark energy | $5\% + 27\% + 68\%$                                      |
 
 Constants are in [[Physics and Math]]. Hubble's law is a fitted line, see [[Linear Regression]].
 

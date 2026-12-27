@@ -1,6 +1,6 @@
 ---
 tags: [statistics, probability]
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Bayes' Theorem
 
@@ -38,7 +38,7 @@ Easier to do in your head:
 
 $$\text{new odds} = \text{old odds} \times \frac{P(B \mid A)}{P(B \mid \neg A)}$$
 
-Here the old odds are 1 to 99 and the evidence is $0.90/0.05 = 18$ times likelier if you have it. New odds are 18 to 99, which is 15.4% again.
+Here the old odds are 1 to 99 and the evidence is $\frac{0.90}{0.05} = 18$ times likelier if you have it. New odds are 18 to 99, which is 15.4% again.
 
 **Sagan's razor** ("wild claims need wild proof") is this rule in words. A claim with tiny starting odds needs evidence with a very large ratio to become believable.
 
