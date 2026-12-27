@@ -4,9 +4,11 @@ updated: 2026-12-27
 ---
 # Statistics - Bayes' Theorem
 
-A rule for updating a belief when new evidence arrives.
+A rule for updating a belief when new evidence arrives. Something rare can stay unlikely even after strong evidence.
 
 $$P(A \mid B) = \frac{P(B \mid A)\,P(A)}{P(B)}$$
+
+$P(A \mid B)$ means "the chance of A, given B".
 
 | Part | Name | Meaning |
 |---|---|---|
@@ -15,7 +17,7 @@ $$P(A \mid B) = \frac{P(B \mid A)\,P(A)}{P(B)}$$
 | $P(B)$ | evidence | how likely the evidence is overall |
 | $P(A \mid B)$ | posterior | how likely A is now |
 
-$P(B)$ adds up both ways the evidence could happen ($\neg A$ means "not A"):
+$P(B)$ adds up both ways the evidence could happen ($\neg A$ is "not A"):
 
 $$P(B) = P(B \mid A)\,P(A) + P(B \mid \neg A)\,P(\neg A)$$
 
@@ -32,22 +34,29 @@ Counting people shows why it is not 90%:
 | Sick | 90 | 10 | 100 |
 | Healthy | 495 | 9,405 | 9,900 |
 
-Only 90 of the 585 positives are sick, because the healthy group is much larger. The test still raised the chance from 1% to 15%.
+Only 90 of the $90+495=585$ positives are sick, because the healthy group is much larger.
 
 ## The odds version
 
-Easier to do in your head:
+Odds compare the chance of A with the chance of not A, so 1% is odds of 1 to 99. Updating takes one multiplication, because dividing the formula for A by the one for not A cancels $P(B)$:
 
 $$\text{new odds} = \text{old odds} \times \frac{P(B \mid A)}{P(B \mid \neg A)}$$
 
-The old odds are 1 to 99, and a positive test is $\frac{0.90}{0.05} = 18$ times likelier if you are sick. The new odds are 18 to 99, a chance of $\frac{18}{18 + 99} = 15.4\%$ again.
+A positive test is $\frac{0.90}{0.05} = 18$ times likelier if you are sick. The new odds are 18 to 99, a chance of $\frac{18}{18+99} = 15.4\%$ again.
 
-**Sagan's razor**, that extraordinary claims need extraordinary evidence, follows: a claim with tiny starting odds needs a very large ratio to become believable.
+**Sagan's razor** (extraordinary claims need extraordinary evidence) follows: tiny starting odds need a very large ratio.
 
 ## Common mistakes
 
 - **Swapping the conditionals.** $P(\text{positive} \mid \text{sick})$ is 90%, but $P(\text{sick} \mid \text{positive})$ is 15%.
-- **Using a prior of exactly 0 or 1.** No evidence can ever move it.
+- **Using a prior of exactly 0 or 1.** No evidence can move it: 0 times anything is 0, for A or "not A".
 - **Counting the same evidence twice.** A second positive test multiplies the odds by 18 again only if its errors are independent of the first test's. If the same thing fools both, it adds little.
+
+## Test yourself
+
+You test positive on two equally accurate, independent tests. How likely are you to be sick?
+
+> [!success]- Answer
+> About 77%. The odds become $18 \times 18 = 324$ to 99, and $\frac{324}{324+99} = 76.6\%$.
 
 Used in [[Statistics - Monty Hall Problem]] and [[Statistics - Empirical Bayes]]. Part of [[Statistics - Overview]].
