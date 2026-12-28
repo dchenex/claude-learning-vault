@@ -11,6 +11,7 @@ This is Daniel's personal reference vault: plain Markdown notes, read in Obsidia
 
 ## Writing
 
+- Edit in the GitHub repo `dchenex/claude-learning-vault`, directly on `main`, not in the PC folder. Pull first; PC edits can take about 10 minutes to arrive, and only while Obsidian is open there.
 - Do not change, move or delete notes unless Daniel asks.
 - Match the neighbouring notes: short intro, headings, tables.
 - Start each new note with `tags`, `updated` and `summary` properties.
