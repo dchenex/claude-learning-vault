@@ -1,6 +1,6 @@
 # Rules for AI tools in this vault
 
-This is Daniel's personal reference vault: plain Markdown notes, read in Obsidian. Read `Home.md` first, then the overview note of the folder you need, then only the notes that matter.
+This is Daniel's personal reference vault: plain Markdown notes, read in Obsidian. Read `Home.md` first, then only the notes that matter. It lists where to start in each folder.
 
 ## Reading
 
@@ -14,10 +14,12 @@ This is Daniel's personal reference vault: plain Markdown notes, read in Obsidia
 - Edit in the GitHub repo `dchenex/claude-learning-vault`, directly on `main`, not in the PC folder. Pull first; PC edits can take about 10 minutes to arrive, and only while Obsidian is open there.
 - Do not change, move or delete notes unless Daniel asks.
 - Match the neighbouring notes: short intro, headings, tables.
+- Keep notes concise, but explain every number, symbol and step.
+- Give each note one topic. Split where the content divides, never to reach a set number of notes.
 - Start each new note with `tags`, `updated` and `summary` properties.
 - Add `written_by: ai` to any note you create.
-- Give each note a unique name, because links use only the name.
-- Link new notes from the folder's overview note, or from `Home.md` if the folder has none.
+- Start new note names with the subject, like `Statistics - Entropy`, and keep every name unique, because links use only the name.
+- Link new notes from `Home.md`, or from the folder's overview or index note if `Home.md` points to one.
 - Use Markdown that reads well without any plugin.
 - Write all equations in LaTeX: `$...$` inline, `$$...$$` on their own line.
 - Never store passwords, keys or account numbers.
