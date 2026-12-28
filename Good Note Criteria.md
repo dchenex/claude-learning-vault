@@ -15,6 +15,4 @@ written_by: ai
 
 Skip whatever doesn't fit the note: a list of acronyms needs no worked example.
 
-## Scoring
-
-For each criterion, quote the weakest spot, if any, and suggest a fix. Change the note only if Daniel asks, errors first. Then have a new AI chat read only the note and the notes it links to, answer questions about it and solve a new problem on its topic. Whatever it gets wrong shows what the note is missing.
+To check a note with an independent agent, see [[Good Note Reader Test]].
