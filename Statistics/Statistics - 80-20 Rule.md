@@ -6,7 +6,7 @@ updated: 2026-12-27
 
 Roughly 80% of the effect often comes from 20% of the causes. It is a rough pattern, not a law. The economist Vilfredo Pareto noticed it in land: 20% of the people owned about 80% of Italy's.
 
-To use it, sort causes from largest to smallest and work down until each new one adds little.
+To use it, pick one quantity, such as sales or defects. Sort its causes from largest to smallest and work down until each new one adds little.
 
 ## Worked example: does it hold for my data?
 

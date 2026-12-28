@@ -4,7 +4,7 @@ updated: 2026-12-27
 ---
 # Statistics - Pareto Front
 
-The Pareto front is the set of options worth considering when you have two or more goals that trade off.
+The Pareto front is the set of options worth considering when you have two or more goals that trade off. Once you set the goals, the front is exact.
 
 Option A **dominates** option B when A is at least as good on every goal and better on at least one. Remove every dominated option to get the front. On the front, improving one goal always costs you another.
 
