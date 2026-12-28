@@ -7,19 +7,20 @@ This is Daniel's personal reference vault: plain Markdown notes, read in Obsidia
 - `[[Note name]]` links to the file `Note name.md`, in any folder.
 - `![[picture.png]]` shows an image from a nearby `images` folder.
 - Name the notes you used when you answer.
-- If the vault does not cover something, say so.
+- Search the whole vault before saying it does not cover something.
 
 ## Writing
 
-- Edit in the GitHub repo `dchenex/claude-learning-vault`, directly on `main`, not in the PC folder. Pull first; PC edits can take about 10 minutes to arrive, and only while Obsidian is open there.
-- Do not change, move or delete notes unless Daniel asks.
+- Edit on GitHub: `dchenex/claude-learning-vault`, directly on `main`, not in the PC folder. Get the latest version first, since PC and phone edits can arrive late, then commit and push. If you can't write there, give Daniel the text and say it isn't saved.
+- Only create, change, move or delete notes when Daniel asks. Adding a note includes linking it.
 - Match the neighbouring notes: short intro, headings, tables.
 - Keep notes concise, but explain every number, symbol and step.
 - Give each note one topic. Split where the content divides, never to reach a set number of notes.
-- Start each new note with `tags`, `updated` and `summary` properties.
+- Start each new note with `tags`, `updated` (YYYY-MM-DD) and `summary` properties. Change `updated` whenever you edit a note.
 - Add `written_by: ai` to any note you create.
 - Start new note names with the subject, like `Statistics - Entropy`, and keep every name unique, because links use only the name.
 - Link new notes from `Home.md`, or from the folder's overview or index note if `Home.md` points to one.
+- End notes that rely on outside facts with a Sources list.
 - Use Markdown that reads well without any plugin.
 - Write all equations in LaTeX: `$...$` inline, `$$...$$` on their own line.
 - Never store passwords, keys or account numbers.

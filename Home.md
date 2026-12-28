@@ -9,7 +9,7 @@ My reference vault. Start here, open a topic's starting notes, then follow its l
 
 | Folder | What is in it | Start at |
 |---|---|---|
-| Etymology Notes | Where acronyms come from, in 12 themed sections, plus a poster | [[Acronyms]] |
+| Etymology Notes | Where acronyms and English words come from, with a poster and charts | [[Acronyms]], [[English Word Origins]] |
 | General Notes | One-off notes that don't belong to a bigger topic | Listed below |
 | Keyboards | Sizes, ergonomics, alpha layouts, switches and keycaps | [[Keyboards - Overview]] |
 | Kyria Layout | Layers and combos of my current split keyboard | [[Kyria - Overview]] |
