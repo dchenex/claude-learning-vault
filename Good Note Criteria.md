@@ -12,14 +12,14 @@ A good note is correct, and lets someone new to the topic understand it, use it 
 
 Accuracy comes first: fix any error before judging the rest.
 
-| Criterion | A good note | Warning sign |
-|---|---|---|
-| **Accuracy** (pass or fail) | Every fact matches its source and every calculation comes out right when redone | A number nobody can trace or reproduce |
-| **Clarity** | Explains every number, symbol and step | A symbol or constant appears with no meaning given |
-| **Understanding** | Says why, uses a concrete example, and lets readers test themselves | It states a rule, but not why it holds |
-| **Findability** | Puts the main point first, and any fact can be found again in seconds | The answer is buried mid-paragraph |
-| **Concision** | Has nothing that could be cut without losing meaning | Side trivia, or the same point made twice |
-| **Split** | Covers one topic, divided from other notes where the content divides | Notes cut or merged to reach a set number or equal length |
+| Criterion | A good note |
+|---|---|
+| **Accuracy** (pass or fail) | Matches its sources on every fact, and every calculation can be traced and comes out right when redone |
+| **Clarity** | Explains every number, symbol and step, including constants |
+| **Understanding** | Says why a rule holds, not just what it is, uses a concrete example, and lets readers test themselves |
+| **Findability** | Puts the main point first, not buried mid-paragraph, and any fact can be found again in seconds |
+| **Concision** | Has nothing that could be cut without losing meaning: no side trivia, no point made twice |
+| **Split** | Covers one topic, divided from other notes where the content divides, never to reach a set number or equal length |
 
 Clarity and concision can seem to conflict. Cut asides and repetition, not the step a new reader needs.
 
