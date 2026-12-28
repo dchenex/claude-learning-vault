@@ -15,4 +15,4 @@ written_by: ai
 
 Skip whatever doesn't fit the note: a list of acronyms needs no worked example.
 
-To check a note with an independent agent, see [[Good Note Reader Test]].
+To test a note, have an independent agent that didn't write it answer questions using only the note and the notes it links to. Whatever it gets wrong or has to guess shows what is missing.
