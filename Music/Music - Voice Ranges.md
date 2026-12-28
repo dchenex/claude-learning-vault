@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, music, acoustics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: The typical range of the six voice types in notes and hertz, and how to move a song to fit yours.
 written_by: ai
 ---
@@ -38,3 +38,7 @@ The number is the octave. It goes up at each C, not at A: A2, B2, C3. C4 is midd
 
 1. Lower it by at least 2 semitones (D5 to C5). The bottom, F3, has room to drop.
 2. Yes, an octave down: G2 to E4 just fits.
+
+## Sources
+
+- [Voice type](https://en.wikipedia.org/wiki/Voice_type), Wikipedia

@@ -1,6 +1,7 @@
 ---
 tags: [statistics, information-theory]
-updated: 2026-12-27
+updated: 2026-12-28
+summary: How to measure unpredictability in bits, with an example from where darts pros aim
 ---
 # Statistics - Entropy
 

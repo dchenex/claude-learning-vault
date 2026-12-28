@@ -1,6 +1,7 @@
 ---
 tags: [etymology]
 updated: 2026-12-28
+summary: English words already in Old English, how common they are and examples traced back
 ---
 Part of [[English Word Origins]].
 

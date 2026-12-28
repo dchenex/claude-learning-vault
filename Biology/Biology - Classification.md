@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, biology, evolution]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: The eight levels from domain to species, with a dog as the example, and how to read the card's family tree
 written_by: ai
 ---
@@ -32,3 +32,8 @@ Living things are sorted into groups within groups. Each level down has fewer me
 Is a dog closer to a bear or to an ape?
 
 **Answer:** A bear. They meet at Carnivora, but dog and ape only further left, at Mammalia.
+
+## Sources
+
+- [Canis](https://animaldiversity.org/accounts/Canis/), Animal Diversity Web. Counts the dog as a kind of wolf.
+- [Dog](https://www.mammaldiversity.org/taxon/1005940), Mammal Diversity Database. Counts it as its own species.

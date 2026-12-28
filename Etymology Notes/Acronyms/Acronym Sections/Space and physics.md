@@ -1,6 +1,7 @@
 ---
 tags: [etymology, acronyms]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Space and physics acronyms such as NASA, CERN, quasar and tokamak
 ---
 # Space and physics
 
@@ -20,3 +21,7 @@ From the darkest matter to the darkest paint.
 Related: [[Astronomy]], [[Physics and Math]] (the Higgs boson), [[Chemistry]] (fusion)
 
 Back to [[Acronyms]]
+
+## Sources
+
+- Tokamak: [Tokamak](https://en.wikipedia.org/wiki/Tokamak), Wikipedia

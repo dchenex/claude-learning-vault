@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, music, acoustics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: Reading the fretboard pattern, moving it to any key, and what each of the seven modes sounds like.
 written_by: ai
 ---
@@ -53,3 +53,7 @@ For a mode on a chosen note, slide the pattern until the mode's name is under th
 
 1. 1 is on fret 5, so Dorian starts on fret 7: B Dorian
 2. Slide it until Dorian is on D, fret 10. The 1 is then on fret 8 (C).
+
+## Sources
+
+- [Diatonic modes](https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/), Open Music Theory

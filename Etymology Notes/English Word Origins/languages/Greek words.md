@@ -1,6 +1,7 @@
 ---
 tags: [etymology]
 updated: 2026-12-28
+summary: English words taken straight from Greek, how common they are, spelling clues and examples traced back
 ---
 Part of [[English Word Origins]].
 

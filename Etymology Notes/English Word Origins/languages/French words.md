@@ -1,6 +1,7 @@
 ---
 tags: [etymology]
 updated: 2026-12-28
+summary: English words from French, how common they are, spelling clues and examples traced back
 ---
 Part of [[English Word Origins]].
 

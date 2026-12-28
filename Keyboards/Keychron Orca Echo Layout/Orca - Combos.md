@@ -1,6 +1,7 @@
 ---
 tags: [keyboard, orca, zmk]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Every two-key combo on my Orca layout
 ---
 # Orca: Combos
 

@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, music, acoustics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: Note and rest lengths, dots, time signatures, and tempo words with seconds per beat.
 written_by: ai
 ---
@@ -50,3 +50,7 @@ A 6/8 bar is as long as a 3/4 bar, but its six 8ths fall into two groups of thre
 
 1. A quarter rest, since $4 - 3 = 1$ beat
 2. $2 \times 60/90 = 1.33$ s
+
+## Sources
+
+- [Tempo](https://en.wikipedia.org/wiki/Tempo), Wikipedia

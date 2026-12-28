@@ -1,6 +1,7 @@
 ---
 tags: [keyboard]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Index of the keyboard notes, with my layouts, inspiration builds and useful sites
 ---
 # Keyboards: Overview
 

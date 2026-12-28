@@ -1,6 +1,7 @@
 ---
 tags: [etymology, acronyms]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Acronyms for devices and networks, such as USB, SIM, URL and QR code
 ---
 # Getting connected
 
@@ -20,3 +21,8 @@ Plugs, chips and calls.
 Related: [[Computation]] (QR codes, encryption)
 
 Back to [[Acronyms]]
+
+## Sources
+
+- QR: [What does QR code stand for?](https://www.merriam-webster.com/wordplay/what-does-qr-code-stand-for), Merriam-Webster
+- SIM: [25 Words That Are Actually Acronyms](https://www.mentalfloss.com/language/words/25-words-are-actually-acronyms), Mental Floss

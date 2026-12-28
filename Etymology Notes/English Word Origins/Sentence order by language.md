@@ -1,6 +1,7 @@
 ---
 tags: [etymology]
 updated: 2026-12-28
+summary: Which languages put the subject, verb and object in which order
 ---
 Part of [[English Word Origins]].
 

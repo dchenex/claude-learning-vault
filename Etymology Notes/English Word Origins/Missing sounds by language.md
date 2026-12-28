@@ -1,6 +1,7 @@
 ---
 tags: [etymology]
 updated: 2026-12-28
+summary: Sounds that eight major languages lack compared with English, and the reverse
 ---
 Part of [[English Word Origins]].
 

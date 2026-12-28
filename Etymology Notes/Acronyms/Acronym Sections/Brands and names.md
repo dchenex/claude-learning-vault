@@ -1,6 +1,7 @@
 ---
 tags: [etymology, acronyms]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Brand names that are acronyms or blends, such as LEGO, Velcro, WD-40 and 3M
 ---
 # Brands and names
 
@@ -18,3 +19,8 @@ Teflon, burrs and a Tom Swift novel.
 | WD-40 | Water Displacement, 40th formula | It took 40 tries to get right |
 
 Back to [[Acronyms]]
+
+## Sources
+
+- Velcro: [Words from trademarks](https://www.merriam-webster.com/words-at-play/top-10-words-from-trademarks-vol-2), Merriam-Webster
+- TASER: [25 Words That Are Actually Acronyms](https://www.mentalfloss.com/language/words/25-words-are-actually-acronyms), Mental Floss

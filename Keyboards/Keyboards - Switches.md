@@ -1,6 +1,7 @@
 ---
 tags: [keyboard, switches]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: The three types of keyboard switch and the parts inside one
 ---
 # Keyboards: Switches
 
@@ -23,3 +24,8 @@ Back to [[Keyboards - Overview]].
 - **Leaf:** two pieces of metal held apart by the stem. A press lets them touch, which closes the circuit.
 - **Spring:** sets the resistance, which can be constant or build up as you press.
 - **Weight:** the force needed to press the key, usually 45g to 78g.
+
+## Sources
+
+- [Switch basics](https://scholarslab.lib.virginia.edu/blog/mechanical-keyboards-switch-basics/), Scholars' Lab, University of Virginia
+- [Mechanical keyboard switch guide](https://switchandclick.com/mechanical-keyboard-switch-guide/), Switch and Click

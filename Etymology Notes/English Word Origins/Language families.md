@@ -1,6 +1,7 @@
 ---
 tags: [etymology]
 updated: 2026-12-28
+summary: The world's major languages by family, with number of speakers and script
 ---
 Part of [[English Word Origins]].
 

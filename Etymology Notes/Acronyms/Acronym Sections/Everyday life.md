@@ -1,6 +1,7 @@
 ---
 tags: [etymology, acronyms]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Everyday acronyms such as RSVP, ZIP code, AM and PM
 ---
 # Everyday life
 
@@ -18,3 +19,9 @@ Invitations, packages and sprained ankles.
 | ZIP code | Zone Improvement Plan | Introduced by the US Post Office in 1963 |
 
 Back to [[Acronyms]]
+
+## Sources
+
+- AMBER: [Backronym](https://en.wikipedia.org/wiki/Backronym), Wikipedia
+- CARE: [The first CARE package](https://www.history.com/news/the-first-care-package), History
+- ZIP: [50 zippy years](https://postalmuseum.si.edu/50-zippy-years), Smithsonian National Postal Museum

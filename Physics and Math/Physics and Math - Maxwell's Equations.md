@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, physics, math]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: The four laws of electricity and magnetism, and why they predict light
 written_by: ai
 ---
@@ -47,3 +47,7 @@ $$c = \frac{1}{\sqrt{\mu_0\varepsilon_0}} = 3.00\times10^8\ \text{m/s}$$
 6 amperes flow through a wire with a cross-section of 3 mm². What is $J$?
 
 **Answer:** $6/(3\times10^{-6}\ \text{m}^2) = 2\times10^6$ amperes per m².
+
+## Sources
+
+- [Maxwell's equations and electromagnetic waves](https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves), OpenStax University Physics

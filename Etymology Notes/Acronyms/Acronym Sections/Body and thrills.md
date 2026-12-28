@@ -1,6 +1,7 @@
 ---
 tags: [etymology, acronyms]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Acronyms for bodies and sports, such as ASMR, CRISPR, SCUBA and BASE jumping
 ---
 # Body and thrills
 
@@ -20,3 +21,8 @@ Sneezes, jumps and tingles.
 Related: [[Biology]] (DNA)
 
 Back to [[Acronyms]]
+
+## Sources
+
+- ACHOO: [MedGen](https://ncbi.nlm.nih.gov/medgen/C1863416), NCBI
+- BASE, SCUBA: [25 Words That Are Actually Acronyms](https://www.mentalfloss.com/language/words/25-words-are-actually-acronyms), Mental Floss

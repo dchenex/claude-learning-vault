@@ -1,6 +1,7 @@
 ---
 tags: [statistics, index]
-updated: 2026-12-27
+updated: 2026-12-28
+summary: Index of the statistics notes by the question each one answers
 ---
 # Statistics - Overview
 

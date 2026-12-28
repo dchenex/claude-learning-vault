@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, engineering, physics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: Unit conversions, the difference between lb, lbf and slug, and reference values for Earth and space
 written_by: ai
 ---
@@ -57,3 +57,7 @@ The 32.2 is Earth's gravity in ft/s². In free fall, 1 lbf accelerates 1 lb at 3
 How heavy a load can a 2 hp winch lift at 1 ft per second, ignoring losses?
 
 **Answer:** $2 \times 550 = 1{,}100$ lb
+
+## Sources
+
+- [Conversion factors](https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8), NIST

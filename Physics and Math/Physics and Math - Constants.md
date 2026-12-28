@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, physics, math]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: What each physical constant on the card means, with values, units and a use for each
 written_by: ai
 ---
@@ -59,3 +59,7 @@ $c = 1/\sqrt{\mu_0\varepsilon_0}$, because light is an [[Physics and Math - Maxw
 Light has a frequency of $5\times10^{14}$ Hz. How much energy is in one packet, in eV?
 
 **Answer:** $hf = 3.3\times10^{-19}$ J. Divide by $1.60\times10^{-19}$: about 2 eV.
+
+## Sources
+
+- [Fundamental physical constants](https://www.physics.nist.gov/cuu/pdf/wall_2022.pdf), NIST (2022 values)

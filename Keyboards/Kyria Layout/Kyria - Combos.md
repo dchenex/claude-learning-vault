@@ -1,6 +1,7 @@
 ---
 tags: [keyboard, kyria, zmk]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Every key combo on my Kyria layout
 ---
 # Kyria: Combos
 

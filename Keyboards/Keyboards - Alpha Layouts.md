@@ -1,6 +1,7 @@
 ---
 tags: [keyboard, layout]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: QWERTY's drawbacks, and how Dvorak, Colemak, Colemak-DH and Workman differ
 ---
 # Keyboards: Alpha Layouts
 
@@ -59,3 +60,10 @@ Letter frequency:
 - Built on the idea that each finger has preferred movements. The index finger would rather curl in than stretch sideways.
 - Gives the two center columns low priority, like Colemak-DH.
 - Trade-off: more same-finger letter pairs.
+
+## Sources
+
+- [Colemak](https://en.wikipedia.org/wiki/Colemak), Wikipedia
+- [Alternative keyboard layouts](https://deskthority.net/wiki/Alternative_keyboard_layouts), Deskthority
+- [Colemak-DH](https://colemakmods.github.io/mod-dh/)
+- [Workman](https://workmanlayout.org/)

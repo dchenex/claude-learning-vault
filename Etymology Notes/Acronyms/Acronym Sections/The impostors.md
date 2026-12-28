@@ -1,6 +1,7 @@
 ---
 tags: [etymology, acronyms]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Words wrongly thought to be acronyms, such as SOS, Wi-Fi and Adidas, and their real origins
 ---
 # The impostors
 
@@ -17,3 +18,10 @@ These never stood for anything. The words came later.
 | Wiki | What I Know Is | The Hawaiian word for "quick" |
 
 Back to [[Acronyms]]
+
+## Sources
+
+- Adidas, SOS, wiki: [Backronym](https://en.wikipedia.org/wiki/Backronym), Wikipedia
+- Ping: [The story of ping](https://ftp.arl.mil/mike/ping.html), by its author
+- SCRAM: [Putting the axe to the "scram" myth](https://www.nrc.gov/reading-rm/basic-ref/students/history-101/putting-axe-to-scram-myth.html), US NRC
+- Wi-Fi: [What does Wi-Fi really mean?](https://www.merriam-webster.com/wordplay/what-does-wi-fi-really-mean), Merriam-Webster

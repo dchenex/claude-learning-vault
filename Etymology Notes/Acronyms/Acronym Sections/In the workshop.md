@@ -1,6 +1,7 @@
 ---
 tags: [etymology, acronyms]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Engineering acronyms such as PID, FPGA, MOSFET and HEPA
 ---
 # In the workshop
 
@@ -18,3 +19,7 @@ Chips, filters and pipes.
 | SCADA | Supervisory Control And Data Acquisition | The systems that run power grids and water plants |
 
 Back to [[Acronyms]]
+
+## Sources
+
+- Nitinol: [CAMEO](https://cameo.mfa.org/wiki/Nitinol), Museum of Fine Arts, Boston

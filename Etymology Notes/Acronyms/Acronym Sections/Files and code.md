@@ -1,6 +1,7 @@
 ---
 tags: [etymology, acronyms]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Computing acronyms such as GIF, CAPTCHA, BIOS and RAID
 ---
 # Files and code
 
@@ -20,3 +21,7 @@ What computers are made to understand.
 Related: [[Computation]] (computing timeline)
 
 Back to [[Acronyms]]
+
+## Sources
+
+- CAPTCHA, GIF: [25 Words That Are Actually Acronyms](https://www.mentalfloss.com/language/words/25-words-are-actually-acronyms), Mental Floss

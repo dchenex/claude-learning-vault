@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, chemistry, nuclear]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: The map of all nuclei by protons and neutrons, why some are stable, and how each kind of decay moves a nucleus on it
 written_by: ai
 ---
@@ -63,3 +63,9 @@ $$^{238}_{92}\text{U} \to {}^{206}_{82}\text{Pb} + 8\alpha + 6\beta^-$$
 Thorium-232 (90 protons) decays to lead-208 (82 protons). How many alphas and beta − decays?
 
 **Answer:** Mass falls by 24, so 6 alphas. They remove 12 protons but the drop is only 8, so 4 betas.
+
+## Sources
+
+- [Magic number](https://en.wikipedia.org/wiki/Magic_number_(physics)), Wikipedia
+- [Short-lived tin is doubly magic](https://physicsworld.com/a/short-lived-tin-is-doubly-magic/), Physics World
+- [Decay of uranium-238](https://www.env.go.jp/en/chemi/rhm/basic-info/1st/01-02-08.html), Japan Ministry of the Environment

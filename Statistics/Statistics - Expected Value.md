@@ -1,6 +1,7 @@
 ---
 tags: [statistics, probability, decisions]
-updated: 2026-12-27
+updated: 2026-12-28
+summary: The average result of a choice over many repeats, with poker examples
 ---
 # Statistics - Expected Value
 

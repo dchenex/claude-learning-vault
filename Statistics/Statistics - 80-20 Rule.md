@@ -1,6 +1,7 @@
 ---
 tags: [statistics, decisions]
-updated: 2026-12-27
+updated: 2026-12-28
+summary: When a few causes produce most of the effect, and how to check whether your data does this
 ---
 # Statistics - 80-20 Rule
 

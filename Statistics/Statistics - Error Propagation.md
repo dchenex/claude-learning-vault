@@ -1,6 +1,7 @@
 ---
 tags: [statistics, measurement, engineering]
-updated: 2026-12-27
+updated: 2026-12-28
+summary: How uncertainty in measurements carries into a result calculated from them
 ---
 # Statistics - Error Propagation
 

@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, physics, math]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: Finding sine and cosine for any angle on the card, and why e^(iπ) + 1 = 0
 written_by: ai
 ---
@@ -56,3 +56,9 @@ That is the same point on the unit circle, with real numbers across and imaginar
 What are $\sin(5\pi/3)$ and $\cos(5\pi/3)$?
 
 **Answer:** $\pi/3$ before $2\pi$, lower right: $-\sqrt3/2$ and $1/2$.
+
+## Sources
+
+- [Unit circle](https://en.wikipedia.org/wiki/Unit_circle), Wikipedia
+- [Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity), Wikipedia
+- [Golden ratio](https://mathworld.wolfram.com/GoldenRatio.html), MathWorld

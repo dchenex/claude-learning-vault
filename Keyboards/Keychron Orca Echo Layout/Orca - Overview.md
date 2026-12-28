@@ -1,6 +1,7 @@
 ---
 tags: [keyboard, orca, zmk]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: My Kyria layout moved to the Keychron Orca Echo, with firmware status and board details
 source: https://github.com/dchenex/zmk-config-orca
 ---
 # Keychron Orca Echo: Overview

@@ -1,6 +1,7 @@
 ---
 tags: [vim, shortcuts]
 updated: 2026-12-28
+summary: Cheat sheet of Vim commands
 ---
 # Vim Commands
 

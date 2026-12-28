@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, engineering, physics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: What the card's seven physics equations say, what each symbol means, and what each is used for
 written_by: ai
 ---
@@ -85,3 +85,9 @@ It gives electrons' energy levels in atoms, which decide the colors they glow an
 You double the mass of a part on a spring. Where does its natural frequency go?
 
 **Answer:** it falls to $1/\sqrt2 = 71\%$.
+
+## Sources
+
+- [Navier-Stokes equations](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/navier-stokes-equation/), NASA
+- [Ideal rocket equation](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-rocket-equation/), NASA
+- [Delta-v budget](https://en.wikipedia.org/wiki/Delta-v_budget), Wikipedia

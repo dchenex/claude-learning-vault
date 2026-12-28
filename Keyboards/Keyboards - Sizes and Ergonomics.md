@@ -1,6 +1,7 @@
 ---
 tags: [keyboard, ergonomics]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Keyboard sizes, ortholinear and split boards, and three common strain problems with fixes
 ---
 # Keyboards: Sizes and Ergonomics
 
@@ -44,7 +45,7 @@ Each half sits at shoulder width and can be angled ("splayed") to match your han
 |---|---|---|
 | Ulnar deviation | Wrists bend outward because the home keys are narrower than your shoulders. Often linked to carpal tunnel syndrome. | Split keyboard |
 | Forearm pronation | Palms face down, which rotates the forearm bones, presses on the muscle and reduces blood flow. | Tenting |
-| Wrist extension | Wrists bend up above the joint, which reduces blood flow and leads to pain and numbness. | Keep the board flat, use wrist rests |
+| Wrist extension | Wrists bend up above the joint, which reduces blood flow and leads to pain and numbness. | Keep the board flat or tilted away from you, and your hands off any wrist rest while typing. Resting on one presses on the carpal tunnel. |
 
 **Ulnar deviation**
 
@@ -57,3 +58,7 @@ Each half sits at shoulder width and can be angled ("splayed") to match your han
 **Wrist extension**
 
 ![[rsi-wrist-extension.png]]
+
+## Sources
+
+- Cornell University Ergonomics: [keyboard design](https://ergo.human.cornell.edu/AHTutorials/ckd.htm), [keyboard notes](https://ergo.human.cornell.edu/DEA3250Flipbook/DEA3250notes/keyboards.html)

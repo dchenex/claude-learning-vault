@@ -1,6 +1,7 @@
 ---
 tags: [writing]
 updated: 2026-12-28
+summary: Lecture notes on writing to change a reader's mind instead of showing what you know
 ---
 # Craft of Writing Effectively
 

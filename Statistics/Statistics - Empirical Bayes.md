@@ -1,6 +1,7 @@
 ---
 tags: [statistics, estimation]
-updated: 2026-12-27
+updated: 2026-12-28
+summary: Improving many noisy averages by pulling each one toward the group average
 ---
 # Statistics - Empirical Bayes
 

@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, engineering, physics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: How to check a part for bending, buckling, pressure and combined stress, with worked examples
 written_by: ai
 ---
@@ -79,3 +79,8 @@ Use it for metals that bend before they break, in plane stress: none through the
 A pipe with closed ends holds 2 MPa, with a 100 mm radius and 4 mm wall. Find the hoop and von Mises stress.
 
 **Answer:** hoop $2\times100/4 = 50$ MPa, axial 25 MPa, von Mises 43 MPa
+
+## Sources
+
+- [Thin-walled pressure vessels](https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Strength_of_Materials/13%3A_Thin-Walled_Pressure_Vessels) and [columns](https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Strength_of_Materials/15%3A_Columns), LibreTexts
+- [Von Mises yield criterion](https://en.wikipedia.org/wiki/Von_Mises_yield_criterion), Wikipedia

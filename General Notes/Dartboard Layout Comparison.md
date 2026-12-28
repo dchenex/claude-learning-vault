@@ -1,6 +1,7 @@
 ---
 tags: [darts, math, optimization]
 updated: 2026-12-28
+summary: Compares the standard dartboard with Matt Parker's redesign and a new layout found by exact search
 ---
 # Dartboard Layout Comparison
 

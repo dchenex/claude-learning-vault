@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, music, acoustics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: How to build the eight chord types on any root, how each sounds, and which chords belong to a key.
 written_by: ai
 ---
@@ -40,3 +40,7 @@ A plain 7 means ♭7. Only maj7 uses the scale's own 7th.
 
 1. D F♯ A C
 2. G, Am, Bm, C, D, Em, F♯°
+
+## Sources
+
+- [Chord symbols](https://viva.pressbooks.pub/openmusictheory/chapter/chord-symbols/), Open Music Theory

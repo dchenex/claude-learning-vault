@@ -1,6 +1,7 @@
 ---
 tags: [etymology, acronyms]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Military acronyms such as NATO, MRE, SITREP and FUBAR
 ---
 # In uniform
 
@@ -18,3 +19,8 @@ Rations, reports and very large bombs.
 | SITREP | SITuation REPort | A quick update on what is happening |
 
 Back to [[Acronyms]]
+
+## Sources
+
+- FUBAR: [What does FUBAR mean?](https://www.mentalfloss.com/history/military/what-does-fubar-mean), Mental Floss
+- RPG: [Backronym](https://en.wikipedia.org/wiki/Backronym), Wikipedia

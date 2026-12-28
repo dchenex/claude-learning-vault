@@ -1,6 +1,7 @@
 ---
 tags: [statistics, probability, puzzles]
-updated: 2026-12-27
+updated: 2026-12-28
+summary: Why switching doors wins 2 times in 3, explained three ways
 ---
 # Statistics - Monty Hall Problem
 

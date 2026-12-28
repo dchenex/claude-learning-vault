@@ -1,6 +1,7 @@
 ---
 tags: [etymology, acronyms]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Medical acronyms such as CPR, MRI and EKG, and what each stands for
 ---
 # At the doctor
 
@@ -18,3 +19,7 @@ Scans, scores and tiny patients.
 | NICU | Neonatal Intensive Care Unit | Said "nick-you"; where the tiniest babies go |
 
 Back to [[Acronyms]]
+
+## Sources
+
+- APGAR: [The Apgar score](https://pmc.ncbi.nlm.nih.gov/articles/PMC6056375), and [Backronym](https://en.wikipedia.org/wiki/Backronym), Wikipedia

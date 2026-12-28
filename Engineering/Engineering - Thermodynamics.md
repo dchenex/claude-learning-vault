@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, engineering, physics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: The three laws of thermodynamics, why heat flows from hot to cold, and the best efficiency an engine can have
 written_by: ai
 ---
@@ -49,3 +49,8 @@ A perfect crystal at absolute zero (−273 °C) has only one arrangement, and $\
 
 1. No. The food isn't isolated. The heat released into the kitchen raises the entropy there by more.
 2. No. The limit is $1 - 300/600 = 50\%$.
+
+## Sources
+
+- [The four laws of thermodynamics](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_\(Physical_and_Theoretical_Chemistry\)/Thermodynamics/The_Four_Laws_of_Thermodynamics), LibreTexts
+- [Classical thermodynamics](https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S4.html), David Tong, Cambridge

@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, computing, logic]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: Entropy, Nyquist sampling, Bayes' theorem and attention, each with its formula, symbols and a worked example
 written_by: ai
 ---
@@ -73,3 +73,8 @@ The steps:
 
 1. 2 bits, since each side has $p = 1/4$.
 2. A 4 kHz tone, since $10 - 6 = 4$.
+
+## Sources
+
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
+- [44,100 Hz](https://en.wikipedia.org/wiki/44,100_Hz), Wikipedia

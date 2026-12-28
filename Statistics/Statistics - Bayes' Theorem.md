@@ -1,6 +1,7 @@
 ---
 tags: [statistics, probability]
-updated: 2026-12-27
+updated: 2026-12-28
+summary: How to update a belief when new evidence arrives, with a medical test example
 ---
 # Statistics - Bayes' Theorem
 

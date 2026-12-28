@@ -1,7 +1,7 @@
 from speakers import SPK,SPN,num
 import json,re,os,shutil,collections
 P='/mnt/project-files/word-origins/obsidian-new/';shutil.rmtree(P,ignore_errors=True)
-N='English Word Origins';V='Etymology Notes/'+N+'/'  # folder in the vault; links carry the full path so they never land in the old folder
+N='English Word Origins';V='Etymology Notes/'+N+'/'  # folder in the vault
 LANGN={'Old English words','French words','Latin words','Old Norse words','Greek words','Dutch words','Words from everywhere else'}  # kept in languages/
 SUB=lambda a:'languages/'+a if a in LANGN else a
 def lk(t):
@@ -10,7 +10,7 @@ def lk(t):
         bar='\\|' if l.startswith('|') else '|'
         def f(m):
             a,_,b=m[2].replace('\\|','|').partition('|')
-            return m[1]+'[['+V+'images/'+a+']]' if m[1] else '[['+V+SUB(a)+bar+(b or a)+']]'
+            return m[1]+'[['+a+']]' if m[1] else '[['+a+(bar+b if b and b!=a else '')+']]'  # name only, not the folder
         o.append(re.sub(r'(!?)\[\[([^\]]+)\]\]',f,l))
     return '\n'.join(o)
 D=json.load(open('page/words.json'));W=D['words'];S=D['share'];C=json.load(open('page/content.json'));A=json.load(open('page/acc.json'));SY=json.load(open('page/syntax.json'));LG=json.load(open('page/langs.json'))

@@ -1,6 +1,7 @@
 ---
 tags: [etymology]
 updated: 2026-12-28
+summary: Latin and Greek roots, and spellings that hint at where a word came from
 ---
 Part of [[English Word Origins]].
 

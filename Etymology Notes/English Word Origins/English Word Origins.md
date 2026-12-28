@@ -1,6 +1,7 @@
 ---
 tags: [etymology]
 updated: 2026-12-28
+summary: How words got into English, in four branches, with links to each language's word list
 ---
 
 # Where a word comes from

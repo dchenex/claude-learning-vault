@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, biology, evolution]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: How DNA is copied into RNA and read three letters at a time to build a protein, with a worked example
 written_by: ai
 ---
@@ -40,3 +40,7 @@ DNA stores the recipes for proteins. RNA carries a copy of one recipe (a gene) t
 
 1. AUG GGC UGA
 2. The new codon means the same amino acid.
+
+## Sources
+
+- [The genetic code](https://courses.lumenlearning.com/suny-osbiology2e/chapter/the-genetic-code/), OpenStax Biology 2e

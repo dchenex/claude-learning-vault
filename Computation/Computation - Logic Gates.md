@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, computing, logic]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: What AND, OR, NAND and NOT do, how gates add numbers, and De Morgan's law
 written_by: ai
 ---
@@ -47,3 +47,7 @@ $$\neg(A \lor B) = \neg A \land \neg B$$
 
 1. Carry $1 \land 1 = 1$. Right digit $1 \land \neg 1 = 0$. Together 10, which is two.
 2. Not raining and not cold.
+
+## Sources
+
+- [NAND logic](https://en.wikipedia.org/wiki/NAND_logic), Wikipedia

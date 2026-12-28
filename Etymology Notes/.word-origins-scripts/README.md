@@ -1,1 +1,3 @@
 Rebuild the page: copy page/words.js from the English Word Origins folder to page/, strip `window.WORDS=` and the final `;` and save as page/words.json. Then run mk.py (page), pics.js (pictures), notes.py (notes; edit the output path P first). Page text lives in mk.py and page/template.html; chart rules in chart.py (run `chart.py test` to score). build.py, export.py and langs.py need the original datasets and are only for retracing words.
+
+The notes were edited by hand on 2026-12-28 (properties, Sources lists, explanations). Running notes.py over them would undo those edits, so write to another folder and copy over only what changed.

@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, astronomy, physics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: What sets a planet's gravity and year, and how close a moon can orbit before it breaks up
 written_by: ai
 ---
@@ -41,3 +41,8 @@ $R$ is the planet's radius, $\rho_M$ its density and $\rho_m$ the moon's density
 A planet has 8 times Earth's mass and twice its radius, and is 4 times as far from the Sun. What are its gravity and year?
 
 **Answer:** $8/2^2 = 2$ times Earth's gravity, and $4^{3/2} = 8$ years.
+
+## Sources
+
+- [Planetary fact sheet, ratio to Earth](https://nssdc.gsfc.nasa.gov/planetary/factsheet/planet_table_ratio.html), NASA
+- [Roche limit](https://en.wikipedia.org/wiki/Roche_limit), Wikipedia

@@ -1,6 +1,7 @@
 ---
 tags: [etymology, acronyms]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Police acronyms such as SWAT, APB, BOLO and M.O.
 ---
 # On the case
 
@@ -18,3 +19,8 @@ What the police say on the radio and on TV.
 | Unsub | UNknown SUBject | A blend; what the FBI calls a suspect it can't name yet |
 
 Back to [[Acronyms]]
+
+## Sources
+
+- BOLO, CI, unsub: [Police and FBI acronyms](https://www.michaelconnelly.com/extras/police-fbi-acronyms/), Michael Connelly
+- APB, BOLO, SWAT: [Police abbreviations](https://www.yourdictionary.com/articles/police-abbreviations-acronyms), YourDictionary

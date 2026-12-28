@@ -1,6 +1,7 @@
 ---
 tags: [statistics, modeling, engineering]
-updated: 2026-12-27
+updated: 2026-12-28
+summary: Fitting a straight line to data, judging the fit, and avoiding overfitting
 ---
 # Statistics - Linear Regression
 

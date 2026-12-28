@@ -1,6 +1,7 @@
 ---
 tags: [statistics, probability, machine-learning]
-updated: 2026-12-27
+updated: 2026-12-28
+summary: How to turn a list of scores into probabilities, and what temperature does
 ---
 # Statistics - Softmax
 

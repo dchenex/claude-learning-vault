@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, music, acoustics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: How to read sharps, flats, related keys, relative minors and Camelot mixing codes off the circle.
 written_by: ai
 ---
@@ -40,3 +40,8 @@ F C G D A E B
 
 1. Four steps counterclockwise: B♭ E♭ A♭ D♭
 2. 12A, 11A, 1A, 12B
+
+## Sources
+
+- [Circle of fifths](https://en.wikipedia.org/wiki/Circle_of_fifths), Wikipedia
+- [How to use the Camelot wheel](https://mixedinkey.com/workflows/how-to-use-the-camelot-wheel/), Mixed In Key

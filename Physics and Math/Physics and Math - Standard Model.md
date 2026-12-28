@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, physics, math]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: The particles that make up matter and carry forces, their masses, and the symmetry behind them
 written_by: ai
 ---
@@ -61,3 +61,7 @@ Gravity, dark matter and dark energy are not part of the model.
 A neutron is one up and two downs. What is its charge?
 
 **Answer:** $\frac23 - \frac13 - \frac13 = 0$.
+
+## Sources
+
+- [Particle summary tables](https://pdg.lbl.gov/2026/tables/contents_tables.html), Particle Data Group, 2026

@@ -1,6 +1,7 @@
 ---
 tags: [keyboard, keycaps]
-updated: 2026-12-26
+updated: 2026-12-28
+summary: Keycap profiles with heights, materials and printing methods
 ---
 # Keyboards: Keycaps
 
@@ -48,3 +49,9 @@ Back to [[Keyboards - Overview]].
 - **R2:** round 2, a second run of a keyset.
 - **ANSI / ISO:** the two main standards for physical layout. See [[Keyboards - Sizes and Ergonomics]].
 - **O-rings:** small rubber rings fitted to keycaps to soften the noise of bottoming out.
+
+## Sources
+
+- [Keycap profile differences](https://fantechworld.com/blogs/fantech-tips/keycap-profiles-differences), Fantech
+- [Guide to keycap profiles](https://hirosarts.com/blog/guide-to-different-keycap-profiles/), Hirosarts
+- [How to pick keycaps](https://www.tomshardware.com/how-to/pick-keycaps-mechanical-keyboard), Tom's Hardware

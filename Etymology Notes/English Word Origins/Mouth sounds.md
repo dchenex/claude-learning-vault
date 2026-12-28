@@ -1,6 +1,7 @@
 ---
 tags: [etymology]
 updated: 2026-12-28
+summary: The IPA consonants and vowels, by where in the mouth each is made
 ---
 Part of [[English Word Origins]].
 
