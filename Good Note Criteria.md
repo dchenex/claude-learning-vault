@@ -6,40 +6,15 @@ written_by: ai
 ---
 # Good Note Criteria
 
-A good note is correct, and lets someone new to the topic understand it, use it and find it again quickly. Use this page to write a note or to score one. How to save, name and format notes is in [[AGENTS]].
+- **Accuracy:** every fact matches its source and every calculation is right. Pass or fail; fix errors before judging the rest.
+- **Clarity:** every number, symbol and step is explained.
+- **Understanding:** it says why, uses a concrete example, and lets readers test themselves.
+- **Findability:** the main point comes first, and any fact can be found again in seconds.
+- **Concision:** nothing can be cut without losing meaning.
+- **Split:** one topic per note, divided where the content divides, never to reach a set number or equal length.
 
-## The criteria
+Skip any criterion that doesn't fit the note: a list of acronyms needs no worked example.
 
-Accuracy comes first: fix any error before judging the rest.
+## Scoring
 
-| Criterion | A good note |
-|---|---|
-| **Accuracy** (pass or fail) | Matches its sources on every fact, and every calculation can be traced and comes out right when redone |
-| **Clarity** | Explains every number, symbol and step, including constants |
-| **Understanding** | Says why a rule holds, not just what it is, uses a concrete example, and lets readers test themselves |
-| **Findability** | Puts the main point first, not buried mid-paragraph, and any fact can be found again in seconds |
-| **Concision** | Has nothing that could be cut without losing meaning: no side trivia, no point made twice |
-| **Split** | Covers one topic, divided from other notes where the content divides, never to reach a set number or equal length |
-
-Clarity and concision can seem to conflict. Cut asides and repetition, not the step a new reader needs.
-
-## Which criteria fit which note
-
-Accuracy, findability, concision and split apply to every note. The other two depend on its job:
-
-| Type of note | Clarity and understanding |
-|---|---|
-| Explanation, like [[Statistics - Entropy]] | Both apply in full |
-| Lookup list, like [[Acronyms]] or [[Vim Commands]] | Each entry should make sense alone. No reasons, examples or self-test needed |
-| Cue card, like [[Astronomy]] | Bare on purpose: it should match the engraved card. Explanations belong in the topic's own folder |
-| Record or summary, like [[Kyria - Layers]] or [[Craft of Writing Effectively]] | Clarity applies. Reasons only where they help; no self-test needed |
-| Index, like [[Statistics - Overview]] | Say enough about each note to choose the right one |
-
-## Scoring a note
-
-1. Decide its type, so it isn't marked down for something it doesn't need.
-2. Check accuracy: open the sources and redo the calculations. List anything you couldn't check.
-3. For each other criterion that applies, quote the weakest spot and suggest a fix. If nothing is wrong, say so. Judge split by looking at the whole folder.
-4. Run the reader test: a new AI chat that has seen only the note answers questions about it. For an explanation, add a problem the note doesn't solve. Whatever it gets wrong or has to guess shows what the note is missing.
-
-The scorer should not be the chat that wrote the note, because the writer already knows what it meant.
+For each criterion, quote the weakest spot and suggest a fix. Then have a new AI chat read only the note, answer questions about it and solve a problem it doesn't cover. Whatever it gets wrong shows what the note is missing.
