@@ -1,6 +1,6 @@
 ---
 tags: [index]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: Starting point for the vault, with a map of every folder.
 ---
 # Home
@@ -17,6 +17,7 @@ My reference vault. Start here, open a topic's starting notes, then follow its l
 | Reference Cards | Science, music, philosophy and computing notes from my engraved wallet cards | [[Reference Cards]] |
 | Astronomy | Explains my Astronomy card | [[Astronomy - Stars\|Stars]], [[Astronomy - Planets\|Planets]], [[Astronomy - Distances and Expansion\|Distances and Expansion]] |
 | Biology | Explains my Biology card | [[Biology - Timeline of Life\|Timeline of Life]], [[Biology - Geologic Periods and Mass Extinctions\|Geologic Periods and Mass Extinctions]], [[Biology - DNA and RNA\|DNA and RNA]], [[Biology - Classification\|Classification]] |
+| Books | Notes on books and their adaptations, starting with Dune | [[Dune - Books vs Part Three\|Dune: Books vs Part Three]], [[Dune - The Rest of the Series\|Dune: The Rest of the Series]] |
 | Chemistry | Explains my Chemistry card | [[Chemistry - Periodic Table and Bonds\|Periodic Table and Bonds]], [[Chemistry - pH Scale\|pH Scale]], [[Chemistry - Nuclide Chart and Decay\|Nuclide Chart and Decay]], [[Chemistry - Fusion and Fission\|Fusion and Fission]] |
 | Computation | Explains my Computation card | [[Computation - Logic Gates\|Logic Gates]], [[Computation - Big O and Computing Limits\|Big O and Computing Limits]], [[Computation - Encryption\|Encryption]], [[Computation - QR Codes\|QR Codes]], [[Computation - Equations\|Equations]], [[Computation - Timeline\|Timeline]] |
 | Engineering | Explains my Engineering card | [[Engineering - Structures\|Structures]], [[Engineering - Materials\|Materials]], [[Engineering - Physics Equations\|Physics Equations]], [[Engineering - Thermodynamics\|Thermodynamics]], [[Engineering - Units and Reference Values\|Units and Reference Values]] |
