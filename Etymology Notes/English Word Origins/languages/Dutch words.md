@@ -20,7 +20,7 @@ Traders, sailors and brewers across the North Sea.
 
 ## Common words
 
-| Word | Form in Dutch and Low German | Proto-Indo-European root |
+| Word | Form in Dutch and Low German | [[English Word Origins#Reading the word lists\|Proto-Indo-European root]] |
 | --- | --- | --- |
 | trade | trade |  |
 | luck | luc |  |
@@ -46,10 +46,6 @@ Traders, sailors and brewers across the North Sea.
 | packed | pak |  |
 | cruise | kruisen |  |
 | plug | plugge |  |
-| tattoo | taptoe |  |
-
-Proto-Indo-European is the lost ancestor of most languages from Europe to northern India. Its roots were never written down, only worked out by comparing its descendants.
+| tattoo (the drum signal) | taptoe |  |
 
 **More:** drill, cookie, slim, sketch, dope, wagon, reef, yacht
-
-The words were traced automatically from the sources in [[English Word Origins]], so expect a few mistakes.

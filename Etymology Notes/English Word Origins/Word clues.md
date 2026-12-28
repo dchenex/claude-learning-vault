@@ -62,7 +62,7 @@ Learn one root and you can crack open dozens of words. **trans** (across) + **po
 | **scieran** | cut | shear, share, short, shirt |
 | **dōn** | do | do, deed, doom |
 
-The full lists are in [[Latin words]] and [[Greek words]].
+More words from each are in [[Latin words]], [[Greek words]] and [[Old English words]].
 
 ## Spelling clues
 
@@ -102,6 +102,4 @@ Grouped by where the words came from. Each clue was tested on the 17,350 traced 
 | --- | --- | --- | --- |
 | **ph, said “f”** | 65% pass through Greek | philosophy, photo, physical |  |
 | **ch, said “k”** | 82% pass through Greek | technology, chaos, Christmas |  |
-| **rh** | 100% pass through Greek, though only 6 common words have it | rhythm, rhyme, rhetoric |  |
-
-The words were traced automatically from the sources in [[English Word Origins]], so expect a few mistakes.
+| **rh at the start** | 100% pass through Greek, though only 6 common words have it | rhythm, rhyme, rhetoric |  |

@@ -30,7 +30,6 @@ The firmware is on GitHub: **[dchenex/zmk-config](https://github.com/dchenex/zmk
 | Controllers | nice!nano v2 (wireless) |
 | Knobs | Two rotary encoders, one per half |
 | Firmware | ZMK |
-| Keymap file | `config/kyria_rev3.keymap` in [dchenex/zmk-config](https://github.com/dchenex/zmk-config) |
 
 Each half has 3 rows of 6 keys, 2 extra inner keys, and 5 thumb keys.
 

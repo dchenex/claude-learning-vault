@@ -82,9 +82,9 @@ It gives electrons' energy levels in atoms, which decide the colors they glow an
 
 ## Test yourself
 
-You double the mass of a part on a spring. Where does its natural frequency go?
+A rocket must gain 6 km/s with an exhaust speed of 3 km/s. What share of its starting mass is left at the end? What if the exhaust were twice as fast?
 
-**Answer:** it falls to $1/\sqrt2 = 71\%$.
+**Answer:** $m_0/m_1 = e^{6/3} = 7.4$, so $1/7.4 = 14\%$ is left. Twice as fast gives $e^1 = 2.7$, so 37% is left.
 
 ## Sources
 

@@ -27,7 +27,7 @@ $$\hat\theta_i = \mu + w_i(\bar{x}_i - \mu) \qquad w_i = \frac{\tau^2}{\tau^2 + 
 Efron and Morris took 18 players' first 45 at-bats of 1970. The group average was .265. (Steps use unrounded values.)
 
 1. **Luck:** for a yes/no result with chance $p$, the variance is $p(1-p)$. So $\sigma^2 \approx .265 \times .735 = .195$, and $\sigma^2/45 = .00433$.
-2. **Variance of the 18 averages:** $.00550$. That is their summed squared distances from .265, .08244, divided by $18 - 3 = 15$ to correct for the small group.
+2. **Variance of the 18 averages:** $.00550$. That is their summed squared distances from .265, .08244, divided by $18 - 3 = 15$. One is lost because the group average comes from the same data, and two more because $w$ would otherwise come out too low on average.
 3. **Real differences:** $\tau^2 \approx .00550 - .00433 \approx .00116$.
 4. **Trust:** $w = \frac{.00116}{.00116+.00433} \approx .212$.
 
@@ -57,7 +57,7 @@ Who is the best song picker in [GTML Season 2](https://drive.google.com/file/d/1
 The calculation used the season's 206 songs, not just these players'.
 
 - **Luck:** one player's songs typically land $\sigma \approx 5.2$ points from their average. Over 12 songs, luck alone gives an average a variance of about $5.2^2/12 \approx 2.3$.
-- **Real differences:** subtracting luck left $-0.30$, less spread than luck predicts, so $\tau^2 = 0$.
+- **Real differences:** the averages' measured variance is about 2.0. Subtracting luck's 2.3 leaves $-0.30$: less spread than luck predicts, so $\tau^2 = 0$.
 
 Every $w$ is then 0, and everyone shrinks to the league average of **9.22**.
 

@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, astronomy, physics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: How far things are in light travel time, and how fast space is stretching
 written_by: ai
 ---
@@ -10,7 +10,7 @@ Explains part of my [[Astronomy]] card (card 3, front).
 
 ## Distances
 
-**Distances are light travel times, so looking far is looking back.** You see the Sun as it was 8.3 minutes ago. A light year (ly) is about 9.5 trillion km.
+**Except for the last row, distances are light travel times, so looking far is looking back.** You see the Sun as it was 8.3 minutes ago. A light year (ly) is about 9.5 trillion km.
 
 | What | Distance |
 |---|---|

@@ -10,7 +10,7 @@ Explains part of my [[Music]] card (card 4, front). See also [[Music - Circle of
 
 ## Chords
 
-A chord is three or more notes played together, named after its **root**. The numbers count notes of the major scale that starts on the root: in C (C D E F G A B), 1 3 5 is C E G. Notes 1 to 7 sit 0 2 4 5 7 9 11 semitones above the root. A semitone is one piano key, black keys included, or one guitar fret. ♭ lowers a note one semitone and ♯ raises it one.
+A chord is three or more notes played together, named after its **root**. The numbers count notes of the major scale that starts on the root: in C (C D E F G A B), 1 3 5 is C E G. Notes 1 to 7 sit 0 2 4 5 7 9 11 [[Music - Frequencies, Intervals and Harmonics#Notes in hertz|semitones]] above the root.
 
 | Chord | Formula | Semitones above root | On C | Sound |
 |---|---|---|---|---|

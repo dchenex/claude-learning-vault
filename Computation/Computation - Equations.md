@@ -1,7 +1,7 @@
 ---
 tags: [reference-card, explained, computing, logic]
 updated: 2026-12-28
-summary: Entropy, Nyquist sampling, Bayes' theorem and attention, each with its formula, symbols and a worked example
+summary: Nyquist sampling and attention explained, with links to the notes on the card's other equations
 written_by: ai
 ---
 # Computation - Equations
@@ -16,14 +16,7 @@ Two more are in other notes: [[Computation - Logic Gates#De Morgan's law|De Morg
 
 $$H = -\sum p\log_2 p$$
 
-Entropy $H$ is the average surprise in a message, in bits. Data can't be compressed below it without loss.
-
-- $p$ is each outcome's probability, and $\sum$ adds up over all outcomes.
-- $-\log_2 p$ is the surprise of one outcome: how many times you halve 1 to get $p$. So $p = 1/4$ gives 2 bits. It can be a fraction: $p = 0.9$ gives 0.15.
-
-*Example:* a coin that lands heads 90% of the time has $0.9 \times 0.15 + 0.1 \times 3.32 = 0.47$ bits. A fair coin has 1 bit, because it is harder to guess.
-
-More in [[Statistics - Entropy]].
+The average surprise in a message, in bits, and the limit on compressing it without loss. Explained in [[Statistics - Entropy]].
 
 ### Nyquist sampling
 
@@ -37,13 +30,7 @@ To record a wave, the sample rate $f_s$ must be more than twice its highest freq
 
 $$P(A \mid B) = \frac{P(B \mid A)\,P(A)}{P(B)}$$
 
-Updates a belief $A$ after seeing evidence $B$. $P(A \mid B)$ is the probability of $A$ given $B$.
-
-*Example:* 1% of people have a disease ($A$). A test catches 90% of them, but also flags 9% of healthy people. You test positive ($B$). Of 1,000 people, 9 of the 10 sick and about 89 of the 990 healthy test positive. That is 98, so $P(B) = 0.098$:
-
-$$P(A \mid B) = \frac{0.9 \times 0.01}{0.098} \approx 9\%$$
-
-It is low because healthy people far outnumber sick ones. More in [[Statistics - Bayes' Theorem]].
+Updates a belief $A$ after seeing evidence $B$. Explained in [[Statistics - Bayes' Theorem]].
 
 ### Attention
 
@@ -59,20 +46,20 @@ The model learns to give each word three lists of numbers, stored as rows of the
 
 The steps:
 
-1. **Score.** $QK^T$ multiplies each query with each key, number by number, and adds up. A good match scores high. ($T$ turns $K$ on its side so the lists line up.)
-2. **Shrink.** Divide by $\sqrt{d_k}$, where $d_k$ is how many numbers are in each key. Longer keys give bigger scores, which would push nearly all the weight onto one word and stall learning. It is a square root because pluses and minuses partly cancel.
+1. **Score.** $QK^T$ multiplies each query with each key, number by number, and adds up. A good match scores high. ($T$ means transpose: it swaps the rows and columns of $K$, so every query meets every key.)
+2. **Shrink.** Divide by $\sqrt{d_k}$, where $d_k$ is how many numbers are in each key. Longer keys give bigger scores, which would push nearly all the weight onto one word. Small changes would then barely move the output, so training would have little to learn from. It is a square root because pluses and minuses partly cancel.
 3. **Weigh.** [[Statistics - Softmax|Softmax]] raises $e$ to each score, then divides by the total, giving weights that add to 1. Scores of 2 and 0 become $e^2/(e^2 + e^0) = 0.88$ and 0.12.
 4. **Blend.** Multiply each word's $V$ by its weight and add up.
 
 ## Test yourself
 
-1. What is the entropy of a fair four-sided die?
-2. A 6 kHz tone is sampled at 10 kHz. What gets recorded?
+1. A 6 kHz tone is sampled at 10 kHz. What gets recorded?
+2. In attention, a word's scores against two words are 1 and 0 after shrinking. What weights do they get?
 
 *Answers:*
 
-1. 2 bits, since each side has $p = 1/4$.
-2. A 4 kHz tone, since $10 - 6 = 4$.
+1. A 4 kHz tone, since $10 - 6 = 4$.
+2. $e/(e + 1) = 0.73$ and 0.27.
 
 ## Sources
 

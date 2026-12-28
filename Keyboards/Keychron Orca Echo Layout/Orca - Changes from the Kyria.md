@@ -24,6 +24,8 @@ The letters and nearly all the combos are unchanged. What had to change is the t
 | Nav | Left pinky and right thumb | Both inner keys |
 | Num | Left thumb, or hold right Space | Both bottom corners |
 | Del | Left inner key | Left pinky, bottom letter row |
+| `=` on the Num layer, left half | Left Enter | Tab |
+| Backspace on the Num layer, left half | Del key | Left Nav key |
 | Right Ctrl | Its own thumb key | Hold the right Space |
 | Left Ctrl, left Alt | Left thumb | Left bottom row |
 | Right Win | Right thumb | Right bottom row |
@@ -41,7 +43,7 @@ The left Space is the same on both: tap for Space, hold for Shift.
 - **One key to switch Bluetooth device**, instead of a combo for each.
 - **Ctrl+Print Screen** by holding PrtSc.
 - **Left Win and right Alt keys**.
-- **`=` on the left hand** of the Num layer is now on Tab.
+- **A longer wait on `U` + `O`**: 500 ms without typing instead of 250, because "ou" is so common.
 
 ## Removed
 

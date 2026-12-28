@@ -13,7 +13,7 @@ The International Phonetic Alphabet (IPA) gives each speech sound one symbol. Th
 
 ## Consonants
 
-Each number matches a spot in the drawing. In a pair, the voice buzzes on the right one. Yellow marks the sounds English uses. Gray boxes are judged impossible to say.
+Each number matches a spot in the drawing. In a pair, the voice buzzes on the right one. Yellow marks the sounds English uses. Gray boxes are judged impossible to say. Three English sounds are not in the grid: w uses two spots at once (1 and 8), and ch (tʃ) and j (dʒ) are each a stop that opens into a squeezed sound.
 
 ![[ipa-consonants.png]]
 

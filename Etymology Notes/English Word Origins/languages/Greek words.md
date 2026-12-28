@@ -20,7 +20,7 @@ Mostly science, medicine and ideas, often passed along through Latin and French 
 
 ## Common words
 
-| Word | Form in Greek | Proto-Indo-European root |
+| Word | Form in Greek | [[English Word Origins#Reading the word lists\|Proto-Indo-European root]] |
 | --- | --- | --- |
 | technology | τεχνολογία |  |
 | photo | phōs |  |
@@ -48,8 +48,4 @@ Mostly science, medicine and ideas, often passed along through Latin and French 
 | moron | μωρός |  |
 | ceramic | κεραμικός |  |
 
-Proto-Indo-European is the lost ancestor of most languages from Europe to northern India. Its roots were never written down, only worked out by comparing its descendants. The h₁, h₂ and h₃ stand for three lost throat sounds whose exact pronunciation is unknown.
-
 **More:** pneumonia, asthma, energetic, tactic, exodus, perimeter, protagonist, pornography, drastic, symposium, gymnastics, archaeology, oasis, logos, pediatric, thyroid, cosmos, anthology, diaspora, kudos, taxis, chlorine, eureka, hypocritical, gastric, sclerosis, pediatrics, tau, orthodoxy, prosthetic, synergy, misogyny, magma, esoteric, anorexia, neuron, anthrax, pancreas, hegemony, nomadic, mantis
-
-The words were traced automatically from the sources in [[English Word Origins]], so expect a few mistakes.

@@ -93,6 +93,6 @@ All thumb keys: ·
 
 | Layer | Left knob | Right knob |
 |---|---|---|
-| QWERTY | Volume | Next / previous track |
+| QWERTY and Gallium | Volume | Next / previous track |
 | Num | Fast forward / rewind | Not set |
 | Nav | Screen brightness | Page Down / Page Up |

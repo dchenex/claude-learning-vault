@@ -9,13 +9,25 @@ Back to [[Keyboards - Overview]].
 
 ## Sizes
 
+| Size | Keys | What it drops |
+|---|---|---|
+| 100% (full size) | 104–108 | Nothing |
+| 1800 | 99–104 | Lock and pause keys, and most of the gaps |
+| 96% or 90% | 99 | Like 1800, with no gaps |
+| 80% (tenkeyless, TKL) | 88 | Number pad |
+| 75% | 84 | Like TKL, with fewer navigation keys and no gaps |
+| 65% | 68 | Number pad and F-row |
+| 60% | 61 | Also the arrows and navigation keys |
+| 50% | 49–51 | Also the number row, but adds a column on the left |
+| 40% | 45–50 | Also the number row |
+
 ![[kb-size-guide.png|400]]
 
 Standard full-size layout:
 
 ![[kb-standard-layout.png|700]]
 
-Regional variants (ANSI, ISO and others):
+Regional variants. **ANSI** (US) has a wide, flat Enter. **ISO** (Europe) has a tall Enter, and a short left Shift with an extra key beside it.
 
 ![[kb-regional-layouts.png|700]]
 
@@ -35,7 +47,7 @@ Regional variants (ANSI, ISO and others):
 
 ## Split
 
-Each half sits at shoulder width and can be angled ("splayed") to match your hands. This fixes the most common problem with standard keyboards, ulnar deviation. My current split board is in [[Kyria - Overview]].
+Each half sits at shoulder width and can be angled ("splayed") to match your hands. This fixes ulnar deviation (see the table below). My current split board is in [[Kyria - Overview]].
 
 ![[kb-split.png|500]]
 
@@ -44,7 +56,7 @@ Each half sits at shoulder width and can be angled ("splayed") to match your han
 | Problem | What happens | Fix |
 |---|---|---|
 | Ulnar deviation | Wrists bend outward because the home keys are narrower than your shoulders. Often linked to carpal tunnel syndrome. | Split keyboard |
-| Forearm pronation | Palms face down, which rotates the forearm bones, presses on the muscle and reduces blood flow. | Tenting |
+| Forearm pronation | Palms face down, which rotates the forearm bones, presses on the muscle and reduces blood flow. | Tenting: raise the inner edges of a split keyboard, so your palms partly face each other |
 | Wrist extension | Wrists bend up above the joint, which reduces blood flow and leads to pain and numbness. | Keep the board flat or tilted away from you, and your hands off any wrist rest while typing. Resting on one presses on the carpal tunnel. |
 
 **Ulnar deviation**
@@ -61,4 +73,5 @@ Each half sits at shoulder width and can be angled ("splayed") to match your han
 
 ## Sources
 
+- [ANSI vs ISO](https://switchandclick.com/ansi-vs-iso-layout/), Switch and Click
 - Cornell University Ergonomics: [keyboard design](https://ergo.human.cornell.edu/AHTutorials/ckd.htm), [keyboard notes](https://ergo.human.cornell.edu/DEA3250Flipbook/DEA3250notes/keyboards.html)

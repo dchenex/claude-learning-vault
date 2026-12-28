@@ -76,9 +76,13 @@ Use it for metals that bend before they break, in plane stress: none through the
 
 ## Test yourself
 
-A pipe with closed ends holds 2 MPa, with a 100 mm radius and 4 mm wall. Find the hoop and von Mises stress.
+1. The 48 in bar from the buckling example must carry 10,000 lbf. Which helps: switching to 7075, or fixing both ends so they can't turn?
+2. A pipe with closed ends holds 2 MPa, with a 100 mm radius and 4 mm wall. Find the hoop and von Mises stress.
 
-**Answer:** hoop $2\times100/4 = 50$ MPa, axial 25 MPa, von Mises 43 MPa
+**Answers**
+
+1. Fixing the ends: $4\times3{,}500 = 14{,}000$ lbf. 7075 is stronger but only 4% stiffer, so it would still buckle under 4,000 lbf.
+2. Hoop $2\times100/4 = 50$ MPa, axial 25 MPa, von Mises 43 MPa
 
 ## Sources
 

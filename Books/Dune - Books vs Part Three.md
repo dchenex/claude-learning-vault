@@ -10,7 +10,7 @@ written_by: ai
 > Covers *Dune: Part Three*, *Dune* and *Dune Messiah*.
 
 > [!abstract] In short
-> How *Dune: Part Three* differs from *Dune Messiah*, and why Paul's holy war happened. The movie ends up near the same place as the book but takes a very different route.
+> The movie ends up near the same place as the book but takes a very different route.
 
 ## Movie vs book
 
@@ -28,6 +28,8 @@ written_by: ai
 | Arrakis | Starting to turn green | Still a desert |
 | Sandworm theft | Succeeds, but offstage; Paul only reports it | The climax; Paul stops it |
 | Ending | Paul's children inherit the empire | Paul gives Arrakis back to the Fremen |
+
+Scytale is a Face Dancer, a shapeshifter who can copy anyone's face, and one of the plotters against Paul. Mohiam is a Reverend Mother of the Bene Gesserit. For Hayt, Irulan and the twins, see [[Dune - The Rest of the Series]].
 
 **The same in both:** Paul is blinded, refuses Scytale's offer of a ghola Chani, kills Scytale, and walks into the desert.
 
@@ -50,6 +52,7 @@ written_by: ai
 
 ## Sources
 
+- [Scytale](https://www.litcharts.com/lit/dune-messiah/characters/scytale), LitCharts
 - [CBR](https://www.cbr.com/dune-part-three-biggest-book-differences/)
 - [Den of Geek: differences](https://www.denofgeek.com/movies/dune-part-three-vs-the-book-what-are-the-differences/)
 - [Den of Geek: ending](https://www.denofgeek.com/movies/dune-part-three-ending-denis-villeneuve-reinvention/)

@@ -19,7 +19,7 @@ Clockwise from the top:
 
 ![[dartboard-penalties.png]]
 
-The spokes show how many points each pair of neighbors adds to the pro-weighted score. The boxes show what a dart aimed at triple 20 loses if it lands nearby.
+The spokes show how much each pair of neighbors adds to the points lost per near miss. The boxes show what a dart aimed at triple 20 loses if it lands nearby.
 
 ## Scores
 
@@ -35,7 +35,7 @@ The spokes show how many points each pair of neighbors adds to the pro-weighted 
 | Pro finishing chance | Higher | 78.2% | 78.2% | 78.2% |
 | Club player finishing chance | Higher | **29.7%** | 29.4% | 29.4% |
 
-The new board is best or tied for best on 6 of 9. The comparison favors it, because it was searched for using several of these scores (see [[Statistics - Linear Regression#Overfitting|overfitting]]). Matt was working to his own rules, including some not scored here.
+The new board is best or tied for best on 7 of 9 (counting the three-way tie on pro finishing). The comparison favors it, because it was searched for using several of these scores (see [[Statistics - Linear Regression#Overfitting|overfitting]]). Matt was working to his own rules, including some not scored here.
 
 ## Checkout routes
 
@@ -45,7 +45,7 @@ The ten most common pro finishes, with thicker lines for more common ones. The n
 
 ## How the new board was chosen
 
-It has the highest pro-weighted score of any layout that meets all of these rules:
+It has the most points lost per near miss of any layout that meets all of these rules:
 
 - 20 at the top and 19 at the bottom
 - The full 200 sideways penalty
@@ -67,6 +67,7 @@ It has the highest pro-weighted score of any layout that meets all of these rule
 - Checkout scores use the ten most common pro finishes, about half of all legs: 40, 20, 32, 16, 36, 8, 24, 60, 10 and 25.
 - Checkout routes are typical ones, such as 40 → 20 → 10, not logged throws.
 - Shorter checkout travel is counted as easier.
+- Target turn is how much the tilt of the target changes from one finishing shot to the next: 0° if both lie at the same angle, 90° at most.
 
 ## Sources
 

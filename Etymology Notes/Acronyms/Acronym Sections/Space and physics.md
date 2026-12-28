@@ -5,7 +5,7 @@ summary: Space and physics acronyms such as NASA, CERN, quasar and tokamak
 ---
 # Space and physics
 
-From the darkest matter to the darkest paint.
+From dark matter to one of the darkest coatings.
 
 | Acronym | Stands for | Note |
 |---|---|---|

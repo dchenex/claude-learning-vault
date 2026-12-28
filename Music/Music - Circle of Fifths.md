@@ -10,14 +10,14 @@ Explains part of my [[Music]] card (card 4, front). See also [[Music - Chords]],
 
 ## Circle of fifths with Camelot codes
 
-A **key** is the seven notes a song uses, with one that feels like home. Neighbors on the circle share 6 of the 7, so moving between them sounds smooth. Opposite keys share only 2. Each step clockwise moves home up a **perfect fifth**, 7 semitones (piano keys, black ones included). Clockwise, with C at the top:
+A **key** is the seven notes a song uses, with one that feels like home. Neighbors on the circle share 6 of the 7, so moving between them sounds smooth. Opposite keys share only 2. Each step clockwise moves home up a **perfect fifth**, 7 [[Music - Frequencies, Intervals and Harmonics#Notes in hertz|semitones]]. Clockwise, with C at the top:
 
 | Number | 8 | 9 | 10 | 11 | 12 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Major (B) | C | G | D | A | E | B | F♯/G♭ | D♭ | A♭ | E♭ | B♭ | F |
 | Minor (A) | Am | Em | Bm | F♯m | C♯m | G♯m | D♯m | B♭m | Fm | Cm | Gm | Dm |
 
-**Sharps and flats.** ♯ raises a note one semitone and ♭ lowers it one. C major has none. Count steps from C, then take that many letters from the list in the center:
+**Sharps and flats.** C major has none. Count steps from C, then take that many letters from the list in the center:
 
 F C G D A E B
 

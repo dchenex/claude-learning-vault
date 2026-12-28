@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, chemistry, nuclear]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: Why both joining light nuclei and splitting heavy ones release energy, and what a fusion plasma needs to keep itself hot
 written_by: ai
 ---
@@ -12,11 +12,11 @@ Explains part of my [[Chemistry]] card (card 2, front). See also [[Chemistry - N
 
 Fusion joins light nuclei and fission splits heavy ones. Both release energy because the new nuclei are more tightly bound: they move toward the peak of the curve.
 
-**The curve** shows the energy needed to pull a nucleus apart into its protons and neutrons (nucleons), divided by how many it has. Higher means more tightly bound. The unit is MeV, a million electron volts.
+**The curve** shows the energy needed to pull a nucleus apart into its protons and neutrons (nucleons), divided by how many it has. Higher means more tightly bound. The unit is MeV, a million [[Physics and Math - Constants#Atomic|electron volts]].
 
 **Why it rises, then falls.** In small nuclei, each added nucleon gives the others more neighbors to stick to. In big ones, the protons' repulsion builds up and loosens the whole.
 
-**Where the energy comes from.** A bound nucleus weighs less than its separate parts. The missing mass $\Delta m$ left as energy ($c$ is the speed of light):
+**Where the energy comes from.** A bound nucleus weighs less than its separate parts. The missing mass $\Delta m$ left as energy ($c$ is the speed of light; see [[Physics and Math - Relativity#Energy and momentum]]):
 
 $$E = \Delta m\,c^2$$
 
@@ -31,7 +31,7 @@ $$0.0304\times931.5 \approx 28.3\ \text{MeV} \qquad \frac{28.3}{4} \approx 7.1\ 
 | Deuterium + tritium | 17.6 MeV | $2 + 3 = 5$ | 3.5 MeV |
 | Uranium-235 + the neutron that splits it | about 200 MeV | $235 + 1 = 236$ | 0.85 MeV |
 
-**Iron-56 sits practically at the peak,** at almost 9 MeV, so fusing it costs energy. When a heavy star's core has turned to iron, no fusion heat is left to hold it up, and it collapses.
+**Iron-56 sits practically at the peak,** at almost 9 MeV, so fusing it costs energy. When a heavy star's core has turned to iron, no fusion heat is left to hold it up, and it collapses: see [[Astronomy - Stars#Stellar evolution]].
 
 ## Lawson criterion
 
@@ -53,10 +53,11 @@ $$\tau = \frac{3\times10^{21}}{10^{20}\times15} = 2\ \text{s}$$
 
 ## Test yourself
 
-A D-T plasma at 14 keV has $n = 1.5\times10^{20}\ \text{m}^{-3}$. What $\tau$ does it need?
+Old stars fuse three helium-4 nuclei into one carbon-12, which is 0.0989 atomic mass units lighter than its 12 nucleons. Does that release energy, and how much?
 
-**Answer:** $\frac{3\times10^{21}}{1.5\times10^{20}\times14} \approx 1.4\ \text{s}$
+**Answer:** Yes. Carbon-12's binding energy is $0.0989\times931.5 \approx 92.1$ MeV, and three helium-4 nuclei have $3\times28.3 = 84.9$ MeV. The difference, about 7 MeV, comes out.
 
 ## Sources
 
+- [Lawson criterion](https://en.wikipedia.org/wiki/Lawson_criterion), Wikipedia
 - [Progress toward fusion breakeven](https://arxiv.org/pdf/2505.03834)

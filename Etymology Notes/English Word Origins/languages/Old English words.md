@@ -20,7 +20,7 @@ What the Angles and Saxons spoke. It supplies the small words and the words for 
 
 ## Common words
 
-| Word | Form in Old English | Proto-Indo-European root |
+| Word | Form in Old English | [[English Word Origins#Reading the word lists\|Proto-Indo-European root]] |
 | --- | --- | --- |
 | the | þē | *só*, “this, that” |
 | and | and |  |
@@ -48,8 +48,4 @@ What the Angles and Saxons spoke. It supplies the small words and the words for 
 | more | mara |  |
 | were | wǣron |  |
 
-Proto-Indo-European is the lost ancestor of most languages from Europe to northern India. Its roots were never written down, only worked out by comparing its descendants. The h₁, h₂ and h₃ stand for three lost throat sounds whose exact pronunciation is unknown.
-
 **More:** who, there, her, which, time, been, would, she, new, how, some, also, now, other, its, our, than, good, only, after, first, know, see, two, make, over, think, any, then, could, back, these, well, said, way, most, much, where, even, should, may, here, need, right, work, year, being, day, too, going, before, off, why, still, many, never, those, life, say, world, down, great, through, last, while
-
-The words were traced automatically from the sources in [[English Word Origins]], so expect a few mistakes.

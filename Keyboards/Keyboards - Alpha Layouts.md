@@ -20,6 +20,8 @@ Back to [[Keyboards - Overview]].
 - Most typing falls on the left hand, which is the weaker one for most people.
 - Only 32% of typing is on the home row, with 52% on the top row and 16% on the bottom.
 
+How often each key is used (darker means more):
+
 ![[heatmap-qwerty.png]]
 
 ## Dvorak
@@ -36,11 +38,12 @@ Back to [[Keyboards - Overview]].
 
 ![[alpha-colemak.png|700]]
 
-- Keeps all the non-letter keys and most common shortcuts.
+- Keeps most of the non-letter keys (only `;` and Caps Lock change) and most common shortcuts.
+- Splits common pairs between hands. For "ed", QWERTY uses the left middle finger twice, while Colemak uses the right middle finger, then the left index.
 - Caps Lock becomes a second Backspace.
 - The name combines Coleman and Dvorak.
 
-Letter frequency:
+The same heatmap, with more of the dark keys on the home row:
 
 ![[heatmap-colemak.png]]
 
@@ -50,6 +53,7 @@ Letter frequency:
 
 - D and H move to more comfortable positions.
 - G goes back to its QWERTY position.
+- V moves one key to the right, so Ctrl+V moves too.
 - The center column is used less.
 - For Vim on this layout, see [[Vim Commands]].
 

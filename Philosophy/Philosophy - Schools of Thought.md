@@ -21,7 +21,7 @@ Entries follow the card's order. Quotation marks are real quotes and ~ marks a p
 - **Stoicism, Aurelius.** *~ the obstacle is the way.* You control your actions, not events. If a flight is canceled, use the day.
 - **Rationalism, Descartes.** *"I think, therefore I am."* Reason alone can find truths. Doubt everything, and one thing survives: you are there, doubting.
 - **Empiricism, Locke.** *"In one word, from experience"* is where knowledge comes from. The mind starts as blank paper, and the senses write on it.
-- **Skepticism, Hume.** *"Custom is the great guide…"* of human life. Custom means habit. We expect the sun to rise because it always has, but that proves nothing unless the future must be like the past.
+- **Skepticism, Hume.** *"Custom, then, is the great guide of human life."* Custom means habit. We expect the sun to rise because it always has, but that proves nothing unless the future must be like the past.
 - **Duty ethics, Kant.** Act only on a rule you could want to *"become a universal law"*, followed by everyone. If everyone made false promises, nobody would believe a promise, so that rule defeats itself.
 - **Utilitarianism, Mill.** *"The greatest happiness…"* The right act brings the most happiness, with everyone counted equally.
 
@@ -36,7 +36,7 @@ Entries follow the card's order. Quotation marks are real quotes and ~ marks a p
 - **Feminism, Beauvoir.** *~ one becomes a woman.* Girls are taught to be gentle, then gentleness is called their nature.
 - **Absurdism, Camus.** *"One must imagine Sisyphus happy."* We want meaning and the universe offers none. Live fully anyway. In Greek myth, Sisyphus must push a boulder uphill forever, and it always rolls back. He expects nothing more, so the climb itself can fill his heart.
 - **Liberalism, Rawls.** Design society from *"behind a veil of ignorance"*, not knowing who you'll be in it. You would protect basic freedoms and the worst off, in case it's you.
-- **Paradigm shifts, Kuhn.** *~ science leaps, not creeps.* Scientists share a framework (a paradigm). Popper would drop a theory after one failed test. Kuhn says scientists keep it until oddities pile up and a new framework replaces it, as Einstein's did Newton's.
+- **Paradigm shifts, Kuhn.** *~ science leaps, not creeps.* Scientists share a framework (a paradigm). Popper would drop a theory once a repeatable result contradicts it. Kuhn says scientists keep it until oddities pile up and a new framework replaces it, as Einstein's did Newton's.
 - **Animal rights, Singer.** *"All animals are equal"* means equal concern, not equal treatment. A pig needs no vote, but its pain counts as much as the same pain in a person.
 - **Simulation, Bostrom.** *~ are we living in a simulation?* If many civilizations each ran many simulated worlds, simulated minds would far outnumber real ones, and you would almost certainly be one. So either almost no civilization gets that far, almost none choose to run them, or we are almost certainly simulated. He doesn't say which.
 
@@ -52,4 +52,6 @@ Entries follow the card's order. Quotation marks are real quotes and ~ marks a p
 
 ## Sources
 
+- Read for this note: [Aristotle, *Nicomachean Ethics* II](https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html), [Locke on the foundation of knowledge](https://courses.lumenlearning.com/suny-classicreadings/chapter/john-locke-on-the-foundation-of-knowledge/), [Hume, *Enquiry* section 5](https://davidhume.org/texts/e/5), [James, *Pragmatism* lecture 6](https://standardebooks.org/ebooks/william-james/pragmatism/text/chapter-6), [Popper](https://plato.stanford.edu/entries/popper/), Stanford Encyclopedia of Philosophy
+- Where the other quotes come from (not looked up again): Confucius, *Analects* 15.24; Socrates in Plato, *Apology* 38a; Plato, *Republic* VII; Descartes, *Principles of Philosophy*; Kant, *Groundwork*; Mill, *Utilitarianism*; Marx and Engels, *Communist Manifesto*; Nietzsche, *The Gay Science*; Popper, *The Logic of Scientific Discovery*; Sartre, *Existentialism Is a Humanism*; Camus, *The Myth of Sisyphus*; Rawls, *A Theory of Justice*; Singer, *Animal Liberation*
 - [Are You Living in a Computer Simulation?](https://simulation-argument.com/simulation.pdf), Nick Bostrom

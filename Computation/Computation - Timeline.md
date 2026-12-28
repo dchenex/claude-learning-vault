@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, computing, logic]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: Key machines, ideas and programming languages from 1936 to 2022, plus Moore's law
 written_by: ai
 ---
@@ -75,5 +75,6 @@ How long does a 64-fold rise in transistors take under Moore's law?
 
 ## Sources
 
+- [Timeline of programming languages](https://en.wikipedia.org/wiki/Timeline_of_programming_languages), Wikipedia (it lists SQL under 1972; 1974 is when it was first published)
 - [Kathleen Booth and the first assembly language](https://mathshistory.st-andrews.ac.uk/Biographies/Booth_Kathleen/)
 - [Transistor counts by chip](https://en.wikipedia.org/wiki/Transistor_count)

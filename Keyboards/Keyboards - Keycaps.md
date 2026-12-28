@@ -12,18 +12,18 @@ Back to [[Keyboards - Overview]].
 - **Sculpted:** each row has its own shape and height, so a cap only fits the row it was made for.
 - **Uniform:** every row is the same, so caps can go anywhere.
 
-| Profile | Height | Notes |
-|---|:-:|---|
-| SA | 16.5 mm | Spherical All-rows |
-| KAT | 13.5 mm | Sculpted. Keyreative All Touch, the brand's first profile |
-| OEM | 11.9 mm | Angled tops, common on pre-built keyboards |
-| Cherry | 9.4 mm | Like OEM but shorter |
-| XDA | 9.1 mm | |
-| KAM | 9.1 mm | By Keyreative with zFrontier |
-| DSA | 7.6 mm | DIN-compliant Spherical All-rows |
-| MT3 | | Deep sculpted dish. By Matteo Spinelli (Matt3o) |
-| DSS | | DIN-compliant Spherical Sculptured |
-| DCS | | DIN-compliant Cylindrical Sculptured |
+| Profile | Height | Shape | Notes |
+|---|:-:|---|---|
+| SA | 16.5 mm | Sculpted | Spherical All-rows |
+| KAT | 13.5 mm | Sculpted | Keyreative All Touch, the brand's first profile |
+| OEM | 11.9 mm | Sculpted | Angled tops, common on pre-built keyboards |
+| Cherry | 9.4 mm | Sculpted | Like OEM but shorter |
+| XDA | 9.1 mm | Uniform | |
+| KAM | 9.1 mm | Uniform | By Keyreative with zFrontier |
+| DSA | 7.6 mm | Uniform | DIN-compliant Spherical All-rows |
+| MT3 | | Sculpted | Deep sculpted dish. By Matteo Spinelli (Matt3o) |
+| DSS | | Sculpted | DIN-compliant Spherical Sculptured |
+| DCS | | Sculpted | DIN-compliant Cylindrical Sculptured |
 
 ![[keycap-profiles.png|700]]
 

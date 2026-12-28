@@ -42,6 +42,8 @@ Each orbital holds 2 electrons. The more complex shapes can point in more direct
 
 $$1s^2\ 2s^2\ 2p^6\ 3s^2\ 3p^6\ 4s^2\ 3d^6$$
 
+A few elements break the pattern: chromium ends in $4s^1\ 3d^5$ and copper in $4s^1\ 3d^{10}$.
+
 ## Bonds
 
 Atoms bond when that lowers their energy, often by reaching 8 outer electrons (hydrogen 2).
@@ -68,4 +70,5 @@ Atoms bond when that lowers their energy, often by reaching 8 outer electrons (h
 
 ## Sources
 
+- [Electron configurations](https://www.physicsclassroom.com/Chemistry-Tutorial/Modern-Atomic-Model/Exceptions-to-the-Rule), The Physics Classroom (chromium and copper)
 - LibreTexts: [electron configurations and blocks](https://chem.libretexts.org/Courses/Mount_Royal_University/Chem_1201/Unit_2._Periodic_Properties_of_the_Elements/2.03%3A_Electron_Configurations_and_the_Periodic_Table), [sizes of atoms and ions](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_\(Brown_et_al.\)/07%3A_Periodic_Properties_of_the_Elements/7.03%3A_Sizes_of_Atoms_and_Ions)

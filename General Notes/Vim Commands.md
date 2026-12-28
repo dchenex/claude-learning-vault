@@ -14,11 +14,15 @@ summary: Cheat sheet of Vim commands
 | o / O | New line below | New line above |
 | r / R | Replace one character | Replace mode |
 | u / U | Undo | Restore line |
+| ctrl + r | Redo | |
 | x | Delete character | |
 | s | Delete character and insert | |
 | J | Join lines | |
 | . | Repeat last change | |
 | Esc | Leave insert mode | |
+| :w | Save | |
+| :q / :q! | Quit / quit without saving | |
+| :wq or ZZ | Save and quit | |
 
 ## Edit and copy
 
@@ -31,7 +35,7 @@ summary: Cheat sheet of Vim commands
 | gu / gU | Lower case / UPPER CASE |
 | ~ | Switch case |
 | ctrl + a / ctrl + x | Increase / decrease number |
-| ctrl + shift + v | Paste from clipboard |
+| "+p | Paste from clipboard (ctrl + shift + v does it in many terminals) |
 
 ## Movement
 
@@ -71,7 +75,7 @@ Example: `ciw` changes the word under the cursor.
 
 ## Colemak-DH version
 
-The layout is described in [[Keyboards - Alpha Layouts]].
+The commands keep their letters, so the keys move with the layout and `h` `j` `k` `l` no longer sit side by side. The layout is described in [[Keyboards - Alpha Layouts]].
 
 ![[vim-colemak-dh.png]]
 

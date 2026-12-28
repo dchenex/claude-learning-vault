@@ -62,7 +62,7 @@ Aluminum missed by about 15 times its uncertainty ($19/1.3$) and brass by about 
 
 ## Worked example: the Drake equation
 
-The number of civilizations we could detect, $N = R_* \times f_p \times n_e \times f_l \times f_i \times f_c \times L$, multiplies seven guesses (each named on the [[Philosophy]] card). Suppose the standard uncertainty of each is a factor of 3.
+The number of civilizations we could detect, $N = R_* \times f_p \times n_e \times f_l \times f_i \times f_c \times L$, multiplies seven guesses (each explained in [[Philosophy - Fermi Paradox and Drake Equation]]). Suppose the standard uncertainty of each is a factor of 3.
 
 That is too large for the formulas above, so take logs. The product becomes a sum, where squares add at any size. Each guess contributes $\log_{10}3 = 0.477$:
 
@@ -72,7 +72,7 @@ So $N$ could easily be 18 times larger or smaller. For 95% confidence, the facto
 
 ## Common mistakes
 
-- **Using it when errors are linked.** Two lengths from the same bad ruler are wrong together, which needs an extra covariance term.
+- **Using it when errors are linked.** Two lengths from the same bad ruler are wrong together, so their errors don't partly cancel. The formula then needs an extra term.
 - **Using it for large uncertainties.** Take logs as above, or simulate.
 
 ## Test yourself
@@ -86,4 +86,4 @@ A cylinder's volume is $V = \pi r^2 h$, with 2% uncertainty in $r$ and 3% in $h$
 
 - [NIST, combining uncertainty components](https://pml.nist.gov/cuu/Uncertainty/combination.html)
 
-Related: [[Statistics - Linear Regression]], [[Engineering]] (cantilever deflection). Part of [[Statistics - Overview]].
+Related: [[Statistics - Linear Regression]], [[Engineering - Structures]] (cantilever deflection). Part of [[Statistics - Overview]].

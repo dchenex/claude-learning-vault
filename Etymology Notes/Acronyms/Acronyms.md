@@ -11,7 +11,7 @@ summary: Index of 88 acronyms worth remembering, plus 7 words that only look lik
 
 - [[Detection and signals]]: send out a signal, or listen for one
 - [[At the doctor]]: scans, scores and tiny patients
-- [[Space and physics]]: from the darkest matter to the darkest paint
+- [[Space and physics]]: from dark matter to one of the darkest coatings
 - [[Everyday life]]: invitations, packages and sprained ankles
 - [[Files and code]]: what computers are made to understand
 - [[Getting connected]]: plugs, chips and calls

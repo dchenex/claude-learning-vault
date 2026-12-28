@@ -21,9 +21,9 @@ Each type covers two octaves. Real voices vary by several notes at each end.
 | Mezzo-soprano | A3 to A5 | 220 to 880 |
 | Soprano | C4 to C6 | 262 to 1047 |
 
-The number is the octave. It goes up at each C, not at A: A2, B2, C3. C4 is middle C, which every voice here can sing.
+The number is the [[Music - Frequencies, Intervals and Harmonics#Notes in hertz|octave]], which goes up at each C. Every voice here can sing C4, middle C.
 
-**Fit a song to your voice.** Move every note by the same number of semitones (piano keys, black ones included) until one end fits your range, then check the other. This is **transposing**: the tune stays, but the key, the set of notes used, changes.
+**Fit a song to your voice.** Move every note by the same number of semitones until one end fits your range, then check the other. This is **transposing**: the tune stays, but the key, the set of notes used, changes.
 
 *Example:* a song runs C4 to C5, and a baritone's top is A4, 3 semitones below C5. Lowered by 3, the song runs A3 to A4. A3 is above the baritone's bottom, A2, so it fits.
 

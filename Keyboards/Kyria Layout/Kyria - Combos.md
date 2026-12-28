@@ -7,7 +7,7 @@ summary: Every key combo on my Kyria layout
 
 Back to [[Kyria - Overview]].
 
-A combo is two or more keys pressed at the same moment. Each one only fires if nothing was typed in the last 250 ms, so fast typing doesn't set them off by accident. Key names below are the QWERTY ones.
+A combo is two or more keys pressed at the same moment. Each one only fires if nothing was typed in the last 250 ms, so fast typing doesn't set them off by accident. Key names below are the QWERTY ones. For Gallium, use the same positions: see [[Kyria - Layers]].
 
 ![[kyria-combos.png]]
 

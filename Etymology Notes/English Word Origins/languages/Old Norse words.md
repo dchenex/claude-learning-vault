@@ -16,11 +16,11 @@ Brought by Viking settlers from the 800s on. It gave English everyday words, eve
 | All 17,350 traced words | 3% |
 | 1973 dictionary survey of about 75,000 words | 2% |
 
-**Clues:** sk- at the start, though only about half are Norse. A hard g before e or i, as in *get* and *gift*.
+**Clues:** sk- at the start, though only about 6 in 10 are Norse (Old English *sk* became *sh*: see [[Mouth sounds]]). A hard g before e or i, as in *get* and *gift*.
 
 ## Common words
 
-| Word | Form in Old Norse | Proto-Indo-European root |
+| Word | Form in Old Norse | [[English Word Origins#Reading the word lists\|Proto-Indo-European root]] |
 | --- | --- | --- |
 | they | þeir | *só*, “this, that” |
 | their | þeirra |  |
@@ -48,8 +48,4 @@ Brought by Viking settlers from the 800s on. It gave English everyday words, eve
 | die | deyja |  |
 | ball | bǫllr |  |
 
-Proto-Indo-European is the lost ancestor of most languages from Europe to northern India. Its roots were never written down, only worked out by comparing its descendants. The h₁, h₂ and h₃ stand for three lost throat sounds whose exact pronunciation is unknown.
-
 **More:** husband, kid, link, calling, gun, sister, awesome, band, skin, score, seat, window, bag, cast, till, gift, birth, fellow, raise, links, sky, loan, mistake, angry, leg, weak, smile, wing, bond, guest, tight, cake, lift, rid, gap, awful, egg, gear, loose, anger, odd, skill, ugly, knife, root, tho, creek, drag, bulk, ski, booth, skull, scare, sheer, steak, skirt, spike, scrap, thrust, bait, slaughter, rotten, crawl, thrive, rift
-
-The words were traced automatically from the sources in [[English Word Origins]], so expect a few mistakes.

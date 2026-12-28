@@ -44,10 +44,15 @@ $$c = \frac{1}{\sqrt{\mu_0\varepsilon_0}} = 3.00\times10^8\ \text{m/s}$$
 
 ## Test yourself
 
-6 amperes flow through a wire with a cross-section of 3 mm². What is $J$?
+1. How strong is the magnetic field 5 cm from a wire carrying 10 amperes?
+2. A wireless charger sends power to a phone with no metal contact. Which law makes that possible?
 
-**Answer:** $6/(3\times10^{-6}\ \text{m}^2) = 2\times10^6$ amperes per m².
+**Answers**
+
+1. $\frac{1.26\times10^{-6}\times10}{2\pi\times0.05} = 4\times10^{-5}$ T, the same as in the example: 5 times the current, 5 times as far.
+2. Faraday's. A changing current in the charger makes a changing magnetic field, whose swirling electric field drives current in the phone's coil. (Ampère–Maxwell makes the magnetic field.)
 
 ## Sources
 
+- [Maxwell's differential equations](https://phys.libretexts.org/Bookshelves/Electricity_and_Magnetism/Electromagnetics_and_Applications_\(Staelin\)/02%3A_Introduction_to_Electrodynamics/2.01%3A_Maxwell%E2%80%99s_differential_equations_in_the_time_domain), LibreTexts
 - [Maxwell's equations and electromagnetic waves](https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves), OpenStax University Physics

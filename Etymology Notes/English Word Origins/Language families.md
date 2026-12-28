@@ -11,7 +11,7 @@ Part of [[English Word Origins]].
 
 Colored by the family of the most widely spoken home language today.
 
-Each language with how many people in the world speak it, as a first or second language, and the script it uses. The counts are rounded estimates from different years. \*Native speakers only, because no count of second-language speakers turned up. Nobody has proved that the separate families share an ancestor.
+Each language with how many people in the world speak it, as a first or second language, and the script it uses. The counts are rounded estimates from different years. \*Native speakers only, because no count of second-language speakers turned up. Families run from most native speakers to fewest. Families of only a few languages, and those of the Americas, come last. Nobody has proved that the separate families share an ancestor.
 
 ## Indo-European
 
@@ -83,6 +83,17 @@ About 500 million native speakers.
 - **Cushitic**
 	- Somali: 24 million\*, Latin
 
+## Niger-Congo
+
+About 500 million native speakers.
+
+- **Bantu**
+	- Swahili: 95 million, Latin
+	- Zulu: 28 million, Latin
+- **West Africa**
+	- Yoruba: 53 million, Latin
+	- Igbo: 34 million\*, Latin
+
 ## Austronesian
 
 About 325 million native speakers, from Madagascar to Hawaii.
@@ -98,28 +109,6 @@ About 325 million native speakers, from Madagascar to Hawaii.
 	- Māori: 190,000, Latin
 	- Hawaiian: 24,000, Latin
 
-## Families of one or a few
-
-Five separate families, or none at all.
-
-- **Japonic**
-	- Japanese: 126 million, Kanji and kana
-- **Koreanic**
-	- Korean: 82 million, Hangul
-- **Mongolic**
-	- Mongolian: 5 million\*, Cyrillic and Mongolian
-- **Kartvelian**
-	- Georgian: 3.9 million, Georgian
-- **No known relatives**
-	- Basque: 806,000, Latin
-
-## Austroasiatic
-
-About 115 million native speakers.
-
-- Vietnamese: 97 million, Latin
-- Khmer: 21 million, Khmer
-
 ## Dravidian
 
 About 250 million native speakers.
@@ -129,17 +118,6 @@ About 250 million native speakers.
 - Kannada: 59 million, Kannada
 - Malayalam: 38 million, Malayalam
 
-## Niger-Congo
-
-About 500 million native speakers.
-
-- **Bantu**
-	- Swahili: 95 million, Latin
-	- Zulu: 28 million, Latin
-- **West Africa**
-	- Yoruba: 53 million, Latin
-	- Igbo: 34 million\*, Latin
-
 ## Turkic
 
 About 180 million native speakers.
@@ -147,6 +125,13 @@ About 180 million native speakers.
 - Turkish: 94 million, Latin
 - Uzbek: 36 million\*, Latin
 - Azerbaijani: 24 million\*, Latin
+
+## Austroasiatic
+
+About 115 million native speakers.
+
+- Vietnamese: 97 million, Latin
+- Khmer: 21 million, Khmer
 
 ## Kra-Dai
 
@@ -162,6 +147,21 @@ About 21 million native speakers.
 - Hungarian: 12 million\*, Latin
 - Finnish: 5 million\*, Latin
 - Estonian: 1.2 million\*, Latin
+
+## Families of one or a few
+
+Four families with few languages, and Basque, which has no known relatives.
+
+- **Japonic**
+	- Japanese: 126 million, Kanji and kana
+- **Koreanic**
+	- Korean: 82 million, Hangul
+- **Mongolic**
+	- Mongolian: 5 million\*, Cyrillic and Mongolian
+- **Kartvelian**
+	- Georgian: 3.9 million, Georgian
+- **No known relatives**
+	- Basque: 806,000, Latin
 
 ## The Americas
 

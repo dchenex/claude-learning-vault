@@ -11,7 +11,7 @@ Option A **dominates** option B when A is at least as good on every goal and bet
 
 ## Worked example: three dartboards
 
-Scores from [[Dartboard Layout Comparison]]. Points lost should be high, because a good board punishes misses. Target turn, how far around the board players move their aim between finishing shots, should be low.
+Scores from [[Dartboard Layout Comparison]]. Points lost should be high, because a good board punishes misses. Target turn, how much the tilt of the target changes between finishing shots, should be low.
 
 | Board | Points lost per near miss | Target turn | On the front? |
 |---|---|---|---|

@@ -32,7 +32,7 @@ Explains part of my [[Physics and Math]] card (card 1, front).
 |---|---|---|
 | γ, photon | 0 | Carries electromagnetism |
 | g, gluon | 0 | Carries the strong force, which holds quarks together |
-| W | 80.4 | Carries the weak force and changes a particle's type. In beta decay a down quark becomes an up, turning a neutron into a proton. The W carries off charge $-1$ and becomes an electron and an antineutrino. |
+| W | 80.4 | Carries the weak force and changes a particle's type. In [[Chemistry - Nuclide Chart and Decay#Decay moves\|beta decay]] a down quark becomes an up, turning a neutron into a proton. The W carries off charge $-1$ and becomes an electron and an antineutrino. |
 | Z | 91.2 | Carries the weak force without changing the type |
 | H, Higgs | 125 | Evidence of the field that gives W, Z, quarks and charged leptons their mass |
 
@@ -58,9 +58,9 @@ Gravity, dark matter and dark energy are not part of the model.
 
 ## Test yourself
 
-A neutron is one up and two downs. What is its charge?
+In some nuclei a proton turns into a neutron. Which quark changes, and what charge does the W carry off?
 
-**Answer:** $\frac23 - \frac13 - \frac13 = 0$.
+**Answer:** An up becomes a down. Its charge goes from $+\frac23$ to $-\frac13$, so the W carries off $+1$.
 
 ## Sources
 

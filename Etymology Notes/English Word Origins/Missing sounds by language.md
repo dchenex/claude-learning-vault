@@ -16,7 +16,7 @@ Eight major languages compared with English, both ways. “Lacks” means the la
 | **German** | θ, ð, English r, w | raspy ch (x), ts, pf, rounded front vowels, soft ch (ç), French r (ʁ) | English w is missing. The German letter w is said as v. |
 | **Hindi** | v, θ, ð, ʒ, English r, w | curled t (ʈ), curled d (ɖ), curled tap (ɽ), curled n (ɳ), v/w blend (ʋ), tapped r, puffed vs plain pairs, breathy consonants, nasal vowels | f and z came in with borrowed words. |
 | **Japanese** | f, v, θ, ð, ʒ, ŋ, l, English r | tapped r, two-lip f (ɸ), deep n (ɴ), ts | The usual r is one quick tap, which is why English r and l can sound alike to Japanese speakers. |
-| **Mandarin** | b, d, ɡ, v, θ, ð, z, ʒ, dʒ | raspy ch (x), Mandarin sh (ʂ), ts, front w (ɥ), puffed vs plain pairs, rounded front vowels, tones | Pinyin b, d and g are really p, t and k without the puff of air. Its h is often the raspy ch. |
+| **Mandarin** | b, d, ɡ, v, θ, ð, z, ʃ, ʒ, tʃ, dʒ | raspy ch (x), Mandarin sh (ʂ), ts, front w (ɥ), puffed vs plain pairs, rounded front vowels, tones | Pinyin b, d and g are really p, t and k without the puff of air. Its h is often the raspy ch. Its sh and ch are made further back than in English. |
 | **Russian** | θ, ð, dʒ, h, ŋ, English r, w | rolled r, raspy ch (x), ts, soft consonants | Russian sh and zh are made a little further back than in English. |
 | **Spanish** | v, θ, z, ʃ, ʒ, dʒ, h, ŋ, English r | rolled r, tapped r, ñ (ɲ), raspy ch (x), soft gh (ɣ), two-lip v (β), Spanish y (ʝ) | Most of Spain does use the th in “thin”. Latin America does not. |
 

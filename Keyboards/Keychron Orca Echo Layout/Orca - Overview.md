@@ -40,7 +40,6 @@ The firmware is on GitHub: **[dchenex/zmk-config-orca](https://github.com/dchene
 | Wheel | One thumb wheel, on the left half |
 | Firmware | ZMK |
 | Connections | USB-C, 2.4 GHz dongle, Bluetooth (3 devices) |
-| Keymap file | `config/orca_echo.keymap` in [dchenex/zmk-config-orca](https://github.com/dchenex/zmk-config-orca) |
 
 Each half has the same 3 rows of 6 keys as the Kyria, plus 1 inner key and a bottom row that ends at the thumb.
 
@@ -55,7 +54,7 @@ The ideas are the same as on the Kyria: layers, keys that do one thing when tapp
 | 2 | Nav | Hold either inner key (next to `B` or `N`) | Arrows, page keys, media, F-keys |
 | 3 | Mouse | Move the trackball | Mouse clicks, back and forward |
 
-Num and Nav are mirrored, so either hand can hold the layer while the other types.
+Num and Nav each have a key on both halves, so either hand can hold the layer while the other types.
 
 ## Before it can be used
 

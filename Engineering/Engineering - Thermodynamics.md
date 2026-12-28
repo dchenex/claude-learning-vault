@@ -26,7 +26,7 @@ Isolated means no heat, work or matter goes in or out. $\Delta S = 0$ is the ide
 
 **What entropy is:** $S = k\ln\Omega$. $\Omega$ is how many microscopic arrangements look the same from outside, and $k = 1.38 \times 10^{-23}$ J/K is Boltzmann's constant. Spread-out energy has vastly more arrangements, so things drift that way by sheer odds.
 
-**Why heat flows from hot to cold:** heat $Q$ moving at temperature $T$ (in kelvin) carries entropy $Q/T$. When 100 J goes from 400 K to 300 K, the hot side loses $100/400 = 0.25$ J/K and the cold side gains $100/300 = 0.33$ J/K. The total rises, so it happens. The reverse would lower it.
+**Why heat flows from hot to cold:** heat $Q$ moving at temperature $T$ (in kelvin) carries entropy $Q/T$. The same heat matters more to something cold: with little energy to begin with, its number of arrangements grows by a larger factor. When 100 J goes from 400 K to 300 K, the hot side loses $100/400 = 0.25$ J/K and the cold side gains $100/300 = 0.33$ J/K. The total rises, so it happens. The reverse would lower it.
 
 **Why no engine can use all its heat:** 800 J from a source at 800 K brings 1 J/K of entropy, which can't vanish. Dumping it at 300 K takes 300 J of heat, so at most 500 J, or 62.5%, becomes work. In general, the best possible share is
 

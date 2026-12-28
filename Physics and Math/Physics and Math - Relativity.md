@@ -29,7 +29,7 @@ $\Delta t_0$ and $L_0$ are the time and length measured by someone moving with t
 
 *Example:* a ship passes at $0.6c$, so $\gamma = 1/\sqrt{1 - 0.36} = 1.25$. One hour on its clock is 1.25 on yours, and its 10 m length measures $10/1.25 = 8$ m to you.
 
-**Why time slows:** everyone measures the same speed of light. Picture a clock on the ship that ticks as light bounces up and down between two mirrors. You see the light take a slanted, longer path, so each tick takes longer.
+**Why time slows:** everyone measures the same speed of light. Picture a clock on the ship that ticks as light bounces up and down between two mirrors. You see the light take a slanted, longer path, so each tick takes longer. The crew sees your clock run slow in the same way, because to them you are the one moving. [[Philosophy - Thought Experiments]] (Twins) shows who ends up older.
 
 **Why length shrinks:** both sides agree on the speed. The crew's clock counts less time for a trip, so they must measure a shorter distance.
 
@@ -58,4 +58,5 @@ A ship passes you at $0.8c$ while its clock ticks off 3 hours. Its crew says it 
 
 ## Sources
 
+- [Time dilation](https://openstax.org/books/university-physics-volume-3/pages/5-3-time-dilation), OpenStax University Physics
 - [GPS and relativity](https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps), Ohio State University

@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, music, acoustics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: Turning notes into hertz, what each interval ratio means and sounds like, and why strings produce those ratios.
 written_by: ai
 ---
@@ -14,7 +14,7 @@ The ear compares pitches by the ratio of their frequencies. Doubling is always a
 
 $$f = 440 \times 2^{n/12}$$
 
-$f$ is the note's frequency in hertz (Hz), vibrations per second. $n$ is its distance in semitones from A4, which is set at 440 Hz. A semitone is one piano key, black keys included, or one guitar fret.
+$f$ is the note's frequency in hertz (Hz), vibrations per second. $n$ is its distance in semitones from A4, which is set at 440 Hz. A semitone is one piano key, black keys included, or one guitar fret. ♯ (sharp) raises a note one semitone and ♭ (flat) lowers it one.
 
 *Example:* C4 is 9 semitones below A4, so $n = -9$ and $f = 440 \times 2^{-9/12} = 262$ Hz.
 

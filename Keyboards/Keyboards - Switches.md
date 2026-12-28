@@ -11,9 +11,9 @@ Back to [[Keyboards - Overview]].
 
 | Type | Feel | Good for |
 |---|---|---|
-| Tactile | A slight bump when the press registers | Beginners |
-| Linear | Smooth all the way down, quiet | Gaming |
-| Clicky | An audible click | Typing |
+| Tactile | A slight bump when the press registers | Beginners: you can feel when a press has registered |
+| Linear | Smooth all the way down, quiet | Gaming: nothing interrupts fast repeated presses |
+| Clicky | An audible click | Typing alone: you hear every press, and so does everyone else |
 
 ## Parts
 
@@ -22,8 +22,7 @@ Back to [[Keyboards - Overview]].
 - **Housing (top and bottom):** holds everything together, including the LED slot and the pins.
 - **Stem:** the centerpiece. Its shape makes the switch linear, tactile or clicky.
 - **Leaf:** two pieces of metal held apart by the stem. A press lets them touch, which closes the circuit.
-- **Spring:** sets the resistance, which can be constant or build up as you press.
-- **Weight:** the force needed to press the key, usually 45g to 78g.
+- **Spring:** sets the resistance, which can be constant or build up as you press. A switch's weight is the force it takes to press, often 45g to 78g.
 
 ## Sources
 

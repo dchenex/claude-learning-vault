@@ -46,7 +46,7 @@ Entropy in physics, $S$, is the same sum with the natural log, $\ln$, where $p$ 
 
 $$S = -k\sum p\ln p$$
 
-Boltzmann's constant, $k=1.38\times10^{-23}$ joules per kelvin, converts to physical units. The second law ($\Delta S \ge 0$, on the [[Engineering]] card) says an isolated system's entropy never falls.
+Boltzmann's constant, $k=1.38\times10^{-23}$ joules per kelvin, converts to physical units. When all $\Omega$ arrangements are equally likely, this becomes $S = k\ln\Omega$. [[Engineering - Thermodynamics]] explains why it never falls in an isolated system.
 
 ## Common mistakes
 

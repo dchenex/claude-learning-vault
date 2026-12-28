@@ -36,7 +36,7 @@ Aluminum has the best $R^2$ and is still 19% off. **A high $R^2$ says the points
 
 ## Worked example: energetic songs are louder
 
-Across the 2,300 songs in [Spotispy 2025](https://docs.google.com/spreadsheets/d/1XAmPCP-b8EU_WXSzMYics9-zo_10SNrzRYC5wKjSQeI/edit), with energy as $x$ and loudness as $y$, $r = 0.69$. So $R^2 = 0.69^2 = 0.48$: energy explains about half the variation in loudness. Each 10 extra energy points go with about 1.4 dB more loudness. That isn't cause: the energy score may be partly calculated from loudness.
+Across the 2,300 songs in [Spotispy 2025](https://docs.google.com/spreadsheets/d/1XAmPCP-b8EU_WXSzMYics9-zo_10SNrzRYC5wKjSQeI/edit), with energy as $x$ and loudness as $y$, $r = 0.69$. So $R^2 = 0.69^2 = 0.48$: energy explains about half the variation in loudness. Each 10 extra energy points go with about 1.4 dB more loudness. That doesn't show cause: the energy score may itself be partly calculated from loudness (a guess, not checked).
 
 ## Overfitting
 
@@ -53,7 +53,7 @@ A model that is too flexible learns the noise as well as the pattern, so it fail
 Degree 9 has the best $R^2$ and says that adding weight bends the bar half an inch *upward*. With 10 coefficients for 11 points, it chases every wobble and swings wildly between and beyond them.
 
 - **Judge a model on data it hasn't seen.** $R^2$ can't warn you, because extra terms never lower it: the fit could always set them to 0.
-- **Keep an extra term only if it lowers the error on hidden data.** Degree 2 does and degree 3 doesn't. This is Occam's razor ([[Philosophy]] card).
+- **Keep an extra term only if it lowers the error on hidden data.** Degree 2 does and degree 3 doesn't. This is Occam's razor: see [[Philosophy - Razors]].
 - **Ask what the term means.** Physics says a straight line, so the curve may come from the setup.
 - **Distrust the winner's score.** Try thousands of options, and the best score is partly luck.
 
@@ -73,4 +73,4 @@ A faulty gauge reads every bend 10% too high. What happens to the slope, $R^2$ a
 > [!success]- Answer
 > The slope rises by 10%. $R^2$ doesn't change, because the points are just as close to a line. $E$ is divided by 1.1, so it comes out about 9% too low.
 
-Related: [[Astronomy]] (Hubble's law is a fitted line). Part of [[Statistics - Overview]].
+Related: [[Astronomy - Distances and Expansion]] (Hubble's law is a fitted line). Part of [[Statistics - Overview]].

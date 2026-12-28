@@ -50,7 +50,7 @@ NumLk  /  7  8  9  -                    /  7  8  9  -  ·
 - Both halves have the same number pad. Hold Num with one hand and type numbers with the other.
 - `=` is on Tab on the left and on `'` on the right.
 - The left Nav key becomes Backspace.
-- These are number-pad codes, so on Windows they need NumLock on.
+- The number keys are number-pad codes, so on Windows they need NumLock on.
 
 ## Layer 2: Nav
 

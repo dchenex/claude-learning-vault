@@ -53,14 +53,14 @@ A triple 17 miss costs 85% as much but adds under 2% as much, because pros rarel
 
 ## Worked example: prisoner's dilemma
 
-These are your years in prison, so lower is better. Let $q$ be the chance the other person stays silent.
+In the [[Philosophy - Thought Experiments|prisoner's dilemma]], staying quiet costs you 1 year if the other person does too and 10 if they betray you. Betraying costs 0 or 5. Let $q$ be the chance that they stay quiet.
 
-| You | They stay silent | They betray | Your expected years |
-|---|---|---|---|
-| Stay silent | 1 | 3 | $1q+3(1-q)=3-2q$ |
-| Betray | 0 | 2 | $0q+2(1-q)=2-2q$ |
+| You | Your expected years |
+|---|---|
+| Stay quiet | $1q+10(1-q)=10-9q$ |
+| Betray | $0q+5(1-q)=5-5q$ |
 
-Betraying saves you a year whatever $q$ is, so both betray and get 2 years instead of 1.
+Betraying saves you $5-4q$ years, at least 1 whatever $q$ is. So both betray and get 5 years instead of 1.
 
 ## Common mistakes
 

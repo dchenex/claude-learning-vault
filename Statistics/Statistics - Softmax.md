@@ -38,24 +38,7 @@ The name comes from physics, where the chance of a state with energy $E$ is prop
 
 ## In attention
 
-Attention lets each word in a language model gather information from the others. On the [[Computation]] card:
-
-$$\text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V$$
-
-Every word has three lists of numbers, rows of $Q$, $K$ and $V$:
-
-- **Query $Q$:** what this word is looking for
-- **Key $K$:** what this word offers for matching
-- **Value $V$:** the information it passes on
-
-The $T$ in $K^T$ is not temperature. It means transpose (swap rows and columns), so every query meets every key.
-
-Take the word "it" in "the cat sat because it was tired":
-
-1. **Score.** Each entry of $QK^T$ compares one query with one key: multiply the lists position by position and add up. The query of "it" should score high with the key of "cat".
-2. **Scale.** Divide by $\sqrt{d_k}$, where $d_k$ is how many numbers are in each query and key. Longer lists give bigger scores, typically around $\sqrt{d_k}$, because the products partly cancel. Huge scores make softmax nearly all-or-nothing, where small changes barely move the output, so training has little to learn from.
-3. **Softmax.** Each word's row of scores becomes its own set of weights that add up to 1.
-4. **Average.** Multiplying by $V$ takes the weighted average of the values, as in [[Statistics - Expected Value]]. So "it" ends up carrying mostly information from "cat".
+Language models use softmax to turn match scores between words into weights that add up to 1. The scores are first divided by $\sqrt{d_k}$, which works like a temperature: it stops one word from taking nearly all the weight. [[Computation - Equations#Attention]] goes through the steps.
 
 ## Common mistakes
 

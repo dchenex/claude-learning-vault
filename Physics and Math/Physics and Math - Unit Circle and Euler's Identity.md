@@ -1,7 +1,7 @@
 ---
 tags: [reference-card, explained, physics, math]
 updated: 2026-12-28
-summary: Finding sine and cosine for any angle on the card, and why e^(iπ) + 1 = 0
+summary: Finding sine and cosine for any angle on the card, why e^(iπ) + 1 = 0, and what π, e and the golden ratio φ are
 written_by: ai
 ---
 # Physics and Math - Unit Circle and Euler's Identity

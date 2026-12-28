@@ -16,13 +16,13 @@ Etymologists find the oldest written form of a word, then ask how it got into En
 	- [[Old Norse words|Old Norse]]. Spelling: **sk-, or a hard g or k**. Topics: plain everyday words.
 	- [[Dutch words|Dutch]] or German. No sure spelling sign. Topics: ships, trade, beer, painting.
 	- [[French words|French]]. Spelling: **-age, -ance, -ment, -que**. Topics: law, cooking, fashion, war. Most go back to Latin.
-	- [[Latin words|Latin]]. Spelling: **-tion, -ity, -ate, -ct, -ous**. Topics: school, church, science.
+	- [[Latin words|Latin]]. Spelling: **-ate, -ct**, and some of **-tion** and **-ous**, which are French about as often. Topics: school, church, science.
 	- [[Greek words|Greek]]. Spelling: **ph, rh, ps-, ch as “k”**. Topics: medicine, theater, ideas.
 	- [[Words from everywhere else|Everywhere else]]. Spelling: **ends in a, i, o or u**. Topics: food, music, animals, clothes.
 - **Made in English.** Joined, cut or named: *sunflower, brunch, sandwich, buzz*. No older match, but its pieces or its maker are known.
 - **Nobody knows.** No theory has enough evidence: *boy, bad, big*
 
-Spelling is only a hint. Used together, the [[Word clues]] picked the right source for 80% of 4,249 words they had not been tuned on, but only 58% of short plain words. [[How etymologists trace a word]] has the checks that settle it.
+Spelling is only a hint. Used together, the [[Word clues]] picked the right one of four groups (Germanic, French or Latin, Greek, other) for 80% of 4,249 words they had not been tuned on. Always guessing French or Latin gets 66%. On short plain words, the clues got only 58%. [[How etymologists trace a word]] has the checks that settle it.
 
 The page [index.html](<page/index.html>) lights up the path of any word you type, with 17,350 common words on record. It is also [online](https://claude.ai/artifact/DkLfH22gDdyefYWPCSLRnx), private to you.
 
@@ -39,7 +39,12 @@ The page [index.html](<page/index.html>) lights up the path of any word you type
 | [[Greek words\|Greek]] | 0% | under 1% | 2% | 5% |
 | [[Dutch words\|Dutch and Low German]] | 0% | under 1% | 2% | 1% |
 
-The rest is in [[Words from everywhere else]]. Each word counts once, under the language it entered English from.
+The rest came from [[Words from everywhere else|other languages]], was made in English or has no known origin. Each word counts once, under the language it entered English from.
+
+## Reading the word lists
+
+- **Proto-Indo-European** is the lost ancestor of most languages from Europe to northern India. Its roots were never written down, only worked out by comparing its descendants. The h₁, h₂ and h₃ in them stand for three lost throat sounds whose exact pronunciation is unknown.
+- **Base words** leave out words traced through a simpler English word, so *paint* counts and *painting* doesn't. Some longer words, such as *national*, were traced on their own and still count.
 
 ## Notes behind the chart
 

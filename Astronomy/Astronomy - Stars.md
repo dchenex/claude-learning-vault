@@ -21,7 +21,7 @@ Explains part of my [[Astronomy]] card (card 3, front).
 
 **O B A F G K M** runs from hot to cool: O is above 30,000 K, the Sun is a G near 5,800 K, and M is below about 3,900 K.
 
-**Heavy stars die young.** Ten Suns of mass is 10 times the fuel, burned thousands of times faster: tens of millions of years, against 10 billion for the Sun.
+**Heavy stars die young.** Ten Suns of mass is 10 times the fuel, burned thousands of times faster, because the extra weight makes the core hotter. That gives tens of millions of years, against 10 billion for the Sun.
 
 ## Stellar evolution
 
@@ -29,6 +29,7 @@ Explains part of my [[Astronomy]] card (card 3, front).
 
 | Starting mass | After the main sequence |
 |---|---|
+| Below about 0.5 Suns | Should end as a white dwarf too. None has yet, because they burn for longer than the universe's age. |
 | About 0.5 to 8 Suns | Red giant → white dwarf, which no longer fuses and slowly cools |
 | About 8 to 20 Suns | Supergiant → supernova → neutron star |
 | Heavier (the 20 is uncertain) | Supergiant → supernova → black hole |
@@ -74,9 +75,9 @@ For one Sun of mass it is $6\times10^{-8}$ K, far too faint to have been detecte
 
 ## Test yourself
 
-A black hole doubles its mass. What happens to its radius and temperature?
+A star has the Sun's surface temperature but gives off 100 times its power. How big is it, and which region of the diagram is it in?
 
-**Answer:** the radius doubles, the temperature halves.
+**Answer:** $R = \sqrt{100}/1^2 = 10$ Suns. It is bright for its temperature, so it is a giant.
 
 ## Sources
 

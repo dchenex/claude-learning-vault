@@ -12,7 +12,9 @@ Explains part of my [[Music]] card (card 4, front). See also [[Music - Circle of
 
 A **mode** is a major scale with a different note treated as home. Same seven notes, different mood.
 
-**Reading the drawing.** Each horizontal line is a string, with the thickest (low E) at the bottom and the headstock to the left. Each box is one fret, one semitone. The numbers are notes of the major scale, which starts on 1.
+![[Card 4 front - Music.png]]
+
+**Reading the drawing** (the fretboard on the card). Each horizontal line is a string, with the thickest (low E) at the bottom and the headstock to the left. Each box is one fret, one [[Music - Frequencies, Intervals and Harmonics#Notes in hertz|semitone]]. The numbers are notes of the major scale, which starts on 1.
 
 - **Solid dots (1 2 3 5 6)** are the major pentatonic, a safe scale to improvise with. It skips 4 and 7, the notes most likely to clash.
 - **Open circles (4, 7)** complete the major scale.

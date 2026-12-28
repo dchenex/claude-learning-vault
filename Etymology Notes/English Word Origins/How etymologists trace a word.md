@@ -7,7 +7,7 @@ Part of [[English Word Origins]].
 
 # How etymologists trace a word
 
-No source I found counts how often each method is used. The order is a judgment: first the methods that standard descriptions of the field lean on most.
+Etymologists follow a word back through old texts, then check it against related languages and regular sound changes. These methods run from most relied on to least. The order is a judgment, because no source I found counts how often each is used.
 
 1. **Read old texts.** Find the earliest written uses and follow the spelling and meaning forward. This is called philology. **sad** was Old English *sæd*, “satisfied, full”. Later texts show it drifting to “weary”, then “sorrowful”.
 

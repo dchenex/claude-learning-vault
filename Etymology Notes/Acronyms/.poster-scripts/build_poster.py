@@ -159,7 +159,7 @@ shop=vb(260,200,'0 0 260 200',f'<path d="M70 10v180M110 10v180M150 10v180M190 10
 fake=vb(330,170,'0 0 330 170',f'<g transform="rotate(-8 165 85)"><rect x="24" y="30" width="282" height="112" rx="12" fill="{PINK}"/><rect x="36" y="42" width="258" height="88" rx="6" fill="none" stroke="{RED}" stroke-width="6"/><text x="165" y="110" text-anchor="middle" font-family="Bowlby One, Arial Black, sans-serif" font-size="66" fill="{RED}">FAKE</text></g>'))
 panels=[panel(SEA,'Detection and signals','Send out a signal, or listen for one',A['detect'],detect),
 panel(PINK,'At the doctor','Scans, scores and tiny patients',A['doctor'],doctor),
-panel(VIO,'Space and physics','From the darkest matter to the darkest paint',A['space'],space_),
+panel(VIO,'Space and physics','From dark matter to one of the darkest coatings',A['space'],space_),
 panel(YEL,'Everyday life','Invitations, packages and sprained ankles',A['day'],day_),
 panel(W,'Files and code','What computers are made to understand',A['files'],files),
 panel(SKY,'Getting connected','Plugs, chips and calls',A['conn'],conn),

@@ -9,6 +9,8 @@ Back to [[Keyboards - Overview]].
 
 Old layouts from March 2022, kept for reference. The current one is in [[Kyria - Overview]].
 
+In the pictures, `MO(n)` means hold for layer n, `TG(n)` switches layer n on or off, and a triangle means the same as the layer below.
+
 ## Kyria
 
 **Base**
