@@ -11,10 +11,10 @@ written_by: ai
 - **Understanding:** it says why, uses a concrete example, and lets readers test themselves.
 - **Findability:** the main point comes first, and any fact can be found again in seconds.
 - **Concision:** nothing can be cut without losing meaning.
-- **Split:** one topic per note, divided where the content divides, never to reach a set number or equal length.
+- **Split:** one topic per note, divided where the content divides, not by count or length.
 
-Skip any criterion that doesn't fit the note: a list of acronyms needs no worked example.
+Skip whatever doesn't fit the note: a list of acronyms needs no worked example.
 
 ## Scoring
 
-For each criterion, quote the weakest spot and suggest a fix. Then have a new AI chat read only the note, answer questions about it and solve a problem it doesn't cover. Whatever it gets wrong shows what the note is missing.
+For each criterion, quote the weakest spot, if any, and suggest a fix. Then have a new AI chat read only the note, answer questions about it and solve a new problem on its topic. Whatever it gets wrong shows what the note is missing.
