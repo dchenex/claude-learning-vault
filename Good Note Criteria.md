@@ -6,7 +6,7 @@ written_by: ai
 ---
 # Good Note Criteria
 
-- **Accuracy:** every fact matches its source and every calculation is right. Pass or fail, checked first. A fact with no source is unchecked, not wrong.
+- **Accuracy:** facts match their sources, calculations are right, and nothing important is missing or outdated. Pass or fail, checked first. No source means unchecked, not wrong.
 - **Clarity:** every number, symbol and step is explained once, in the note or in one it links to.
 - **Understanding:** it says why and uses a concrete example.
 - **Findability:** the main point comes first, and any fact can be found again in seconds.
