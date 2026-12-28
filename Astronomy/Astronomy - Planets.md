@@ -36,12 +36,6 @@ $R$ is the planet's radius, $\rho_M$ its density and $\rho_m$ the moon's density
 
 *Example:* Earth and our Moon have densities 5.51 and 3.34 g/cm³, so $d = 2.4\times6{,}371\times(5.51/3.34)^{1/3} = 18{,}000$ km. The Moon is safe at 384,000 km.
 
-## Test yourself
-
-A planet has 8 times Earth's mass and twice its radius, and is 4 times as far from the Sun. What are its gravity and year?
-
-**Answer:** $8/2^2 = 2$ times Earth's gravity, and $4^{3/2} = 8$ years.
-
 ## Sources
 
 - [Planetary fact sheet, ratio to Earth](https://nssdc.gsfc.nasa.gov/planetary/factsheet/planet_table_ratio.html), NASA

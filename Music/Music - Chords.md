@@ -31,16 +31,6 @@ A plain 7 means ♭7. Only maj7 uses the scale's own 7th.
 
 **Chords in a key.** From each scale note, take every other note, three in all: C E G, D F A, and so on. In C that gives C, Dm, Em, F, G, Am, B°, and every major key has the same order of types.
 
-## Test yourself
-
-1. Spell D7.
-2. List the seven chords in G major (G A B C D E F♯).
-
-**Answers**
-
-1. D F♯ A C
-2. G, Am, Bm, C, D, Em, F♯°
-
 ## Sources
 
 - [Chord symbols](https://viva.pressbooks.pub/openmusictheory/chapter/chord-symbols/), Open Music Theory

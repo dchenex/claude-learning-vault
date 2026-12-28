@@ -38,12 +38,6 @@ So $[\text{H}^+] = 0.001 = 10^{-3}$ gives pH 3. The minus sign is why more $\tex
 - **Acids (below 7)** add $\text{H}^+$.
 - **Bases (above 7)** take up $\text{H}^+$, as ammonia and soap do, or add $\text{OH}^-$, which joins with $\text{H}^+$ to make water.
 
-## Test yourself
-
-How many times more acidic is wine (3.4) than coffee (5)?
-
-**Answer:** $10^{5-3.4} = 10^{1.6} \approx 40$ times
-
 ## Sources
 
 - [The pH scale](https://courses.lumenlearning.com/suny-wmopen-biology1/chapter/the-ph-scale/), Lumen Learning. Its values are typical and differ a little from the card.

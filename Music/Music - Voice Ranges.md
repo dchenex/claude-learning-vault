@@ -29,16 +29,6 @@ The number is the [[Music - Frequencies, Intervals and Harmonics#Notes in hertz|
 
 **To keep the same key,** move by an octave, 12 semitones. Every note keeps its letter, so the set of notes is the same.
 
-## Test yourself
-
-1. A song runs F3 to D5. What must a tenor do?
-2. Can a bass sing a song that runs G3 to E5 without changing its key?
-
-**Answers**
-
-1. Lower it by at least 2 semitones (D5 to C5). The bottom, F3, has room to drop.
-2. Yes, an octave down: G2 to E4 just fits.
-
 ## Sources
 
 - [Voice type](https://en.wikipedia.org/wiki/Voice_type), Wikipedia

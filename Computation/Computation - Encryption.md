@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, computing, logic]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: How RSA, ECC, LWE and AES lock data, with a small worked example of each public key method
 written_by: ai
 ---
@@ -80,16 +80,6 @@ $$x' = M \cdot S(x) \oplus k$$
 - $\oplus\, k$ mixes in key bits, different ones each round. $\oplus$ is XOR: 1 when two bits differ, 0 when they match. Doing it twice undoes it. $S$ and $M$ can be undone too, so unlocking runs the rounds backwards with the same key.
 
 **Why it is safe:** no practical shortcut beats guessing the key. Keys have 128, 192 or 256 bits, and each extra bit doubles the guesses.
-
-## Test yourself
-
-1. With the toy RSA keys, lock message 2, then unlock it.
-2. In the LWE example, the sender sends a 0 instead. What does the receiver find?
-
-*Answers:*
-
-1. $2^3 \bmod 33 = 8$, then $8^7 \bmod 33 = 2$.
-2. The sender sends 5 and 16. $(16 - 5 \times 3) \bmod 17 = 1$, near 0, so the bit is 0.
 
 ## Sources
 

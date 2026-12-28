@@ -25,13 +25,6 @@ In Spotispy, 80% was out of reach. Every artist has at least one song, so the bo
 - **Assuming 80-20 without checking.** The numbers needn't add up to 100 either: 5% of causes could give 90% of the effect.
 - **Ignoring the other 80% of causes.** Small ones can still be essential or cheap to fix.
 
-## Test yourself
-
-Ten customers spend \$50, \$20, \$10, \$5, \$5, \$4, \$2, \$2, \$1 and \$1. Does the 80-20 rule hold?
-
-> [!success]- Answer
-> Not quite. The top 20% is two customers, who spend \$70 of the \$100. It takes three of them, or 30%, to reach 80%.
-
 ## Sources
 
 - [Pareto principle](https://en.wikipedia.org/wiki/Pareto_principle)

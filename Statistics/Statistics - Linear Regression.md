@@ -66,11 +66,4 @@ The opposite is **underfitting**: a model too simple for the pattern does badly 
 - **Skipping the plot.** One outlier can set the slope. Plot the residuals too: a pattern there means a line is the wrong shape.
 - **Swapping $x$ and $y$.** That gives a different line, because only vertical misses are counted.
 
-## Test yourself
-
-A faulty gauge reads every bend 10% too high. What happens to the slope, $R^2$ and $E$?
-
-> [!success]- Answer
-> The slope rises by 10%. $R^2$ doesn't change, because the points are just as close to a line. $E$ is divided by 1.1, so it comes out about 9% too low.
-
 Related: [[Astronomy - Distances and Expansion]] (Hubble's law is a fitted line). Part of [[Statistics - Overview]].

@@ -8,7 +8,7 @@ written_by: ai
 
 Explains part of my [[Engineering]] card (card 1, back). See also [[Engineering - Structures]].
 
-**Stiffness is how little a part deforms. Strength is how much load it takes before damage.** Between alloys of the same metal, strength changes a lot and stiffness hardly at all. Stiffness comes from the bonds between atoms, which alloying usually changes little. Strength depends on how easily layers of atoms slide, which alloying and heat treatment do change.
+**Stiffness is how little a part deforms. Strength is how much load it takes before damage.** Between alloys of the same metal, strength changes a lot and stiffness hardly at all. Stiffness comes from the bonds between atoms, which alloying usually changes little. Strength depends on how easily layers of atoms slide, which alloying and heat treatment do change. So a part that bends too far but springs back needs to be thicker, while one that stays bent needs a stronger alloy.
 
 ## Materials (typical)
 
@@ -45,12 +45,6 @@ Divide by density. The units don't matter, only the comparison.
 **Stiffness, $E/\rho$.** For 6061, $9.9/0.098 = 101$. Every metal here lands near 100, so only carbon fiber, at 147, makes a rod in tension stiffer for its weight. In bending, a lighter metal wins: for the same weight it can be thicker, and bending stiffness grows with thickness cubed.
 
 **Strength, yield$/\rho$.** Titanium is the best metal here at $120/0.160 = 750$, against 673 for 7075 and 357 for 6061. Carbon fiber has no yield, but by ultimate it wins easily: $105/0.057 = 1{,}842$, against titanium's 813.
-
-## Test yourself
-
-A 6061 bracket bends too much. Will the same shape in 7075 fix it if the bracket springs back? If it stays bent?
-
-**Answer:** Springs back: no, $E$ rises only 4%, so make it thicker. Stays bent: yes, it passed yield, and 7075's is about twice as high.
 
 ## Sources
 

@@ -31,16 +31,6 @@ F C G D A E B
 
 **Camelot codes** let DJs match keys without theory. The number is the slot, 1 to 12 clockwise, then back to 1. The letter is the ring, not a note: B outer (major), A inner (minor). To mix smoothly, keep the code, move one number, or swap the letter. From 8A (A minor): 8A, 7A, 9A or 8B.
 
-## Test yourself
-
-1. How many flats has A♭ major, and which?
-2. You're mixing out of 12A. Which codes work?
-
-**Answers**
-
-1. Four steps counterclockwise: B♭ E♭ A♭ D♭
-2. 12A, 11A, 1A, 12B
-
 ## Sources
 
 - [Circle of fifths](https://en.wikipedia.org/wiki/Circle_of_fifths), Wikipedia

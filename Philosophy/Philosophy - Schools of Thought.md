@@ -40,16 +40,6 @@ Entries follow the card's order. Quotation marks are real quotes and ~ marks a p
 - **Animal rights, Singer.** *"All animals are equal"* means equal concern, not equal treatment. A pig needs no vote, but its pain counts as much as the same pain in a person.
 - **Simulation, Bostrom.** *~ are we living in a simulation?* If many civilizations each ran many simulated worlds, simulated minds would far outnumber real ones, and you would almost certainly be one. So either almost no civilization gets that far, almost none choose to run them, or we are almost certainly simulated. He doesn't say which.
 
-## Test yourself
-
-1. Is "everything happens for a reason" scientific, by Popper's test?
-2. Should you lie to spare a friend's feelings? Answer as Kant, Mill and Aristotle.
-
-**Answers**
-
-1. No. Nothing that could happen would count against it.
-2. Kant: no. If everyone did it, nobody would believe kind words, so the lie would fail. Mill: weigh the results. Aristotle: do what an honest and kind person would.
-
 ## Sources
 
 - Read for this note: [Aristotle, *Nicomachean Ethics* II](https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html), [Locke on the foundation of knowledge](https://courses.lumenlearning.com/suny-classicreadings/chapter/john-locke-on-the-foundation-of-knowledge/), [Hume, *Enquiry* section 5](https://davidhume.org/texts/e/5), [James, *Pragmatism* lecture 6](https://standardebooks.org/ebooks/william-james/pragmatism/text/chapter-6), [Popper](https://plato.stanford.edu/entries/popper/), Stanford Encyclopedia of Philosophy

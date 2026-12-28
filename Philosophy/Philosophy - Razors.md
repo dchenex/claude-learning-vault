@@ -24,12 +24,6 @@ A razor is a quick rule for cutting away weak ideas. It proves nothing.
 
 Alder called his Newton's Flaming Laser Sword, a joke that it is sharper than Occam's razor.
 
-## Test yourself
-
-Which razor applies to "People have always eaten meat, so it's fine"?
-
-**Answer:** Hume's guillotine. The hidden step is "what people have always done is fine".
-
 ## Sources
 
 - [Newton's Flaming Laser Sword](https://philosophynow.org/issues/46/Newtons_Flaming_Laser_Sword), Mike Alder

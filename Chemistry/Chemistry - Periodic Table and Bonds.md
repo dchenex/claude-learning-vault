@@ -58,16 +58,6 @@ Atoms bond when that lowers their energy, often by reaching 8 outer electrons (h
 
 **Ionic and covalent are ends of a scale,** set by how hard each atom pulls shared electrons (electronegativity). The pull is strongest at fluorine, top right, and weakest at the bottom left. In water, oxygen pulls harder than hydrogen, so its side is slightly negative. With a very unequal pull, the bond is ionic.
 
-## Test yourself
-
-1. Magnesium is in group 2 and chlorine in group 17. What is the formula of their compound?
-2. Write the configuration of oxygen (8 electrons). How many does it need to fill its outer shell?
-
-**Answers**
-
-1. $\text{MgCl}_2$. Magnesium gives two electrons, each chlorine takes one.
-2. $1s^2\ 2s^2\ 2p^4$. It has 6 of 8, so it needs 2.
-
 ## Sources
 
 - [Electron configurations](https://www.physicsclassroom.com/Chemistry-Tutorial/Modern-Atomic-Model/Exceptions-to-the-Rule), The Physics Classroom (chromium and copper)

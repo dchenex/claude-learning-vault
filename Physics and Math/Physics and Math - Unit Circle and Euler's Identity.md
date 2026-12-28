@@ -51,12 +51,6 @@ That is the same point on the unit circle, with real numbers across and imaginar
 - **$e = 2.7183$:** the base for growth whose rate equals its size. At 100% interest, compounded nonstop, \$1 becomes \$2.72 in a year.
 - **$\varphi = 1.6180$:** the golden ratio. Split a line so that whole : large = large : small. With small = 1 and large = $\varphi$, that is $(\varphi + 1)/\varphi = \varphi$, or $\varphi^2 = \varphi + 1$, so $\varphi = (1 + \sqrt5)/2$.
 
-## Test yourself
-
-What are $\sin(5\pi/3)$ and $\cos(5\pi/3)$?
-
-**Answer:** $\pi/3$ before $2\pi$, lower right: $-\sqrt3/2$ and $1/2$.
-
 ## Sources
 
 - [Unit circle](https://en.wikipedia.org/wiki/Unit_circle), Wikipedia

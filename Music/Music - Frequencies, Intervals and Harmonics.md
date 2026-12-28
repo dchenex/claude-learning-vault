@@ -60,17 +60,7 @@ $f_1$ is the lowest frequency, the root, and $f_k$ is the $k$th harmonic. On an 
 | 3 | 330 | octave + fifth ("+ fifth" on the card) |
 | 4 | 440 | 2 octaves |
 
-**The simple ratios appear here.** Harmonics 2 and 1 are an octave (2:1), 3 and 2 a 5th (3:2), 4 and 3 a 4th (4:3). A plucked string plays many harmonics at once, and their mix is why a guitar and a flute sound different on the same note.
-
-## Test yourself
-
-1. What is the frequency of D5, 5 semitones above A4?
-2. You touch a string lightly at its midpoint (the 12th fret) and pluck. What do you hear?
-
-**Answers**
-
-1. $440 \times 2^{5/12} = 587$ Hz
-2. The octave. Only the even harmonics are still at the midpoint, and the lowest is number 2.
+**The simple ratios appear here.** Harmonics 2 and 1 are an octave (2:1), 3 and 2 a 5th (3:2), 4 and 3 a 4th (4:3). A plucked string plays many harmonics at once, and their mix is why a guitar and a flute sound different on the same note. Touch the string lightly at its midpoint (the 12th fret) and only the even harmonics are left, so you hear the octave.
 
 ## Sources
 

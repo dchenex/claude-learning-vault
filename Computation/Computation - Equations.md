@@ -51,16 +51,6 @@ The steps:
 3. **Weigh.** [[Statistics - Softmax|Softmax]] raises $e$ to each score, then divides by the total, giving weights that add to 1. Scores of 2 and 0 become $e^2/(e^2 + e^0) = 0.88$ and 0.12.
 4. **Blend.** Multiply each word's $V$ by its weight and add up.
 
-## Test yourself
-
-1. A 6 kHz tone is sampled at 10 kHz. What gets recorded?
-2. In attention, a word's scores against two words are 1 and 0 after shrinking. What weights do they get?
-
-*Answers:*
-
-1. A 4 kHz tone, since $10 - 6 = 4$.
-2. $e/(e + 1) = 0.73$ and 0.27.
-
 ## Sources
 
 - [Attention Is All You Need](https://arxiv.org/abs/1706.03762)

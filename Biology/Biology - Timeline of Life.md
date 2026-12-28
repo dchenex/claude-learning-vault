@@ -44,12 +44,6 @@ Almost everything familiar came late. Animals appear only in the last sixth of E
 
 **How firm the dates are.** Most come from fossils and objects, which show that something existed by then. It may have begun earlier. LUCA, photosynthesis, mitochondria, animals and modern cats are dated from DNA: mutations build up at a rough rate, so more differences between living species mean an older shared ancestor. The oldest could be off by hundreds of millions of years.
 
-## Test yourself
-
-On the card, what date is the second tick below the 10 million label?
-
-**Answer:** 8 million years ago. The first tick is 9 million.
-
 ## Sources
 
 - [LUCA](https://pmc.ncbi.nlm.nih.gov/articles/PMC11383801/), [photosynthesis](https://news.mit.edu/2021/photosynthesis-evolution-origins-0928), [mitochondria](https://pmc.ncbi.nlm.nih.gov/articles/PMC12872463/), [animals](https://www.ox.ac.uk/news/2026-09-23-new-study-suggests-animals-may-have-evolved-vastly-earlier-than-fossil-evidence)

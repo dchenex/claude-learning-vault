@@ -46,13 +46,6 @@ Language models use softmax to turn match scores between words into weights that
 - **Using it when several answers can be right.** The shares compete. Use a separate yes/no probability for each.
 - **Computing it directly with large scores.** $e^{1000}$ is too big for a computer to store normally. Subtract the largest score from all first, which keeps the gaps.
 
-## Test yourself
-
-Two options score 12 and 10. What are their probabilities at $T = 1$?
-
-> [!success]- Answer
-> The gap is 2, so the ratio is $e^2 = 7.39$ to 1. That gives $7.39/8.39 = 88.1\%$ and 11.9%.
-
 ## Sources
 
 - [Attention Is All You Need](https://arxiv.org/abs/1706.03762), section 3.2.1

@@ -27,12 +27,6 @@ Living things are sorted into groups within groups. Each level down has fewer me
 
 **Reading the tree.** Each dot is the last ancestor shared by the lines that meet there. The further left the dot where two lines meet, the more distant the relation. Height means nothing: the fish is drawn next to the ape, but meets ape and dog at the same dot, so it is equally related to both.
 
-## Test yourself
-
-Is a dog closer to a bear or to an ape?
-
-**Answer:** A bear. They meet at Carnivora, but dog and ape only further left, at Mammalia.
-
 ## Sources
 
 - [Canis](https://animaldiversity.org/accounts/Canis/), Animal Diversity Web. Counts the dog as a kind of wolf.

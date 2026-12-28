@@ -38,16 +38,6 @@ $$\neg(A \lor B) = \neg A \land \neg B$$
 
 **To remember both:** when a NOT moves inside the brackets, flip each part and swap AND with OR.
 
-## Test yourself
-
-1. Add $A = 1$ and $B = 1$ with the two adding formulas.
-2. Rewrite "not (raining or cold)" without brackets.
-
-*Answers:*
-
-1. Carry $1 \land 1 = 1$. Right digit $1 \land \neg 1 = 0$. Together 10, which is two.
-2. Not raining and not cold.
-
 ## Sources
 
 - [NAND logic](https://en.wikipedia.org/wiki/NAND_logic), Wikipedia

@@ -22,7 +22,7 @@ A system's internal energy $U$ rises with heat added, $Q$, and falls with work i
 
 $$\Delta S \ge 0$$
 
-Isolated means no heat, work or matter goes in or out. $\Delta S = 0$ is the ideal, lossless case.
+Isolated means no heat, work or matter goes in or out. $\Delta S = 0$ is the ideal, lossless case. A freezer can lower the entropy of food because the food isn't isolated: the heat it releases raises the kitchen's entropy by more.
 
 **What entropy is:** $S = k\ln\Omega$. $\Omega$ is how many microscopic arrangements look the same from outside, and $k = 1.38 \times 10^{-23}$ J/K is Boltzmann's constant. Spread-out energy has vastly more arrangements, so things drift that way by sheer odds.
 
@@ -39,16 +39,6 @@ $$S \to 0 \text{ as } T \to 0$$
 A perfect crystal at absolute zero (−273 °C) has only one arrangement, and $\ln 1 = 0$. You can approach that temperature but never reach it: each cooling step removes less than the last.
 
 [[Statistics - Entropy]] links entropy to information.
-
-## Test yourself
-
-1. A freezer lowers the entropy of the food inside. Does that break the 2nd law?
-2. Can an engine between 600 K and 300 K be 60% efficient?
-
-**Answers**
-
-1. No. The food isn't isolated. The heat released into the kitchen raises the entropy there by more.
-2. No. The limit is $1 - 300/600 = 50\%$.
 
 ## Sources
 

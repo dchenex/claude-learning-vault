@@ -47,13 +47,6 @@ What you saw is door 3 opening on a goat, then an offer to switch. A is the chan
 | Opens door 2 or 3 at random, and shows a goat | $\tfrac12$ | $\tfrac12$ | $\tfrac12$ |
 | Only offers a switch when you picked the car, then opens 2 or 3 at random | $\tfrac12$ | $0$ | $0$ |
 
-## Test yourself
-
-Suppose the host opens door 3 whenever the rules allow it. You pick door 1, and he does. Does switching help?
-
-> [!success]- Answer
-> No. Door 3 was certain to open with the car behind door 1 or 2, so they are equally likely.
-
 ## Sources
 
 - [Monty Hall problem](https://en.wikipedia.org/wiki/Monty_Hall_problem)

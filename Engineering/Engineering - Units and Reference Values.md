@@ -52,12 +52,6 @@ The 32.2 is Earth's gravity in ft/s². In free fall, 1 lbf accelerates 1 lb at 3
 | Distance to Sun | $1.50\times10^{11}$ m | Average. Light takes 8.3 minutes. |
 | Universe diameter | $8.80\times10^{26}$ m | 93 billion light years, for the part we can see. Light has had only 13.8 billion years to travel, but the space behind it kept stretching. See [[Astronomy - Distances and Expansion]]. |
 
-## Test yourself
-
-How heavy a load can a 2 hp winch lift at 1 ft per second, ignoring losses?
-
-**Answer:** $2 \times 550 = 1{,}100$ lb
-
 ## Sources
 
 - [Conversion factors](https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8), NIST

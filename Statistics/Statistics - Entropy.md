@@ -55,13 +55,6 @@ Boltzmann's constant, $k=1.38\times10^{-23}$ joules per kelvin, converts to phys
 - **Trusting it on small samples.** Rare outcomes you never saw are missing, so the estimate tends to come out low.
 - **Ignoring context.** The formula treats each outcome on its own, but in English, u almost always follows q.
 
-## Test yourself
-
-It rains on 1 day in 4. What is the entropy of "rain or no rain"?
-
-> [!success]- Answer
-> Rain carries 2 bits and a dry day $-\log_2 0.75=0.415$, so $H=0.25(2)+0.75(0.415)=0.81$ bits. It is under 1 because "no rain" is usually right.
-
 ## Sources
 
 - [Entropy (information theory)](https://en.wikipedia.org/wiki/Entropy_(information_theory))

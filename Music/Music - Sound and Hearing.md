@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, music, acoustics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: What decibels mean, how long loud sound is safe, the speed of sound, and the range of the ear.
 written_by: ai
 ---
@@ -31,16 +31,6 @@ $$\text{power ratio} = 10^{(L_2 - L_1)/10}$$
 **Speed of sound** in air is 343 m/s at 20 °C, rising about 0.6 m/s per °C. The [[Engineering]] card's 340 is for 15 °C.
 
 **Range of the ear.** 20 Hz (low) to 20 kHz (high) for a healthy young ear. The top drops with age. Wavelength is speed over frequency, $\lambda = v/f$: $343/20 = 17$ m for the lowest sound and $343/20{,}000 = 0.017$ m (17 mm) for the highest.
-
-## Test yourself
-
-1. How much more power has talk than a whisper, and how much louder does it sound?
-2. How long is a 94 dB workshop safe without earplugs?
-
-**Answers**
-
-1. 30 dB more: $10^3 = 1000$ times the power, about $2^3 = 8$ times as loud
-2. 9 dB over is three halvings: 1 hour
 
 ## Sources
 

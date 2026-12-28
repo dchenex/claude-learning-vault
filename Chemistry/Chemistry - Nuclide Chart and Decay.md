@@ -58,12 +58,6 @@ $$^{238}_{92}\text{U} \to {}^{206}_{82}\text{Pb} + 8\alpha + 6\beta^-$$
 
 **Why it dates rocks.** Half the uranium decays in 4.5 billion years, its half-life. The later steps are far faster, so the first sets the clock. The more lead-206 the decay has added per uranium, the older the rock.
 
-## Test yourself
-
-Thorium-232 (90 protons) decays to lead-208 (82 protons). How many alphas and beta − decays?
-
-**Answer:** Mass falls by 24, so 6 alphas. They remove 12 protons but the drop is only 8, so 4 betas.
-
 ## Sources
 
 - [Magic number](https://en.wikipedia.org/wiki/Magic_number_(physics)), Wikipedia

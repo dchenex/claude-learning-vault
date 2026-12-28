@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, biology, evolution]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: The twelve periods with their start dates, and when, why and how badly each of the five mass extinctions hit
 written_by: ai
 ---
@@ -38,12 +38,6 @@ Each change came too fast for most species to adapt.
 - **Permian, Siberian volcanoes:** their carbon dioxide warmed the sea, and warm water holds less oxygen. It also made the water more acidic, which harms shells.
 - **Triassic, Atlantic volcanoes:** the same, from eruptions where the Atlantic later opened.
 - **Cretaceous, asteroid:** dust and soot blocked sunlight. Plants and algae stopped growing, so food chains collapsed.
-
-## Test yourself
-
-A rock is 280 million years old. Which period is it from, and which mass extinction came next?
-
-**Answer:** Permian (299 to 252). Next came the one at its end, from Siberian volcanoes.
 
 ## Sources
 

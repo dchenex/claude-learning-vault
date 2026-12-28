@@ -45,12 +45,6 @@ Whatever they do, betraying is better for you: 0 instead of 1, or 5 instead of 1
 
 **Schrödinger's cat.** *Dead or alive?* **Still argued.** A cat is sealed in a box with an atom that may decay and release poison. Quantum rules leave the atom both decayed and not until it is measured. So is the cat both dead and alive? Contact with air and walls spreads the "both" among too many particles to detect, long before anyone looks. Why we see just one outcome is unsettled.
 
-## Test yourself
-
-In Monty Hall, the host opens a door at random and happens to show a goat. Does switching still win 2 times in 3?
-
-**Answer:** no, it is 1 in 2. The 2 in 3 depends on the host knowing where the car is.
-
 ## Sources
 
 - [Sorites paradox](https://plato.stanford.edu/entries/sorites-paradox/), [time travel](https://plato.stanford.edu/entries/time-travel/) and [decoherence](https://plato.stanford.edu/entries/qm-decoherence/), Stanford Encyclopedia of Philosophy

@@ -42,12 +42,6 @@ $H_0$ is the slope of a [[Statistics - Linear Regression|line fitted]] to many g
 - **27% dark matter:** unseen, but its gravity holds galaxies together
 - **68% dark energy:** the name for whatever is speeding up the expansion
 
-## Test yourself
-
-A galaxy recedes at 3,500 km/s. How far away is it, in light years?
-
-**Answer:** $3{,}500/70 = 50$ Mpc, and $50\times3.26 = 163$ million ly.
-
 ## Sources
 
 - [Local Distance Network, 2026](https://www.aanda.org/articles/aa/abs/2026/04/aa57993-25/aa57993-25.html): $H_0$ of 73.50 and 67.24

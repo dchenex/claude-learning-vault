@@ -56,12 +56,6 @@ Mixing means replacing each with a blend of them all, and the number is how many
 
 Gravity, dark matter and dark energy are not part of the model.
 
-## Test yourself
-
-In some nuclei a proton turns into a neutron. Which quark changes, and what charge does the W carry off?
-
-**Answer:** An up becomes a down. Its charge goes from $+\frac23$ to $-\frac13$, so the W carries off $+1$.
-
 ## Sources
 
 - [Particle summary tables](https://pdg.lbl.gov/2026/tables/contents_tables.html), Particle Data Group, 2026

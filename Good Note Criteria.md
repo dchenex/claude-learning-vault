@@ -8,7 +8,7 @@ written_by: ai
 
 - **Accuracy:** every fact matches its source and every calculation is right. Pass or fail, checked first. A fact with no source is unchecked, not wrong.
 - **Clarity:** every number, symbol and step is explained once, in the note or in one it links to.
-- **Understanding:** it says why, uses a concrete example, and lets readers test themselves.
+- **Understanding:** it says why and uses a concrete example.
 - **Findability:** the main point comes first, and any fact can be found again in seconds.
 - **Concision:** nothing can be cut without losing meaning.
 - **Split:** one topic per note, divided where the content divides, not by count or length.

@@ -40,12 +40,6 @@ If an answer is quick to check, must it also be quick to find? Most experts thin
 
 If they were the same, much [[Computation - Encryption|encryption]] could fail: checking a guessed key is quick, so finding the right one could be too.
 
-## Test yourself
-
-A task takes 1 second for 1,000 items. How long for 10,000 if it grows as $n$? As $n^2$?
-
-*Answer:* 10 seconds, 100 seconds. Ten times the items means $10^2 = 100$ times the work for $n^2$.
-
 ## Sources
 
 - [Sort performance](https://textbooks.cs.ksu.edu/cc310/06-search-sort/21-sort-performance/), Kansas State University

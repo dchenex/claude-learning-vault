@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, philosophy]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: Why the silence of the galaxy is a puzzle, and how the Drake equation estimates the number of civilizations we could detect
 written_by: ai
 ---
@@ -41,12 +41,6 @@ Everything before $L$ gives how many start sending each year. Multiply by how lo
 $$N = \underbrace{2 \times 1 \times 0.2 \times 0.1^3}_{0.0004\text{ a year}} \times 10{,}000 = 4$$
 
 Make each unknown fraction 1 in 1,000 instead, and $N = 0.000004$. That is about a 4 in a million chance of even one, so we would almost certainly be alone. Nobody can rule out either guess. [[Statistics - Error Propagation]] shows how uncertainties multiply like this.
-
-## Test yourself
-
-With the first example's numbers, how long must signals last for $N$ to be 1?
-
-**Answer:** $1/0.0004 = 2{,}500$ years
 
 ## Sources
 

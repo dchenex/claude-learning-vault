@@ -31,13 +31,6 @@ Choosing between New and Matt's is up to you.
 - **Calling every point on the front equally good.** One may still suit you better.
 - **Forgetting the options you didn't list.** The front is only the best of what you compared.
 
-## Test yourself
-
-You want a cheap laptop with long battery life. A costs \$900 and lasts 10 hours, B \$1,100 and 9 hours, C \$1,300 and 14 hours. Which are on the front?
-
-> [!success]- Answer
-> A and C. A is cheaper than B and lasts longer, so it dominates B. C costs the most but lasts longest.
-
 ## Sources
 
 - [Pareto front](https://en.wikipedia.org/wiki/Pareto_front)

@@ -69,13 +69,6 @@ The standings fit pure luck. That doesn't prove everyone is equally good, only t
 - **Forgetting it's a trade.** It lowers total error, but truly exceptional people are pulled down too.
 - **Using it on few people.** $\tau^2$ is then itself a poor guess.
 
-## Test yourself
-
-In the batting example, how many at-bats give a player's own average weight $\tfrac12$?
-
-> [!success]- Answer
-> About 168. At $w = \tfrac12$, $\sigma^2/n = \tau^2$ and $n = \sigma^2/\tau^2 = .195/.00116 \approx 168$.
-
 ## Sources
 
 - [Efron and Morris, Stein's Paradox in Statistics (1977)](https://www.gwern.net/doc/statistics/bayes/1977-efron.pdf)

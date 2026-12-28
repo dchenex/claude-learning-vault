@@ -46,16 +46,6 @@ For a mode on a chosen note, slide the pattern until the mode's name is under th
 
 **Minor pentatonic,** the standard scale for rock and blues solos, is the solid dots with 6 as home. With 1 on G, that is E minor pentatonic.
 
-## Test yourself
-
-1. With 1 on A, what fret does Dorian start on, and what is it called?
-2. Where does the pattern go for D Dorian?
-
-**Answers**
-
-1. 1 is on fret 5, so Dorian starts on fret 7: B Dorian
-2. Slide it until Dorian is on D, fret 10. The 1 is then on fret 8 (C).
-
 ## Sources
 
 - [Diatonic modes](https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/), Open Music Theory

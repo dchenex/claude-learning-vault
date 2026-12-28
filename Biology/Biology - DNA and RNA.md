@@ -27,19 +27,9 @@ DNA stores the recipes for proteins. RNA carries a copy of one recipe (a gene) t
 | RNA | AUG UUU UAA |
 | Protein | methionine (also the start signal), phenylalanine, stop |
 
-**Why three letters?** Proteins use 20 amino acids. Two letters give only $4^2 = 16$ codons. Three give $4^3 = 64$, so several codons can mean the same amino acid.
+**Why three letters?** Proteins use 20 amino acids. Two letters give only $4^2 = 16$ codons. Three give $4^3 = 64$, so several codons can mean the same amino acid. That is why changing one letter of a gene can leave the protein the same.
 
 **Shape is function.** The chain folds, and its shape decides what it can grip and do. The card draws the two common folds: a coil, and flat arrows for strands that line up into a sheet.
-
-## Test yourself
-
-1. Template DNA reads TAC CCG ACT. What is the RNA?
-2. A mutation changes one letter of a gene, yet the protein is the same. How?
-
-**Answers**
-
-1. AUG GGC UGA
-2. The new codon means the same amino acid.
 
 ## Sources
 

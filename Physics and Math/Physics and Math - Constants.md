@@ -54,12 +54,6 @@ $c = 1/\sqrt{\mu_0\varepsilon_0}$, because light is an [[Physics and Math - Maxw
 
 **eV as a mass:** $E = mc^2$, so divide by $c^2$: $1.60\times10^{-19}/(3.00\times10^8)^2 = 1.78\times10^{-36}$ kg. Physicists drop the $c^2$, so the card gives masses in GeV (billions of eV).
 
-## Test yourself
-
-Light has a frequency of $5\times10^{14}$ Hz. How much energy is in one packet, in eV?
-
-**Answer:** $hf = 3.3\times10^{-19}$ J. Divide by $1.60\times10^{-19}$: about 2 eV.
-
 ## Sources
 
 - [Fundamental physical constants](https://www.physics.nist.gov/cuu/pdf/wall_2022.pdf), NIST (2022 values)

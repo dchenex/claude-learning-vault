@@ -41,16 +41,6 @@ A 6/8 bar is as long as a 3/4 bar, but its six 8ths fall into two groups of thre
 | Allegro | 130 | 0.46 | Lively |
 | Presto | 180 | 0.33 | Very fast |
 
-## Test yourself
-
-1. In 4/4, what rest fills the bar after a dotted half note?
-2. How long does a half note last at andante?
-
-**Answers**
-
-1. A quarter rest, since $4 - 3 = 1$ beat
-2. $2 \times 60/90 = 1.33$ s
-
 ## Sources
 
 - [Tempo](https://en.wikipedia.org/wiki/Tempo), Wikipedia
