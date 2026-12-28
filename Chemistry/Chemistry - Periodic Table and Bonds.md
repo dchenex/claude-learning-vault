@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, chemistry, nuclear]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: How electrons fill orbitals, why that gives the periodic table its shape, and how outer electrons make the three kinds of bonds
 written_by: ai
 ---
@@ -65,3 +65,7 @@ Atoms bond when that lowers their energy, often by reaching 8 outer electrons (h
 
 1. $\text{MgCl}_2$. Magnesium gives two electrons, each chlorine takes one.
 2. $1s^2\ 2s^2\ 2p^4$. It has 6 of 8, so it needs 2.
+
+## Sources
+
+- LibreTexts: [electron configurations and blocks](https://chem.libretexts.org/Courses/Mount_Royal_University/Chem_1201/Unit_2._Periodic_Properties_of_the_Elements/2.03%3A_Electron_Configurations_and_the_Periodic_Table), [sizes of atoms and ions](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_\(Brown_et_al.\)/07%3A_Periodic_Properties_of_the_Elements/7.03%3A_Sizes_of_Atoms_and_Ions)

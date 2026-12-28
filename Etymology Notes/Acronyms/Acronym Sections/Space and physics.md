@@ -25,3 +25,4 @@ Back to [[Acronyms]]
 ## Sources
 
 - Tokamak: [Tokamak](https://en.wikipedia.org/wiki/Tokamak), Wikipedia
+- MACHO, WIMP: [Massive compact halo object](https://en.wikipedia.org/wiki/Massive_compact_halo_object), Wikipedia

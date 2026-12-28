@@ -18,7 +18,7 @@ written_by: ai
 - Paul walks into the desert, leaving Alia as regent.
 
 ### Themes
-- **Beware of heroes:** Herbert's own summary of the first three books. Paul wins everything and regrets it.
+- **Beware of heroes:** The central warning of the first three books. Paul wins everything and regrets it.
 - **Religion outgrows its god:** Paul admits the holy war would go on even if he disappeared.
 - **Foresight is a trap:** Knowing the future locks Paul into it. He finds some peace only when he stops trying to control it.
 

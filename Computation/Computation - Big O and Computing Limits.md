@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, computing, logic]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: How the work a method needs grows with input size, plus two limits, the halting problem and P vs NP
 written_by: ai
 ---
@@ -45,3 +45,9 @@ If they were the same, much [[Computation - Encryption|encryption]] could fail: 
 A task takes 1 second for 1,000 items. How long for 10,000 if it grows as $n$? As $n^2$?
 
 *Answer:* 10 seconds, 100 seconds. Ten times the items means $10^2 = 100$ times the work for $n^2$.
+
+## Sources
+
+- [Sort performance](https://textbooks.cs.ksu.edu/cc310/06-search-sort/21-sort-performance/), Kansas State University
+- [P vs NP](https://www.claymath.org/millennium/p-vs-np/), Clay Mathematics Institute
+- [Computability](https://plato.stanford.edu/entries/computability/), Stanford Encyclopedia of Philosophy

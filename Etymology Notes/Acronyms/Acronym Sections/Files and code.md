@@ -25,3 +25,4 @@ Back to [[Acronyms]]
 ## Sources
 
 - CAPTCHA, GIF: [25 Words That Are Actually Acronyms](https://www.mentalfloss.com/language/words/25-words-are-actually-acronyms), Mental Floss
+- BASIC, BIOS: [List of computing abbreviations](https://en.wikipedia.org/wiki/List_of_computing_and_IT_abbreviations), Wikipedia

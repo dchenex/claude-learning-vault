@@ -24,3 +24,6 @@ Back to [[Acronyms]]
 
 - Velcro: [Words from trademarks](https://www.merriam-webster.com/words-at-play/top-10-words-from-trademarks-vol-2), Merriam-Webster
 - TASER: [25 Words That Are Actually Acronyms](https://www.mentalfloss.com/language/words/25-words-are-actually-acronyms), Mental Floss
+- LEGO: [History of the LEGO name](https://www.lego.com/en-ae/aboutus/news/2026/february/90-year-history-of-the-lego-name), LEGO
+- WD-40: [Our history](https://www.wd40.com/history), WD-40
+- 3M: [History](https://3m.com/3M/en_US/about-3m/history), 3M

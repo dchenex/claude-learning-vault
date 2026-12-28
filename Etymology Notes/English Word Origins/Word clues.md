@@ -104,3 +104,4 @@ Grouped by where the words came from. Each clue was tested on the 17,350 traced 
 | **ch, said “k”** | 82% pass through Greek | technology, chaos, Christmas |  |
 | **rh** | 100% pass through Greek, though only 6 common words have it | rhythm, rhyme, rhetoric |  |
 
+The words were traced automatically from the sources in [[English Word Origins]], so expect a few mistakes.

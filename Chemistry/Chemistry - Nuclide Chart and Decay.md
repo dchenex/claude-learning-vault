@@ -69,3 +69,4 @@ Thorium-232 (90 protons) decays to lead-208 (82 protons). How many alphas and be
 - [Magic number](https://en.wikipedia.org/wiki/Magic_number_(physics)), Wikipedia
 - [Short-lived tin is doubly magic](https://physicsworld.com/a/short-lived-tin-is-doubly-magic/), Physics World
 - [Decay of uranium-238](https://www.env.go.jp/en/chemi/rhm/basic-info/1st/01-02-08.html), Japan Ministry of the Environment
+- [Decay chain](https://en.wikipedia.org/wiki/Decay_chain), Wikipedia

@@ -19,3 +19,5 @@ Each of these gave under 1% of the traced words. Many reached English through an
 - **Turkish:** yogurt
 - **Japanese:** anime, tsunami, karaoke, emoji
 - **Malay:** ketchup
+
+The words were traced automatically from the sources in [[English Word Origins]], so expect a few mistakes.

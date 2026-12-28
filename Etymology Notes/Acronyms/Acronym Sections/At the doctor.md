@@ -23,3 +23,4 @@ Back to [[Acronyms]]
 ## Sources
 
 - APGAR: [The Apgar score](https://pmc.ncbi.nlm.nih.gov/articles/PMC6056375), and [Backronym](https://en.wikipedia.org/wiki/Backronym), Wikipedia
+- CAT, CPR, EKG, MRI: [Medical abbreviations](https://medlineplus.gov/appendixb.html), MedlinePlus
