@@ -1,7 +1,8 @@
 ---
 tags: [etymology]
+updated: 2026-12-28
 ---
-Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
+Part of [[English Word Origins]].
 
 # Words from everywhere else
 

@@ -1,7 +1,8 @@
 ---
 tags: [etymology]
+updated: 2026-12-28
 ---
-Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
+Part of [[English Word Origins]].
 
 # How etymologists trace a word
 
@@ -9,7 +10,7 @@ No source I found counts how often each method is used. The order is a judgment:
 
 1. **Read old texts.** Find the earliest written uses and follow the spelling and meaning forward. This is called philology. **sad** was Old English *sæd*, “satisfied, full”. Later texts show it drifting to “weary”, then “sorrowful”.
 
-2. **Compare related languages.** Line up matching words in sister languages to work out the ancestor. This is the comparative method. English **three**, German *drei*, Latin *tres* and Sanskrit *trayas* point back to *tréyes.
+2. **Compare related languages.** Line up matching words in sister languages to work out the ancestor. This is the comparative method. English **three**, German *drei*, Latin *tres* and Sanskrit *trayas* point back to \*tréyes. The star marks a form that was worked out, not found in writing.
 
 3. **Apply sound laws.** Sounds shift in regular patterns, so a real match has to follow the pattern. This is where phonetics comes in. Latin p, t, k match English f, th, h: *pater* and **father**, *tres* and **three**, *cornu* and **horn**.
 
@@ -40,4 +41,9 @@ There is no fixed recipe. These are the checks that working etymologists describ
 - **Don't explain a mystery with a mystery.**
 - **Accept “unknown”.**
 
-Sources: [Liberman on method](https://blog.oup.com/2006/08/an_etymologist_/), [Merriam-Webster](https://www.merriam-webster.com/help/faq-etymology), [Wikipedia on etymology](https://en.wikipedia.org/wiki/Etymology), [Durkin, *Oxford Guide to Etymology*, chapter 1](https://users.pfw.edu/dfleming/_HEL2022/Durkin_Etymologych1.pdf)
+## Sources
+
+- [Liberman on method](https://blog.oup.com/2006/08/an_etymologist_/)
+- [Merriam-Webster](https://www.merriam-webster.com/help/faq-etymology)
+- [Wikipedia on etymology](https://en.wikipedia.org/wiki/Etymology)
+- [Durkin, *Oxford Guide to Etymology*, chapter 1](https://users.pfw.edu/dfleming/_HEL2022/Durkin_Etymologych1.pdf)

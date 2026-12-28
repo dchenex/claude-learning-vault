@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, astronomy, physics]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: Reading the H-R diagram, how stars live and die, and the equations for their size, color and end state
 written_by: ai
 ---
@@ -48,7 +48,7 @@ $$L = 4\pi R^2\sigma T^4$$
 
 With $L$, $R$ and $T$ as multiples of the Sun's, the constants drop out: $L = R^2T^4$. So brightness and temperature give size, $R = \sqrt{L}/T^2$.
 
-*Example:* [Rigel](https://www.star-facts.com/rigel/) gives off 120,000 Suns of power at 12,100 K, 2.1 times the Sun's temperature. Its radius is $\sqrt{120{,}000}/2.1^2 = 79$ Suns.
+*Example:* Rigel gives off 120,000 Suns of power at 12,100 K, 2.1 times the Sun's temperature. Its radius is $\sqrt{120{,}000}/2.1^2 = 79$ Suns.
 
 **Wien's law, star color.** The hotter a star, the shorter its brightest wavelength $\lambda$, so the bluer it looks:
 
@@ -77,3 +77,7 @@ For one Sun of mass it is $6\times10^{-8}$ K, far too faint to have been detecte
 A black hole doubles its mass. What happens to its radius and temperature?
 
 **Answer:** the radius doubles, the temperature halves.
+
+## Sources
+
+- [Rigel](https://www.star-facts.com/rigel/): power and temperature

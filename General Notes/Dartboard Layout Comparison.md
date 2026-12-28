@@ -1,6 +1,6 @@
 ---
 tags: [darts, math, optimization]
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 # Dartboard Layout Comparison
 
@@ -53,7 +53,7 @@ It has the highest pro-weighted score of any layout that meets all of these rule
 
 ## Ideas worth keeping
 
-- **Total penalty:** add up the differences between neighboring numbers. The maximum is 200, reached only when high numbers (11–20) and low numbers (1–10) alternate all the way round. That leaves 658,409,472,000 boards.
+- **Total penalty:** add up the differences between neighboring numbers. The maximum is 200, reached only when high numbers (11–20) and low numbers (1–10) alternate all the way round. That leaves 658,409,472,000 boards: the 10 high numbers fit their places in $10!$ ways and the low ones in $10!$, and dividing by the 20 ways to turn or flip a board leaves $(10!)^2/20$. ($10! = 10\times9\times\dots\times1$.)
 - **Its weakness:** it ignores where the big gaps are and which numbers players aim at. That's why balance and pro weighting were added.
 - **[[Statistics - Pareto Front|Pareto front]]:** the set of options where improving one goal means making another worse. The math finds the front, and choosing a point on it is a judgment call.
 - **Layout and finishing:** a pro's misses nearly always stay inside the number they aimed at, so the layout barely changes their chance of finishing. It mostly changes how far they move between targets.

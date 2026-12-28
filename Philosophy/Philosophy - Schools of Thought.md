@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, philosophy]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: The card's 24 schools of thought, each with its main idea and its card quote explained
 written_by: ai
 ---
@@ -38,7 +38,7 @@ Entries follow the card's order. Quotation marks are real quotes and ~ marks a p
 - **Liberalism, Rawls.** Design society from *"behind a veil of ignorance"*, not knowing who you'll be in it. You would protect basic freedoms and the worst off, in case it's you.
 - **Paradigm shifts, Kuhn.** *~ science leaps, not creeps.* Scientists share a framework (a paradigm). Popper would drop a theory after one failed test. Kuhn says scientists keep it until oddities pile up and a new framework replaces it, as Einstein's did Newton's.
 - **Animal rights, Singer.** *"All animals are equal"* means equal concern, not equal treatment. A pig needs no vote, but its pain counts as much as the same pain in a person.
-- **Simulation, Bostrom.** *~ are we living in a simulation?* If many civilizations each ran many simulated worlds, simulated minds would far outnumber real ones, and you would almost certainly be one. So either almost no civilization gets that far, almost none choose to run them, or we are almost certainly simulated. [He doesn't say which](https://simulation-argument.com/simulation.pdf).
+- **Simulation, Bostrom.** *~ are we living in a simulation?* If many civilizations each ran many simulated worlds, simulated minds would far outnumber real ones, and you would almost certainly be one. So either almost no civilization gets that far, almost none choose to run them, or we are almost certainly simulated. He doesn't say which.
 
 ## Test yourself
 
@@ -49,3 +49,7 @@ Entries follow the card's order. Quotation marks are real quotes and ~ marks a p
 
 1. No. Nothing that could happen would count against it.
 2. Kant: no. If everyone did it, nobody would believe kind words, so the lie would fail. Mill: weigh the results. Aristotle: do what an honest and kind person would.
+
+## Sources
+
+- [Are You Living in a Computer Simulation?](https://simulation-argument.com/simulation.pdf), Nick Bostrom

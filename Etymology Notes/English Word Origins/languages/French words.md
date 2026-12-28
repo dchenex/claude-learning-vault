@@ -1,7 +1,8 @@
 ---
 tags: [etymology]
+updated: 2026-12-28
 ---
-Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
+Part of [[English Word Origins]].
 
 # French
 
@@ -46,6 +47,8 @@ Arrived with the Normans after 1066, then kept coming. Law, government, food and
 | support | supporter |  |
 | music | musique |  |
 
+Proto-Indo-European is the lost ancestor of most languages from Europe to northern India. Its roots were never written down, only worked out by comparing its descendants. The h₁, h₂ and h₃ stand for three lost throat sounds whose exact pronunciation is unknown.
+
 **More:** power, states, national, try, order, service, country, general, war, car, face, president, story, important, able, information, post, court, level, control, hours, office, pay, problem, research, university, matter, remember, air, nice, class, close, past, cause, due, move, wait, community, future, million, police, stay, age, reason, report, check, development, form, act, art, easy, market, plan, quite, final, front, list, college, current, experience, program, type, chance, process, across
 
-The words were traced automatically from the sources in [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]], so expect a few mistakes.
+The words were traced automatically from the sources in [[English Word Origins]], so expect a few mistakes.

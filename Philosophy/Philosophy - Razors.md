@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, philosophy]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: The card's seven razors, each with an example, the reason behind it, and where it fails
 written_by: ai
 ---
@@ -22,10 +22,14 @@ A razor is a quick rule for cutting away weak ideas. It proves nothing.
 | **Sagan** | **Wild claims need wild proof.** The less likely a claim is to begin with, the more evidence it takes. | One story of a miracle cure isn't enough: people often recover anyway. See [[Statistics - Bayes' Theorem]]. | What counts as wild depends on what you already believe |
 | **Grice** | **Hear meaning, not words.** People usually try to be helpful, so ask why they said it. | "Can you pass the salt?" is a request, not a question. | Fails for contracts and code |
 
-Alder called his [Newton's Flaming Laser Sword](https://philosophynow.org/issues/46/Newtons_Flaming_Laser_Sword), a joke that it is sharper than Occam's razor.
+Alder called his Newton's Flaming Laser Sword, a joke that it is sharper than Occam's razor.
 
 ## Test yourself
 
 Which razor applies to "People have always eaten meat, so it's fine"?
 
 **Answer:** Hume's guillotine. The hidden step is "what people have always done is fine".
+
+## Sources
+
+- [Newton's Flaming Laser Sword](https://philosophynow.org/issues/46/Newtons_Flaming_Laser_Sword), Mike Alder

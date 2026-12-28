@@ -1,6 +1,6 @@
 ---
 tags: [vim, shortcuts]
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 # Vim Commands
 
@@ -74,4 +74,6 @@ The layout is described in [[Keyboards - Alpha Layouts]].
 
 ![[vim-colemak-dh.png]]
 
-Source: [Udemy Vim cheat sheet](https://www.udemy.com/course/vim-commands-cheat-sheet/learn/lecture/6593360?start=1#overview)
+## Sources
+
+- [Udemy Vim cheat sheet](https://www.udemy.com/course/vim-commands-cheat-sheet/learn/lecture/6593360?start=1#overview)

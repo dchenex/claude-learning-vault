@@ -1,7 +1,8 @@
 ---
 tags: [etymology]
+updated: 2026-12-28
 ---
-Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
+Part of [[English Word Origins]].
 
 # Word clues
 
@@ -60,7 +61,7 @@ Learn one root and you can crack open dozens of words. **trans** (across) + **po
 | **scieran** | cut | shear, share, short, shirt |
 | **dōn** | do | do, deed, doom |
 
-The full lists are in [[Etymology Notes/English Word Origins/languages/Latin words|Latin words]] and [[Etymology Notes/English Word Origins/languages/Greek words|Greek words]].
+The full lists are in [[Latin words]] and [[Greek words]].
 
 ## Spelling clues
 

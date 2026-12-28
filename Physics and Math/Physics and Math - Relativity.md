@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, physics, math]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: How mass, energy, speed and gravity change time and space
 written_by: ai
 ---
@@ -48,10 +48,14 @@ $$G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu}$$
 | $8\pi G/c^4$ | About $2\times10^{-43}$ in SI units, so only a huge mass bends spacetime noticeably. $G$ is the gravitational constant. |
 | $\mu,\ \nu$ | Each stands for time or one of the three directions of space, so each symbol with $\mu\nu$ is a 4 by 4 table (a tensor) |
 
-**Clocks run slower nearer a large mass.** GPS satellites are higher up, so their clocks [gain 45 microseconds a day](https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps) on ours, and lose 7 because they move fast. The net 38 must be corrected: light covers 11 km in that time.
+**Clocks run slower nearer a large mass.** GPS satellites are higher up, so their clocks gain 45 microseconds a day on ours, and lose 7 because they move fast. The net 38 must be corrected: light covers 11 km in that time.
 
 ## Test yourself
 
 A ship passes you at $0.8c$ while its clock ticks off 3 hours. Its crew says it is 100 m long. What do you measure?
 
 **Answer:** $\gamma = 1/\sqrt{1 - 0.64} = 1.67$, so 5 hours and 60 m.
+
+## Sources
+
+- [GPS and relativity](https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps), Ohio State University

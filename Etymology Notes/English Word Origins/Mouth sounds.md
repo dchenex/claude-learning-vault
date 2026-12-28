@@ -1,25 +1,26 @@
 ---
 tags: [etymology]
+updated: 2026-12-28
 ---
-Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
+Part of [[English Word Origins]].
 
 # Mouth sounds
 
 The International Phonetic Alphabet (IPA) gives each speech sound one symbol. This runs from the lips back to the throat.
 
-![[Etymology Notes/English Word Origins/images/ipa-mouth.png]]
+![[ipa-mouth.png]]
 
 ## Consonants
 
 Each number matches a spot in the drawing. In a pair, the voice buzzes on the right one. Yellow marks the sounds English uses. Gray boxes are judged impossible to say.
 
-![[Etymology Notes/English Word Origins/images/ipa-consonants.png]]
+![[ipa-consonants.png]]
 
 ## Vowels
 
 Front of the mouth on the left, tongue high at the top. In a pair, the right one has rounded lips. The vowels in “say” and “go” glide, starting near e and o. Many Americans say “law” with the vowel of “father”.
 
-![[Etymology Notes/English Word Origins/images/ipa-vowels.png]]
+![[ipa-vowels.png]]
 
 ## Notes
 
@@ -39,6 +40,8 @@ Front of the mouth on the left, tongue high at the top. In a pair, the right one
 
 **Three things describe a consonant:** where it is made (the table above), how the air flows (stopped like t, or squeezed like s), and whether the voice buzzes (z does, s does not).
 
-Diagrams redrawn from the [IPA Chart](https://www.cambridge.org/core/product/F6F557051ABF7E5F89C02F8EB7D32158), © International Phonetic Association, Creative Commons Attribution-ShareAlike.
+See [[Missing sounds by language]].
 
-See [[Etymology Notes/English Word Origins/Missing sounds by language|Missing sounds by language]].
+## Sources
+
+- Diagrams redrawn from the [IPA Chart](https://www.cambridge.org/core/product/F6F557051ABF7E5F89C02F8EB7D32158), © International Phonetic Association, Creative Commons Attribution-ShareAlike

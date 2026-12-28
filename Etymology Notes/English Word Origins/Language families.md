@@ -1,11 +1,12 @@
 ---
 tags: [etymology]
+updated: 2026-12-28
 ---
-Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
+Part of [[English Word Origins]].
 
 # Language families
 
-![[Etymology Notes/English Word Origins/images/language-map.png]]
+![[language-map.png]]
 
 Colored by the family of the most widely spoken home language today.
 
@@ -172,4 +173,8 @@ Three of the many separate families.
 - **Iroquoian**
 	- Cherokee: 2,000\*, Cherokee
 
-Sources: [Glottolog](https://glottolog.org/), speakers from [Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) and each language’s article there. Scripts checked against [worldswritingsystems.org](https://www.worldswritingsystems.org/).
+## Sources
+
+- Families: [Glottolog](https://glottolog.org/)
+- Speakers: [Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) and each language’s article there
+- Scripts: [worldswritingsystems.org](https://www.worldswritingsystems.org/)

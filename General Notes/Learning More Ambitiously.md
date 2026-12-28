@@ -1,6 +1,6 @@
 ---
 tags: [learning, ai]
-updated: 2026-12-27
+updated: 2026-12-28
 summary: Habits and a reusable prompt for deeper learning sessions with any AI tool.
 written_by: ai
 ---
@@ -8,7 +8,7 @@ written_by: ai
 
 Habits to use when asking an AI for help with a deeper learning session. Quick questions don't need them.
 
-These are adapted from [How to be more ambitious: A tutorial for humans with models](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) by Felix Rieseberg (October 2026). The article is about getting more ambitious work out of AI, not about learning specifically, so the learning examples here are not from it.
+These are adapted from *How to be more ambitious: A tutorial for humans with models* by Felix Rieseberg (October 2026). The article is about getting more ambitious work out of AI, not about learning specifically, so the learning examples here are not from it.
 
 ## Habits
 
@@ -25,3 +25,7 @@ Replace `[outcome]` with what you want to be able to do. It works with any AI to
 ```text
 I want to be able to [outcome]. Before answering, tell me what an expert would do beyond my request, which original sources and tools they'd use, and what outside evidence would show I've learned it. Then rewrite my request that way and do it.
 ```
+
+## Sources
+
+- [How to be more ambitious](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/), Felix Rieseberg

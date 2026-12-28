@@ -1,7 +1,8 @@
 ---
 tags: [etymology]
+updated: 2026-12-28
 ---
-Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
+Part of [[English Word Origins]].
 
 # Missing sounds by language
 
@@ -19,6 +20,16 @@ Eight major languages compared with English, both ways. “Lacks” means the la
 | **Spanish** | v, θ, z, ʃ, ʒ, dʒ, h, ŋ, English r | rolled r, tapped r, ñ (ɲ), raspy ch (x), soft gh (ɣ), two-lip v (β), Spanish y (ʝ) | Most of Spain does use the th in “thin”. Latin America does not. |
 
 ## What the names mean
+
+The English sounds:
+
+- **θ, ð:** “thin”, “this”
+- **ʃ, ʒ:** “she”, “vision”
+- **tʃ, dʒ:** “chin”, “jam”
+- **ŋ:** the ng in “sing”
+- **ɡ:** the g in “go”
+
+The others:
 
 - **rolled r:** the trill in Spanish perro
 - **tapped r:** Spanish pero. Americans say it in “water”
@@ -52,4 +63,8 @@ Eight major languages compared with English, both ways. “Lacks” means the la
 - **soft consonants:** most consonants come in plain and soft pairs, the soft ones said with a y-like tongue
 - **tones:** pitch that changes the meaning of a word
 
-From [PHOIBLE](https://phoible.org/). Its sources disagree on some languages, so this follows the majority, corrected from Wikipedia’s page on each language’s sounds. Some “missing” sounds still turn up in borrowed words.
+Some “missing” sounds still turn up in borrowed words.
+
+## Sources
+
+- [PHOIBLE](https://phoible.org/). Its sources disagree on some languages, so this follows the majority, corrected from Wikipedia’s page on each language’s sounds.

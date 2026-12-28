@@ -1,7 +1,8 @@
 ---
 tags: [etymology]
+updated: 2026-12-28
 ---
-Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
+Part of [[English Word Origins]].
 
 # Latin
 
@@ -46,6 +47,8 @@ Came in through the church, then in floods through scholars from the 1500s.
 | result | resultare | *sel-*, “jump” |
 | director | director |  |
 
+Proto-Indo-European is the lost ancestor of most languages from Europe to northern India. Its roots were never written down, only worked out by comparing its descendants. The h₁, h₂ and h₃ stand for three lost throat sounds whose exact pronunciation is unknown.
+
 **More:** provide, production, picture, central, attention, vote, add, decision, legal, simple, popular, internet, success, recent, culture, respect, create, except, via, expect, normal, population, pressure, radio, focus, individual, section, contact, extra, significant, construction, collection, material, plus, product, unit, pro, cancer, civil, direction, impact, operation, protect, senior, commission, competition, direct, congress, notice, effective, theory, camera, cell, economy, mission, status, location, mobile, prior, species, critical, separate, sexual, agent, animal
 
-The words were traced automatically from the sources in [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]], so expect a few mistakes.
+The words were traced automatically from the sources in [[English Word Origins]], so expect a few mistakes.

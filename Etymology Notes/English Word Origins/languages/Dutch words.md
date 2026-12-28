@@ -1,7 +1,8 @@
 ---
 tags: [etymology]
+updated: 2026-12-28
 ---
-Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
+Part of [[English Word Origins]].
 
 # Dutch and Low German
 
@@ -46,6 +47,8 @@ Traders, sailors and brewers across the North Sea.
 | plug | plugge |  |
 | tattoo | taptoe |  |
 
+Proto-Indo-European is the lost ancestor of most languages from Europe to northern India. Its roots were never written down, only worked out by comparing its descendants.
+
 **More:** drill, cookie, slim, sketch, dope, wagon, reef, yacht
 
-The words were traced automatically from the sources in [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]], so expect a few mistakes.
+The words were traced automatically from the sources in [[English Word Origins]], so expect a few mistakes.

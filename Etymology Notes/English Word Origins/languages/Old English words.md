@@ -1,7 +1,8 @@
 ---
 tags: [etymology]
+updated: 2026-12-28
 ---
-Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
+Part of [[English Word Origins]].
 
 # Old English
 
@@ -14,7 +15,7 @@ What the Angles and Saxons spoke. It supplies the small words and the words for 
 | All 17,350 traced words | 26% |
 | 1973 dictionary survey of about 75,000 words | 20% |
 
-**Clues:** [[Etymology Notes/English Word Origins/Word clues|Word clues]]: kn-, wr-, wh-, gh, sh-.
+**Clues:** [[Word clues]]: kn-, wr-, wh-, gh, sh-.
 
 ## Common words
 
@@ -46,6 +47,8 @@ What the Angles and Saxons spoke. It supplies the small words and the words for 
 | more | mara |  |
 | were | wǣron |  |
 
+Proto-Indo-European is the lost ancestor of most languages from Europe to northern India. Its roots were never written down, only worked out by comparing its descendants. The h₁, h₂ and h₃ stand for three lost throat sounds whose exact pronunciation is unknown.
+
 **More:** who, there, her, which, time, been, would, she, new, how, some, also, now, other, its, our, than, good, only, after, first, know, see, two, make, over, think, any, then, could, back, these, well, said, way, most, much, where, even, should, may, here, need, right, work, year, being, day, too, going, before, off, why, still, many, never, those, life, say, world, down, great, through, last, while
 
-The words were traced automatically from the sources in [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]], so expect a few mistakes.
+The words were traced automatically from the sources in [[English Word Origins]], so expect a few mistakes.

@@ -1,7 +1,8 @@
 ---
 tags: [etymology]
+updated: 2026-12-28
 ---
-Part of [[Etymology Notes/English Word Origins/English Word Origins|English Word Origins]].
+Part of [[English Word Origins]].
 
 # Sentence order by language
 
@@ -43,4 +44,6 @@ Dutch, German
 
 Greek, Armenian, Hungarian, Cherokee
 
-From [WALS](https://wals.info/chapter/81). Javanese was not in it, so its order is from general knowledge.
+## Sources
+
+- [WALS](https://wals.info/chapter/81), the World Atlas of Language Structures. Javanese was not in it, so its order is from general knowledge.
