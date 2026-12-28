@@ -5,7 +5,7 @@ summary: Starting point for the vault, with a map of every folder.
 ---
 # Home
 
-My reference vault. Start here, open a topic's starting notes, then follow its links. Rules for AI tools are in [[AGENTS]].
+My reference vault. Start here, open a topic's starting notes, then follow its links. Rules for AI tools are in [[AGENTS]], and what makes a good note is in [[Good Note Criteria]].
 
 | Folder | What is in it | Start at |
 |---|---|---|
