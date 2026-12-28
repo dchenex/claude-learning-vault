@@ -13,6 +13,6 @@ written_by: ai
 - **Concision:** nothing can be cut without losing meaning.
 - **Split:** one topic per note, divided where the content divides, not by count or length.
 
-Skip whatever doesn't fit the note: a list of acronyms needs no worked example.
+Use only the criteria that suit the note. A list of acronyms, for example, doesn't need to say why.
 
 Have a new agent judge a note by these criteria, not the one that wrote it.
