@@ -35,29 +35,6 @@ Accuracy, findability, concision and split apply to every note. The other two de
 | Record or summary, like [[Kyria - Layers]] or [[Craft of Writing Effectively]] | Clarity applies. Reasons only where they help; no self-test needed |
 | Index, like [[Statistics - Overview]] | Say enough about each note to choose the right one |
 
-## Explaining a formula
-
-1. Say in words what it tells you.
-2. Give the formula.
-3. Define every symbol, with units, and say where any fixed number comes from.
-4. Say why it has that shape: what makes the result grow or shrink?
-5. Work an example.
-
-*Weak:* "Gravity is $g = M/R^2$."
-
-*Better*, shortened from [[Astronomy - Planets]]: "Gravity grows with mass, but on a wider planet you stand farther from the center. With mass $M$ and radius $R$ as multiples of Earth's, $g = M/R^2$. Mars has 0.107 Earth masses and 0.53 of Earth's radius, so $g = 0.107/0.53^2 = 0.38$ of Earth's gravity."
-
-## Writing a worked example
-
-- Use real numbers, from my own data or another note where possible.
-- Show enough steps to redo it on a calculator.
-- End with what the answer means, not just the number.
-- If there is a common wrong answer, show why it fails.
-
-## Writing a self-test
-
-Ask about a case the note has not worked out, so it takes the idea and not just memory. Give the answer with its working, below the question or in a folded callout.
-
 ## Scoring a note
 
 1. Decide its type, so it isn't marked down for something it doesn't need.
