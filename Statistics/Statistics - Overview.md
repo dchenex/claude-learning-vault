@@ -18,6 +18,7 @@ The statistics behind my [[Computation]], [[Philosophy]], [[Engineering]] and [[
 | How do I fit a line, and can I trust the fit? | [[Statistics - Linear Regression]], including overfitting |
 | How uncertain is a result I calculated? | [[Statistics - Error Propagation]] |
 | Is the top scorer good, or lucky? | [[Statistics - Empirical Bayes]] |
-| Which options are worth considering, and which causes matter most? | [[Statistics - Pareto Front and 80-20 Rule]] |
+| Which options are worth considering? | [[Statistics - Pareto Front]] |
+| Which few causes matter most? | [[Statistics - 80-20 Rule]] |
 
 New to this? Start with Expected Value, then Bayes' Theorem. Entropy and Softmax build on the first, Monty Hall and Empirical Bayes on the second. The rest can be read in any order.
