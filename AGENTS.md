@@ -1,6 +1,6 @@
 # Rules for AI tools in this vault
 
-This is Daniel's personal reference vault: plain Markdown notes, read in Obsidian. Read `Home.md` first, then only the notes that matter. It lists where to start in each folder.
+This is Daniel's personal reference vault: plain Markdown notes, read in Obsidian. Read `Home.md` first, which lists where to start in each folder, then only the notes that matter.
 
 ## Reading
 
