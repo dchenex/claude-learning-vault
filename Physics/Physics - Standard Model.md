@@ -44,11 +44,11 @@ $$SU(3)_C \times SU(2)_L \times U(1)_Y$$
 
 **This lists the changes you can make to the fields without any visible difference.** The forces follow from it.
 
-| Part | What it changes | Force |
-|---|---|---|
-| $SU(3)_C$ | Mixes the three colors (C), the strong force's version of charge | Strong |
-| $SU(2)_L$ | Mixes pairs, such as up and down. Only for left-handed particles (L). | Weak and electromagnetic, together with $U(1)_Y$ |
-| $U(1)_Y$ | Turns the phase, by an amount set by hypercharge (Y), a relative of electric charge | Same two, together with $SU(2)_L$ |
+| Part      | What it changes                                                                     | Force                                            |     |
+| --------- | ----------------------------------------------------------------------------------- | ------------------------------------------------ | --- |
+| $SU(3)_C$ | Mixes the three colors (C), the strong force's version of charge                    | Strong                                           |     |
+| $SU(2)_L$ | Mixes pairs, such as up and down. Only for left-handed particles (L).               | Weak and electromagnetic, together with $U(1)_Y$ |     |
+| $U(1)_Y$  | Turns the phase, by an amount set by hypercharge (Y), a relative of electric charge | Same two, together with $SU(2)_L$                |     |
 
 [[Physics - Gauge Symmetry]] explains how each part leads to a force, and how the Higgs field gives mass.
 
