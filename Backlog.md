@@ -8,4 +8,6 @@ written_by: ai
 
 Notes and topics to add to the vault later.
 
-- [ ] 
+## Astronomy
+
+- [ ] Famous telescopes
