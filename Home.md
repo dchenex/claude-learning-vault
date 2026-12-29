@@ -1,6 +1,6 @@
 ---
 tags: [index]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: Starting point for the vault, with a map of every folder.
 ---
 # Home
@@ -21,9 +21,10 @@ My reference vault. Start here, open a topic's starting notes, then follow its l
 | Chemistry | Explains my Chemistry card | [[Chemistry - Periodic Table and Bonds\|Periodic Table and Bonds]], [[Chemistry - pH Scale\|pH Scale]], [[Chemistry - Nuclide Chart and Decay\|Nuclide Chart and Decay]], [[Chemistry - Fusion and Fission\|Fusion and Fission]] |
 | Computation | Explains my Computation card | [[Computation - Logic Gates\|Logic Gates]], [[Computation - Big O and Computing Limits\|Big O and Computing Limits]], [[Computation - Encryption\|Encryption]], [[Computation - QR Codes\|QR Codes]], [[Computation - Equations\|Equations]], [[Computation - Timeline\|Timeline]] |
 | Engineering | Explains my Engineering card | [[Engineering - Structures\|Structures]], [[Engineering - Materials\|Materials]], [[Engineering - Physics Equations\|Physics Equations]], [[Engineering - Thermodynamics\|Thermodynamics]], [[Engineering - Units and Reference Values\|Units and Reference Values]] |
+| Math | Explains the math on my Physics and Math card | [[Math - Unit Circle and Euler's Identity\|Unit Circle and Euler's Identity]] |
 | Music | Explains my Music card | [[Music - Circle of Fifths\|Circle of Fifths]], [[Music - Frequencies, Intervals and Harmonics\|Frequencies, Intervals and Harmonics]], [[Music - Chords\|Chords]], [[Music - Guitar Modes\|Guitar Modes]], [[Music - Rhythm\|Rhythm]], [[Music - Voice Ranges\|Voice Ranges]], [[Music - Sound and Hearing\|Sound and Hearing]] |
 | Philosophy | Explains my Philosophy card | [[Philosophy - Schools of Thought\|Schools of Thought]], [[Philosophy - Razors\|Razors]], [[Philosophy - Thought Experiments\|Thought Experiments]], [[Philosophy - Fermi Paradox and Drake Equation\|Fermi Paradox and Drake Equation]] |
-| Physics and Math | Explains my Physics and Math card | [[Physics and Math - Constants\|Constants]], [[Physics and Math - Standard Model\|Standard Model]], [[Physics and Math - Maxwell's Equations\|Maxwell's Equations]], [[Physics and Math - Relativity\|Relativity]], [[Physics and Math - Unit Circle and Euler's Identity\|Unit Circle and Euler's Identity]] |
+| Physics | Explains the physics on my Physics and Math card | [[Physics - Constants\|Constants]], [[Physics - Standard Model\|Standard Model]], [[Physics - Maxwell's Equations\|Maxwell's Equations]], [[Physics - Relativity\|Relativity]] |
 | Statistics | Statistics ideas with equations and worked examples | [[Statistics - Overview]] |
 
 ## General notes

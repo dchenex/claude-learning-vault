@@ -1,10 +1,10 @@
 ---
-tags: [reference-card, explained, physics, math]
-updated: 2026-12-28
+tags: [reference-card, explained, physics]
+updated: 2026-12-29
 summary: How mass, energy, speed and gravity change time and space
 written_by: ai
 ---
-# Physics and Math - Relativity
+# Physics - Relativity
 
 Explains part of my [[Physics and Math]] card (card 1, front).
 

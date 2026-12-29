@@ -1,10 +1,10 @@
 ---
-tags: [reference-card, explained, physics, math]
-updated: 2026-12-28
+tags: [reference-card, explained, physics]
+updated: 2026-12-29
 summary: The four laws of electricity and magnetism, and why they predict light
 written_by: ai
 ---
-# Physics and Math - Maxwell's Equations
+# Physics - Maxwell's Equations
 
 Explains part of my [[Physics and Math]] card (card 1, front).
 
@@ -28,7 +28,7 @@ Explains part of my [[Physics and Math]] card (card 1, front).
 | $\partial/\partial t$ | Rate of change with time |
 | $\rho$ | Charge per volume |
 | $\mathbf{J}$ | Current density, $I/A$: current $I$ per cross-section area $A$ |
-| $\varepsilon_0,\ \mu_0$ | [[Physics and Math - Constants#Universal\|Constants]] that set the strength of the fields |
+| $\varepsilon_0,\ \mu_0$ | [[Physics - Constants#Universal\|Constants]] that set the strength of the fields |
 
 **Faraday's minus sign:** the current that a swirling electric field drives makes its own magnetic field, which fights the change. If it helped, you would get energy for nothing.
 

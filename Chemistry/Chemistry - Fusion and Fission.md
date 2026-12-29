@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, chemistry, nuclear]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: Why both joining light nuclei and splitting heavy ones release energy, and what a fusion plasma needs to keep itself hot
 written_by: ai
 ---
@@ -12,11 +12,11 @@ Explains part of my [[Chemistry]] card (card 2, front). See also [[Chemistry - N
 
 Fusion joins light nuclei and fission splits heavy ones. Both release energy because the new nuclei are more tightly bound: they move toward the peak of the curve.
 
-**The curve** shows the energy needed to pull a nucleus apart into its protons and neutrons (nucleons), divided by how many it has. Higher means more tightly bound. The unit is MeV, a million [[Physics and Math - Constants#Atomic|electron volts]].
+**The curve** shows the energy needed to pull a nucleus apart into its protons and neutrons (nucleons), divided by how many it has. Higher means more tightly bound. The unit is MeV, a million [[Physics - Constants#Atomic|electron volts]].
 
 **Why it rises, then falls.** In small nuclei, each added nucleon gives the others more neighbors to stick to. In big ones, the protons' repulsion builds up and loosens the whole.
 
-**Where the energy comes from.** A bound nucleus weighs less than its separate parts. The missing mass $\Delta m$ left as energy ($c$ is the speed of light; see [[Physics and Math - Relativity#Energy and momentum]]):
+**Where the energy comes from.** A bound nucleus weighs less than its separate parts. The missing mass $\Delta m$ left as energy ($c$ is the speed of light; see [[Physics - Relativity#Energy and momentum]]):
 
 $$E = \Delta m\,c^2$$
 

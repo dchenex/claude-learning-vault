@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, chemistry, nuclear]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: What pH measures, how to turn a difference in pH into "how many times more acidic", and all ten substances on the card
 written_by: ai
 ---
@@ -27,7 +27,7 @@ pH tells how acidic a liquid is. Each step down means 10 times more hydrogen ion
 
 **Comparing two liquids.** Raise 10 to the difference in pH. Stomach acid against water: $10^{7 - 1.5} = 10^{5.5} \approx 300{,}000$ times more $\text{H}^+$.
 
-**The formula.** $[\text{H}^+]$ is the concentration in moles per liter (a [[Physics and Math - Constants#Atomic|mole]] is $6\times10^{23}$ particles):
+**The formula.** $[\text{H}^+]$ is the concentration in moles per liter (a [[Physics - Constants#Atomic|mole]] is $6\times10^{23}$ particles):
 
 $$\text{pH} = -\log_{10}[\text{H}^+] \qquad [\text{H}^+] = 10^{-\text{pH}}$$
 

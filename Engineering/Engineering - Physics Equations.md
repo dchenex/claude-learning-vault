@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, engineering, physics]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: What the card's seven physics equations say, what each symbol means, and what each is used for
 written_by: ai
 ---
@@ -23,7 +23,7 @@ $$F(\omega) = \int f(t)\,e^{-i\omega t}\,dt$$
 Finds how much of each pure wave a signal $f(t)$ contains. A peak at 30 Hz in a shaking machine points to the part that turns 30 times a second.
 
 - $\omega$ is the frequency being tested, in radians per second ($2\pi$ times Hz).
-- $e^{-i\omega t}$ is a wave of that frequency, with $i = \sqrt{-1}$. See [[Physics and Math - Unit Circle and Euler's Identity]].
+- $e^{-i\omega t}$ is a wave of that frequency, with $i = \sqrt{-1}$. See [[Math - Unit Circle and Euler's Identity]].
 - $F(\omega)$ is a complex number. Its size is the strength of that frequency, its angle the timing.
 
 **Why it works:** multiply the signal by the test wave and add up over all time. The products build up if the signal contains that frequency, and cancel if not.
@@ -48,7 +48,7 @@ $\Delta v$ is the speed gained, $v_e$ the exhaust speed, $m_0$ the mass with fue
 
 $$\Delta x\,\Delta p \ge \frac{\hbar}{2}$$
 
-The more sharply a particle's position is defined, the less sharply its momentum can be. $\Delta x$ and $\Delta p$ are the spreads in each. $\hbar = 1.055\times10^{-34}$ J s: see [[Physics and Math - Constants#Planck]].
+The more sharply a particle's position is defined, the less sharply its momentum can be. $\Delta x$ and $\Delta p$ are the spreads in each. $\hbar = 1.055\times10^{-34}$ J s: see [[Physics - Constants#Planck]].
 
 **Why:** particles behave as waves, and a shorter wavelength means more momentum. A wave squeezed into a small space is a mix of many wavelengths, so of many momentums.
 

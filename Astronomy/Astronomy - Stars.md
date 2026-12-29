@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, astronomy, physics]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: Reading the H-R diagram, how stars live and die, and the equations for their size, color and end state
 written_by: ai
 ---
@@ -41,7 +41,7 @@ Explains part of my [[Astronomy]] card (card 3, front).
 
 ## Star equations
 
-$G$, $c$, $\hbar$, $k$ and $\sigma$ are in [[Physics and Math - Constants]].
+$G$, $c$, $\hbar$, $k$ and $\sigma$ are in [[Physics - Constants]].
 
 **Stefan–Boltzmann, star brightness.** Power $L$ is surface area ($4\pi R^2$ for radius $R$) times power per square meter ($\sigma T^4$ for surface temperature $T$):
 

@@ -1,10 +1,10 @@
 ---
-tags: [reference-card, explained, physics, math]
-updated: 2026-12-28
+tags: [reference-card, explained, physics]
+updated: 2026-12-29
 summary: What each physical constant on the card means, with values, units and a use for each
 written_by: ai
 ---
-# Physics and Math - Constants
+# Physics - Constants
 
 Explains part of my [[Physics and Math]] card (card 1, front).
 
@@ -39,7 +39,7 @@ Explains part of my [[Physics and Math]] card (card 1, front).
 | $Z_0$ | 377 Ω | Impedance, $\mu_0 c$: the "resistance" empty space offers a radio wave |
 | $\alpha$ | $7.30\times10^{-3}$, or 1/137 | Fine structure, $e^2/(4\pi\varepsilon_0\hbar c)$: how strongly charged particles and light affect each other. The units cancel. |
 
-$c = 1/\sqrt{\mu_0\varepsilon_0}$, because light is an [[Physics and Math - Maxwell's Equations|electromagnetic wave]].
+$c = 1/\sqrt{\mu_0\varepsilon_0}$, because light is an [[Physics - Maxwell's Equations|electromagnetic wave]].
 
 ## Atomic
 

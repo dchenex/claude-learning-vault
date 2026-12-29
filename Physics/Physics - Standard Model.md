@@ -1,16 +1,16 @@
 ---
-tags: [reference-card, explained, physics, math]
-updated: 2026-12-28
+tags: [reference-card, explained, physics]
+updated: 2026-12-29
 summary: The particles that make up matter and carry forces, their masses, and the symmetry behind them
 written_by: ai
 ---
-# Physics and Math - Standard Model
+# Physics - Standard Model
 
 Explains part of my [[Physics and Math]] card (card 1, front).
 
 ## Standard Model masses (GeV)
 
-**Boxes on the card are matter. Circles are bosons: four carry forces, and the fifth, the Higgs, is tied to mass.** One GeV is about the mass of a proton (see [[Physics and Math - Constants#Atomic]]).
+**Boxes on the card are matter. Circles are bosons: four carry forces, and the fifth, the Higgs, is tied to mass.** One GeV is about the mass of a proton (see [[Physics - Constants#Atomic]]).
 
 ### Matter
 

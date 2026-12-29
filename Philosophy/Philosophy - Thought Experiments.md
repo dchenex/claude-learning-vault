@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, philosophy]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: The card's twelve thought experiments, with the short answer to each and the reasoning behind it
 written_by: ai
 ---
@@ -39,7 +39,7 @@ Whatever they do, betraying is better for you: 0 instead of 1, or 5 instead of 1
 
 **Hilbert's hotel.** *Room for one more?* **Yes, even when full.** With infinitely many rooms, move the guest in room 1 to room 2, room 2 to 3, and so on. There is no last room, so everyone fits and room 1 is free.
 
-**Twins.** *Which one is older?* **The one who stayed home.** The other flies off and returns. At 80% of light speed, 10 years at home is $10\sqrt{1 - 0.8^2} = 6$ years on the ship. In steady motion each sees the other's clock run slow, so neither view is special. But the traveler turns around, which switches them to a new steady motion halfway, while the one at home keeps a single view throughout. So it isn't a tie. See [[Physics and Math - Relativity]].
+**Twins.** *Which one is older?* **The one who stayed home.** The other flies off and returns. At 80% of light speed, 10 years at home is $10\sqrt{1 - 0.8^2} = 6$ years on the ship. In steady motion each sees the other's clock run slow, so neither view is special. But the traveler turns around, which switches them to a new steady motion halfway, while the one at home keeps a single view throughout. So it isn't a tie. See [[Physics - Relativity]].
 
 **Olbers.** *Why is night dark?* **The universe has a finite age.** If it were endless and ageless, every line of sight would end on a star, so the whole sky would glow. As it is, most starlight hasn't had time to reach us. The expansion of space also stretches light from far away, which dims it.
 
