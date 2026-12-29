@@ -1,7 +1,7 @@
 ---
 tags: [reference-card, explained, physics]
 updated: 2026-12-29
-summary: The particles that make up matter and carry forces, their masses, and the symmetry behind them
+summary: The particles that make up matter and carry forces, their masses, the symmetry behind them, what follows from it, and what it leaves open
 written_by: ai
 ---
 # Physics - Standard Model
@@ -44,18 +44,50 @@ $$SU(3)_C \times SU(2)_L \times U(1)_Y$$
 
 **This lists the changes you can make to the fields without any visible difference.** The forces follow from it.
 
-*Example:* an electron's wave has a phase, like the position of a clock hand. You may turn it by a different amount at each place, but only if another field makes up the difference. That field is electromagnetism.
-
 | Part | What it changes | Force |
 |---|---|---|
 | $SU(3)_C$ | Mixes the three colors (C), the strong force's version of charge | Strong |
-| $SU(2)_L$ | Mixes pairs, such as up and down. Only for left-handed particles (L): roughly, those that spin against their direction of motion. | Weak and electromagnetic, together with $U(1)_Y$ |
+| $SU(2)_L$ | Mixes pairs, such as up and down. Only for left-handed particles (L). | Weak and electromagnetic, together with $U(1)_Y$ |
 | $U(1)_Y$ | Turns the phase, by an amount set by hypercharge (Y), a relative of electric charge | Same two, together with $SU(2)_L$ |
 
-Mixing means replacing each with a blend of them all, and the number is how many are blended. With just one, only its phase can turn. $SU$ and $U$ are math names for these sets of changes.
+[[Physics - Gauge Symmetry]] explains how each part leads to a force, and how the Higgs field gives mass.
 
-Gravity, dark matter and dark energy are not part of the model.
+### Left and right
+
+Point your right thumb along a particle's motion. If your fingers curl the way it spins, it is right-handed. If not, it is left-handed. (That is exact for massless particles, and close for fast ones.)
+
+**The W acts only on left-handed particles** and right-handed antiparticles. The Z acts on both, with different strengths. So the weak force would behave differently in a mirror. The other forces would not, and nobody knows why.
+
+### The whole model in one line
+
+$$\mathcal{L} = -\tfrac14F_{\mu\nu}F^{\mu\nu} + i\bar\psi\gamma^\mu D_\mu\psi + \left(\bar\psi_i\,y_{ij}\,\psi_j\,\phi + \text{h.c.}\right) + |D_\mu\phi|^2 - V(\phi)$$
+
+| Term | What it holds |
+|---|---|
+| $-\frac14F_{\mu\nu}F^{\mu\nu}$ | The energy of the force fields. $F$ is a field's strength, and there is one such term for each part of the symmetry. |
+| $i\bar\psi\gamma^\mu D_\mu\psi$ | Matter, $\psi$, moving and feeling the forces. $D_\mu$ is a rate of change with the force fields built in. |
+| $\bar\psi_i\,y_{ij}\,\psi_j\,\phi$ + h.c. | Matter getting mass from the Higgs field, $\phi$. The numbers $y_{ij}$ set how much, and $i$ and $j$ run over the three rows. h.c. (Hermitian conjugate) is a matching term that keeps the total a real number. |
+| $\lvert D_\mu\phi\rvert^2 - V(\phi)$ | The Higgs field moving and giving W and Z their mass, minus its stored energy, $V$ |
+
+$\mathcal{L}$ is the Lagrangian, the formula the equations of motion follow from. [[Physics - Gauge Symmetry#The math, in four steps]] builds the first two terms for electromagnetism. This is shorthand: written out in full, it fills about a page. It leaves out one term whose measured size is about zero (the last of the 19 numbers below).
+
+### What follows
+
+- **Atoms are exactly neutral.** The math only works if the charges in each row above, with its neutrino, add up to zero, counting quarks once per color: $3(\frac23 - \frac13) + 0 - 1 = 0$. Up- and down-type charges also always differ by 1, the charge the W carries. Together, these make a proton exactly opposite to an electron. The neutrino's charge is 0, which makes the neutron's 0 too.
+- **Atoms need the Higgs field.** The lighter the electron, the larger the atom. With no mass, it would not be held at all.
+- **The electron never decays.** Charge has to be conserved, and nothing lighter has any.
+- **There had to be a Higgs boson.** The field has four parts. Three become part of the W⁺, W⁻ and Z. The fourth is the boson, predicted in 1964 and found in 2012.
+
+### What it leaves open
+
+- **Gravity, dark matter and dark energy** are not part of the model.
+- **19 numbers have to be measured:** the 9 matter masses above, 4 for how the W mixes the rows of quarks, 3 force strengths, 2 for the Higgs, and 1 for how differently the strong force treats matter and antimatter. Nobody knows why that last one is zero, or very close.
+- **Neutrino mass:** the original model gives them none, but they have some.
+- **More matter than antimatter:** the model's difference between the two is far too small to explain it.
+- **The Higgs boson's mass** is $10^{17}$ times below the [[Physics - Constants#Planck|Planck mass]] ($1.2\times10^{19}$ GeV). Quantum effects should pull it up if there is new physics at high energy.
 
 ## Sources
 
 - [Particle summary tables](https://pdg.lbl.gov/2026/tables/contents_tables.html), Particle Data Group, 2026
+- [The Standard Model](https://davidtong.org/pdfs/teaching/standard-model/standardmodel.pdf), David Tong, Cambridge lecture notes
+- [Standard Model](https://en.wikipedia.org/wiki/Standard_Model), Wikipedia (the 19 numbers and open problems)

@@ -1,7 +1,7 @@
 ---
 tags: [reference-card, explained, physics]
 updated: 2026-12-29
-summary: What each physical constant on the card means, with values, units and a use for each
+summary: What each physical constant on the card means, with values, units and a use for each, plus hydrogen's 21 cm line
 written_by: ai
 ---
 # Physics - Constants
@@ -17,6 +17,7 @@ Explains part of my [[Physics and Math]] card (card 1, front).
 | $h$ | $6.63\times10^{-34}$ J s | Planck constant: energy of a light packet per hertz of frequency |
 | $\hbar$ | $1.05\times10^{-34}$ J s | Reduced Planck constant, $h/2\pi$: for frequency in radians per second |
 | $l_P$ | $1.62\times10^{-35}$ m | Planck length, $\sqrt{\hbar G/c^3}$ |
+| $\bar l_P$ | $8.10\times10^{-35}$ m | Reduced Planck length, $\hbar/(\bar m_Pc) = \sqrt{8\pi}\,l_P$. Longer than $l_P$, because it goes with the smaller reduced mass. Not on the card. |
 | $t_P$ | $5.39\times10^{-44}$ s | Planck time, $l_P/c$: how long light takes to cross $l_P$ |
 | $m_P$ | $2.18\times10^{-8}$ kg | Planck mass, $\sqrt{\hbar c/G}$ |
 | $\bar m_P$ | $4.34\times10^{-9}$ kg | Reduced Planck mass, $m_P/\sqrt{8\pi}$: shortens gravity formulas, which are full of $8\pi G$ |
@@ -24,6 +25,8 @@ Explains part of my [[Physics and Math]] card (card 1, front).
 **Light comes in packets (photons)** of energy $E = hf$. Green light has frequency $f = 6\times10^{14}$ Hz, so one packet is $4\times10^{-19}$ J.
 
 **Planck length, time and mass** are the only ones you can build from $\hbar$, $c$ and $G$, apart from a plain number in front. At that length and time, quantum mechanics and gravity both matter, and current theories stop working. Neither is a proven smallest size. The mass, 22 micrograms, is enormous for one particle.
+
+**$h$ now defines the kilogram.** Until 2019 the kilogram was a metal cylinder kept near Paris, and its official copies drifted from it by about 50 micrograms in a century. Now $h$ is fixed at exactly $6.62607015\times10^{-34}$ J s, and the kilogram follows from it: a joule second is a kg m²/s, and the meter and second were already fixed.
 
 ## Universal
 
@@ -52,8 +55,16 @@ $c = 1/\sqrt{\mu_0\varepsilon_0}$, because light is an [[Physics - Maxwell's Equ
 | $e$ | $1.60\times10^{-19}$ C | Charge of a proton. An electron has $-e$. |
 | $N_A$ | $6.02\times10^{23}$ per mole | Avogadro: particles in a mole. That many carbon-12 atoms (mass 12) weigh 12 g. |
 
-**eV as a mass:** $E = mc^2$, so divide by $c^2$: $1.60\times10^{-19}/(3.00\times10^8)^2 = 1.78\times10^{-36}$ kg. Physicists drop the $c^2$, so the card gives masses in GeV (billions of eV).
+**eV as a mass:** $E = mc^2$, so divide by $c^2$: $1.60\times10^{-19}/(3.00\times10^8)^2 = 1.78\times10^{-36}$ kg. Physicists drop the $c^2$, so the card gives masses in GeV (billions of eV). [[Physics - Natural Units]] explains why they can.
+
+## Hydrogen's 21 cm line
+
+**Hydrogen gives a length and a time that are the same everywhere.** Its electron and proton each have spin. When the two flip from pointing the same way to opposite ways, the atom gives off a radio wave 21 cm long, and one cycle lasts 0.7 nanoseconds. The Pioneer plaque uses both as its units, so that aliens could read it.
+
+A single atom takes about 11 million years to flip, but there is so much hydrogen that radio telescopes see it all over the sky. It gave the first maps of the Milky Way's spiral arms.
 
 ## Sources
 
 - [Fundamental physical constants](https://www.physics.nist.gov/cuu/pdf/wall_2022.pdf), NIST (2022 values)
+- [Kilogram: present](https://www.nist.gov/si-redefinition/kilogram-present), NIST
+- [Hydrogen line](https://en.wikipedia.org/wiki/Hydrogen_line) and [Pioneer plaque](https://en.wikipedia.org/wiki/Pioneer_plaque), Wikipedia

@@ -24,7 +24,7 @@ My reference vault. Start here, open a topic's starting notes, then follow its l
 | Math | Explains the math on my Physics and Math card | [[Math - Unit Circle and Euler's Identity\|Unit Circle and Euler's Identity]] |
 | Music | Explains my Music card | [[Music - Circle of Fifths\|Circle of Fifths]], [[Music - Frequencies, Intervals and Harmonics\|Frequencies, Intervals and Harmonics]], [[Music - Chords\|Chords]], [[Music - Guitar Modes\|Guitar Modes]], [[Music - Rhythm\|Rhythm]], [[Music - Voice Ranges\|Voice Ranges]], [[Music - Sound and Hearing\|Sound and Hearing]] |
 | Philosophy | Explains my Philosophy card | [[Philosophy - Schools of Thought\|Schools of Thought]], [[Philosophy - Razors\|Razors]], [[Philosophy - Thought Experiments\|Thought Experiments]], [[Philosophy - Fermi Paradox and Drake Equation\|Fermi Paradox and Drake Equation]] |
-| Physics | Explains the physics on my Physics and Math card | [[Physics - Constants\|Constants]], [[Physics - Standard Model\|Standard Model]], [[Physics - Maxwell's Equations\|Maxwell's Equations]], [[Physics - Relativity\|Relativity]] |
+| Physics | Explains the physics on my Physics and Math card, and goes deeper on gauge symmetry | [[Physics - Constants\|Constants]], [[Physics - Natural Units\|Natural Units]], [[Physics - Standard Model\|Standard Model]], [[Physics - Gauge Symmetry\|Gauge Symmetry]], [[Physics - Maxwell's Equations\|Maxwell's Equations]], [[Physics - Relativity\|Relativity]] |
 | Statistics | Statistics ideas with equations and worked examples | [[Statistics - Overview]] |
 
 ## General notes
