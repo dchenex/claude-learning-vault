@@ -19,7 +19,8 @@ Time runs left to right, and height means nothing. An arrow pointing back in tim
 **Every vertex, a point where lines meet, obeys the same rules:**
 
 - Charge in equals charge out. Above, $-\frac13 = +\frac23 - 1$.
-- One arrow in, one arrow out, so the antineutrino and electron are a single line. Type changes only at a W.
+- Where matter meets, one arrow in and one arrow out, so the antineutrino and electron are a single line. Type changes only at a W.
+- Bosons can also meet with no arrows at all, such as three gluons.
 
 **Turn a vertex around and it is still allowed.** The one that makes an electron and an antineutrino can also turn a neutrino into an electron, which is one way neutrinos are detected.
 

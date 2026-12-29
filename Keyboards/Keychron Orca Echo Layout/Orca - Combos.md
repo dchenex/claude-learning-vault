@@ -11,7 +11,7 @@ Back to [[Orca - Overview]].
 
 ![[orca-combos.png]]
 
-Each orange badge sits between the two keys that make it. `Sel` is H + K, `*…*` is H + J, `⊞V` is F + V, and `^⌫` is Bksp + '.
+Each orange badge sits between the two keys that make it. `()`, `[]` and `{}` skip a key: U + O, J + L and M + `.`. `Sel` is H + K, `*…*` is H + J, `⊞V` is F + V, and `^⌫` is Bksp + '.
 
 ## What to know on the Orca
 

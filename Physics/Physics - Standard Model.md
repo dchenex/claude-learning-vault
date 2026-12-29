@@ -14,7 +14,7 @@ Explains part of my [[Physics and Math]] card (card 1, front).
 
 ![[sm-particles.png|800]]
 
-On the card, boxes are matter, circles are bosons, and neutrinos (ν) are left out. [[Physics - Constants#Atomic|GeV]] is energy used as mass.
+The card draws bosons as circles and leaves out neutrinos (ν). [[Physics - Constants#Atomic|GeV]] is energy used as mass.
 
 ### Matter
 

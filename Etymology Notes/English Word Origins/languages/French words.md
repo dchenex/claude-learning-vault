@@ -26,7 +26,7 @@ Arrived with the Normans after 1066, then kept coming. Law, government, food and
 | because | cause |  |
 | very | verai | *weh₁-*, “true” |
 | use | user |  |
-| part | partir | *per-*, “through; forward” |
+| part | partir | *perh₃-*, “to grant, allot” |
 | state | estat | *steh₂-*, “to stand” |
 | around | ronde |  |
 | during | durant |  |

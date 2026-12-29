@@ -77,7 +77,7 @@ Example: `ciw` changes the word under the cursor.
 
 ## Colemak-DH version
 
-The commands keep their letters, so the keys move with the layout and `h` `j` `k` `l` no longer sit side by side. The layout is described in [[Keyboards - Alpha Layouts]].
+The commands keep their letters, so the keys move with the layout and `h` `j` `k` `l` no longer sit side by side. The layout is described in [[Keyboards - Alpha Layouts]]. This sheet uses an older version, with K and M swapped.
 
 ![[vim-colemak-dh.png]]
 

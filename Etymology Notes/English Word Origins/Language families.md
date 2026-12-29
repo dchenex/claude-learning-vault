@@ -71,7 +71,7 @@ Each language with how many people in the world speak it, as a first or second l
 |  |  | Malayalam | 38 million | Malayalam |
 | **Turkic** (180 million) |  | Turkish | 94 million | Latin |
 |  |  | Uzbek | 36 million\* | Latin |
-|  |  | Azerbaijani | 24 million\* | Latin |
+|  |  | Azerbaijani | 24 million\* | Latin and Arabic |
 | **Austroasiatic** (115 million) |  | Vietnamese | 97 million | Latin |
 |  |  | Khmer | 21 million | Khmer |
 | **Kra-Dai** (80 million) |  | Thai | 71 million | Thai |

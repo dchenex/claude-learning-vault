@@ -12,7 +12,7 @@ Back to [[Keyboards - Overview]].
 | Size | Keys | What it drops |
 |---|---|---|
 | 100% (full size) | 104–108 | Nothing |
-| 1800 | 99–104 | Lock and pause keys, and most of the gaps |
+| 1800 | 99–104 | Most of the gaps, and on some boards the lock and pause keys |
 | 96% or 90% | 99 | Like 1800, with no gaps |
 | 80% (tenkeyless, TKL) | 87–88 | Number pad |
 | 75% | 84 | Like TKL, with fewer navigation keys and no gaps |

@@ -1,6 +1,6 @@
 ---
 tags: [keyboard, kyria, zmk]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: Every key combo on my Kyria layout
 ---
 # Kyria: Combos
@@ -11,7 +11,7 @@ A combo is two or more keys pressed at the same moment. Each one only fires if n
 
 ![[kyria-combos.png]]
 
-Each orange badge sits between the two keys that make it. `Sel` is H + K, `*…*` is H + J, `⊞V` is F + V, and `^⌫` is Bksp + '. The system combos at the bottom of this note aren't shown.
+Each orange badge sits between the two keys that make it. `()`, `[]` and `{}` skip a key: U + O, J + L and M + `.`. `Sel` is H + K, `*…*` is H + J, `⊞V` is F + V, and `^⌫` is Bksp + '. The system combos at the bottom of this note aren't shown.
 
 ## Symbols: a key and the one below it
 

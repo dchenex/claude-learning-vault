@@ -1,6 +1,6 @@
 ---
 tags: [etymology]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: How words got into English, in four branches, with links to each language's word list
 ---
 
@@ -43,7 +43,7 @@ The rest came from [[Words from everywhere else|other languages]], was made in E
 
 ## Reading the word lists
 
-- **Proto-Indo-European** is the lost ancestor of most languages from Europe to northern India. Its roots were never written down, only worked out by comparing its descendants. The h₁, h₂ and h₃ in them stand for three lost throat sounds whose exact pronunciation is unknown.
+- **Proto-Indo-European** is the lost ancestor of most languages from Europe to northern India. Its roots were never written down, only worked out by comparing its descendants. The h₁, h₂ and h₃ in them stand for three lost throat sounds whose exact pronunciation is unknown. A blank root in a word list means my sources gave none, not that there is none.
 - **Base words** leave out words traced through a simpler English word, so *paint* counts and *painting* doesn't. Some longer words, such as *national*, were traced on their own and still count.
 
 ## Notes behind the chart

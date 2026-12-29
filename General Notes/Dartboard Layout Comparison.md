@@ -67,6 +67,7 @@ It has the most points lost per near miss of any layout that meets all of these 
 - The diagonal penalty adds up, for every pair of neighbors $a$ and $b$, $2|3a-b| + 2|3b-a| + |2a-b| + |2b-a|$. That is a triple landing in either single next door, and a double landing in the one single next to it.
 - Checkout scores use the ten most common pro finishes, about half of all legs: 40, 20, 32, 16, 36, 8, 24, 60, 10 and 25.
 - Checkout routes are typical ones, such as 40 → 20 → 10, not logged throws.
+- Finishing chance is simulated: the share of those ten finishes made within three darts, with the best choice of targets. The pro hits triple 20 with 41% of darts aimed at it, the club player with 9%.
 - Shorter checkout travel is counted as easier.
 - Target turn is how much the tilt of the target changes from one finishing shot to the next: 0° if both lie at the same angle, 90° at most.
 
