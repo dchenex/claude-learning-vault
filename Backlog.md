@@ -12,4 +12,4 @@ Notes and topics to add to the vault later.
 
 - [ ] Famous telescopes
 - [ ] Famous astronomers
-- [ ] Objects in our solar system (the Sun, moons, asteroids, comets)
+- [ ] Objects in our solar system (the Sun, planets, moons, asteroids, comets); might replace [[Astronomy - Planets]]
