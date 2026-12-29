@@ -1,7 +1,7 @@
 ---
 tags: [reference-card, explained, physics]
 updated: 2026-12-29
-summary: The particles that make up matter and carry forces, how to read Feynman diagrams, the symmetry behind the forces, and what the model leaves open
+summary: The particles that make up matter and carry forces, the symmetry behind the forces, and what the model leaves open
 written_by: ai
 ---
 # Physics - Standard Model
@@ -32,22 +32,7 @@ The Higgs boson is a ripple in the Higgs field.
 
 ![[sm-beta-decay.png|500]]
 
-### Feynman diagrams
-
-The picture above is one. Time runs left to right, and height means nothing. An arrow pointing back in time marks antimatter, which still moves forward.
-
-![[sm-feynman-lines.png|600]]
-
-**Every vertex obeys the same rules:**
-
-- Charge in equals charge out. Above, $-\frac13 = +\frac23 - 1$.
-- One arrow in, one arrow out, so the antineutrino and electron are a single line. Type changes only at a W.
-
-**Turn a vertex around and it is still allowed.** The one that makes an electron and an antineutrino can also turn a neutrino into an electron, which is one way neutrinos are detected.
-
-**Lines that start and end inside the diagram are virtual:** never seen, and not bound to the particle's usual mass. That is how a neutron, only 0.0013 GeV heavier than a proton, can go through an 80 GeV W.
-
-**A diagram is a term in a sum, not a path.** Each stands for a number. Add up every diagram with the same start and end, square the size of the total, and you get the chance of it happening. In electromagnetism, each extra pair of vertices brings in a factor of [[Physics - Constants#Universal|$\alpha$]], 1/137, so the simplest diagrams give nearly the whole answer.
+[[Physics - Feynman Diagrams]] explains how to read this picture.
 
 ### Gauge symmetry
 
@@ -100,5 +85,4 @@ $\mathcal{L}$ is the Lagrangian, which the equations of motion follow from. [[Ph
 
 - [Particle summary tables](https://pdg.lbl.gov/2026/tables/contents_tables.html), Particle Data Group, 2026
 - [The Standard Model](https://davidtong.org/pdfs/teaching/standard-model/standardmodel.pdf), David Tong, Cambridge lecture notes
-- [Feynman diagrams](https://www.hep.phy.cam.ac.uk/~lester/teaching/partIIIparticles/handouts2023/H3.pdf), Cambridge particle physics handout
 - [Standard Model](https://en.wikipedia.org/wiki/Standard_Model), Wikipedia (the 19 numbers and open problems)
