@@ -28,3 +28,4 @@ Notes and topics to add to the vault later.
 ## Engineering
 
 - [ ] Materials science (crystal structure, packing density, shear planes), expanding on [[Engineering - Materials]]
+- [ ] Electrical engineering (circuit laws, resistors, capacitors and inductors, AC vs DC, transistors, the power grid)
