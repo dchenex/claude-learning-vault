@@ -37,7 +37,7 @@ Notes and topics to add to the vault later.
 - [ ] Map of mathematics (all the branches and how they fit together)
 - [ ] Calculus (limits, derivatives and integrals, through to vector calculus: gradient, divergence, curl)
 - [ ] Modular arithmetic
-- [ ] Zeta function
+- [ ] Dirichlet series (zeta function and the Riemann hypothesis, L-functions)
 - [ ] Series (including Taylor series)
 - [ ] Linear algebra
 - [ ] Group theory
