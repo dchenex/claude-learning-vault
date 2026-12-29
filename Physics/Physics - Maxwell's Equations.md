@@ -44,13 +44,9 @@ $$c = \frac{1}{\sqrt{\mu_0\varepsilon_0}} = 3.00\times10^8\ \text{m/s}$$
 
 ## Test yourself
 
-1. How strong is the magnetic field 5 cm from a wire carrying 10 amperes?
-2. A wireless charger sends power to a phone with no metal contact. Which law makes that possible?
+A wireless charger sends power to a phone with no metal contact. Which law makes that possible?
 
-**Answers**
-
-1. $\frac{1.26\times10^{-6}\times10}{2\pi\times0.05} = 4\times10^{-5}$ T, the same as in the example: 5 times the current, 5 times as far.
-2. Faraday's. A changing current in the charger makes a changing magnetic field, whose swirling electric field drives current in the phone's coil. (Ampère–Maxwell makes the magnetic field.)
+**Answer:** Faraday's. A changing current in the charger makes a changing magnetic field, whose swirling electric field drives current in the phone's coil. (Ampère–Maxwell makes the magnetic field.)
 
 ## Sources
 

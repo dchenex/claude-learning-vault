@@ -10,4 +10,3 @@ This is Daniel's personal reference vault: plain Markdown notes, read in Obsidia
 - Start new notes with these properties: `tags`, `updated` (YYYY-MM-DD), `summary` (one line) and `written_by: ai`. Change `updated` whenever you edit a note.
 - Give notes that rely on facts from outside the vault a `## Sources` list of links, at or near the end.
 - Write equations in notes in LaTeX: `$...$` inline, `$$...$$` on their own line.
-- When Daniel is learning something in depth, not asking a quick question, suggest a harder next step or a self-test.

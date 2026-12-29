@@ -50,12 +50,6 @@ $$G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu}$$
 
 **Clocks run slower nearer a large mass.** GPS satellites are higher up, so their clocks gain 45 microseconds a day on ours, and lose 7 because they move fast. The net 38 must be corrected: light covers 11 km in that time.
 
-## Test yourself
-
-A ship passes you at $0.8c$ while its clock ticks off 3 hours. Its crew says it is 100 m long. What do you measure?
-
-**Answer:** $\gamma = 1/\sqrt{1 - 0.64} = 1.67$, so 5 hours and 60 m.
-
 ## Sources
 
 - [Time dilation](https://openstax.org/books/university-physics-volume-3/pages/5-3-time-dilation), OpenStax University Physics

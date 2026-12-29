@@ -1,6 +1,6 @@
 ---
 tags: [statistics, measurement, engineering]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: How uncertainty in measurements carries into a result calculated from them
 ---
 # Statistics - Error Propagation
@@ -74,13 +74,6 @@ So $N$ could easily be 18 times larger or smaller. For 95% confidence, the facto
 
 - **Using it when errors are linked.** Two lengths from the same bad ruler are wrong together, so their errors don't partly cancel. The formula then needs an extra term.
 - **Using it for large uncertainties.** Take logs as above, or simulate.
-
-## Test yourself
-
-A cylinder's volume is $V = \pi r^2 h$, with 2% uncertainty in $r$ and 3% in $h$. What is the uncertainty in $V$?
-
-> [!success]- Answer
-> The contributions are $2 \times 2\% = 4\%$ and $3\%$, so the total is $\sqrt{4^2 + 3^2} = 5\%$.
 
 ## Sources
 

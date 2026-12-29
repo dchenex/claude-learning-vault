@@ -1,6 +1,6 @@
 ---
 tags: [statistics, probability, decisions]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: The average result of a choice over many repeats, with poker examples
 ---
 # Statistics - Expected Value
@@ -67,12 +67,5 @@ Betraying saves you $5-4q$ years, at least 1 whatever $q$ is. So both betray and
 - **Expecting it to happen.** A die averages 3.5 and never rolls it.
 - **Ignoring the spread.** A good average doesn't help if one bad result takes you out of the game.
 - **Averaging averages.** Weight each group's average by its size.
-
-## Test yourself
-
-The pot is \$30, your opponent bets \$10, and you win 25% of the time. Should you call?
-
-> [!success]- Answer
-> Yes. You need $\frac{10}{30+10+10}=20\%$. The call is worth $0.25(40)-0.75(10)=2.50$ dollars on average.
 
 Part of [[Statistics - Overview]].

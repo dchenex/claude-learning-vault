@@ -73,12 +73,6 @@ $$T = \frac{\hbar c^3}{8\pi GMk}$$
 
 For one Sun of mass it is $6\times10^{-8}$ K, far too faint to have been detected.
 
-## Test yourself
-
-A star has the Sun's surface temperature but gives off 100 times its power. How big is it, and which region of the diagram is it in?
-
-**Answer:** $R = \sqrt{100}/1^2 = 10$ Suns. It is bright for its temperature, so it is a giant.
-
 ## Sources
 
 - [Rigel](https://www.star-facts.com/rigel/): power and temperature
