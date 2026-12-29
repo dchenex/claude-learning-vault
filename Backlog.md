@@ -45,3 +45,8 @@ Notes and topics to add to the vault later.
 - [ ] Euclidean geometry
 - [ ] Game theory
 - [ ] Fourier analysis
+
+## Physics
+
+- [ ] Waves and optics
+- [ ] Quantum mechanics
