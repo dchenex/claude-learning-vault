@@ -16,3 +16,4 @@ Notes and topics to add to the vault later.
   - The Sun, planets, asteroids and comets
   - Major moons of Jupiter and Saturn
   - Dwarf planets: Pluto, Eris, Haumea, Makemake, Ceres
+- [ ] Spaceflight trajectories (Hohmann transfer, bi-elliptic transfer, gravity assist)
