@@ -1,5 +1,5 @@
 ---
-tags: [etymology]
+tags: [etymology, frozen]
 updated: 2026-12-29
 summary: Latin and Greek roots, and spellings that hint at where a word came from
 ---

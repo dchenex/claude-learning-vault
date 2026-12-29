@@ -1,6 +1,6 @@
 ---
-tags: [dune, books, movies]
-updated: 2026-12-28
+tags: [dune, books, movies, frozen]
+updated: 2026-12-29
 summary: How the movie Dune Part Three differs from Dune Messiah, and why Paul's holy war happened
 written_by: ai
 ---

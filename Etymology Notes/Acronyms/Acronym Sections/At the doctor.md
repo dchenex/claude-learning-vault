@@ -1,6 +1,6 @@
 ---
-tags: [etymology, acronyms]
-updated: 2026-12-28
+tags: [etymology, acronyms, frozen]
+updated: 2026-12-29
 summary: Medical acronyms such as CPR, MRI and EKG, and what each stands for
 ---
 # At the doctor

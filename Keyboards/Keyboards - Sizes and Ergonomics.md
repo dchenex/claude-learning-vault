@@ -1,5 +1,5 @@
 ---
-tags: [keyboard, ergonomics]
+tags: [keyboard, ergonomics, frozen]
 updated: 2026-12-29
 summary: Keyboard sizes, ortholinear and split boards, and three common strain problems with fixes
 ---

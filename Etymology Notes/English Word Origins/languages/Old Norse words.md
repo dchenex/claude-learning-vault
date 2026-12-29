@@ -1,5 +1,5 @@
 ---
-tags: [etymology]
+tags: [etymology, frozen]
 updated: 2026-12-29
 summary: English words from the Vikings' Old Norse, how common they are and examples traced back
 ---

@@ -1,6 +1,6 @@
 ---
-tags: [keyboard, orca, kyria, zmk]
-updated: 2026-12-28
+tags: [keyboard, orca, kyria, zmk, frozen]
+updated: 2026-12-29
 summary: What moved, what is new and what is gone between my Kyria and Orca layouts
 ---
 # Orca: Changes from the Kyria

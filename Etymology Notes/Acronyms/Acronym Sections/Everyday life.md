@@ -1,6 +1,6 @@
 ---
-tags: [etymology, acronyms]
-updated: 2026-12-28
+tags: [etymology, acronyms, frozen]
+updated: 2026-12-29
 summary: Everyday acronyms such as RSVP, ZIP code, AM and PM
 ---
 # Everyday life

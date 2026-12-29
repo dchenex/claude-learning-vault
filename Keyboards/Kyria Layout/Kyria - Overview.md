@@ -1,6 +1,6 @@
 ---
-tags: [keyboard, kyria, zmk]
-updated: 2026-12-28
+tags: [keyboard, kyria, zmk, frozen]
+updated: 2026-12-29
 summary: My everyday split keyboard, with its firmware, hardware and the ideas behind the layout
 source: https://github.com/dchenex/zmk-config
 ---

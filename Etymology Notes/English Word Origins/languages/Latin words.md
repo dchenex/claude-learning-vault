@@ -1,6 +1,6 @@
 ---
-tags: [etymology]
-updated: 2026-12-28
+tags: [etymology, frozen]
+updated: 2026-12-29
 summary: English words from Latin, how common they are, spelling clues and examples traced back
 ---
 Part of [[English Word Origins]].

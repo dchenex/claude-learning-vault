@@ -1,5 +1,5 @@
 ---
-tags: [dune, books]
+tags: [dune, books, frozen]
 updated: 2026-12-29
 summary: Plot and themes of Frank Herbert's Dune novels from Dune Messiah to Chapterhouse
 written_by: ai

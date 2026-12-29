@@ -1,6 +1,6 @@
 ---
-tags: [etymology]
-updated: 2026-12-28
+tags: [etymology, frozen]
+updated: 2026-12-29
 summary: Sounds that eight major languages lack compared with English, and the reverse
 ---
 Part of [[English Word Origins]].

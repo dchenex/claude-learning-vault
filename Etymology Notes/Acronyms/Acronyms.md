@@ -1,6 +1,6 @@
 ---
-tags: [etymology, acronyms, index]
-updated: 2026-12-28
+tags: [etymology, acronyms, index, frozen]
+updated: 2026-12-29
 summary: Index of 88 acronyms worth remembering, plus 7 words that only look like acronyms
 ---
 # Acronyms

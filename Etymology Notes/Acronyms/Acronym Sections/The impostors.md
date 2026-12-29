@@ -1,6 +1,6 @@
 ---
-tags: [etymology, acronyms]
-updated: 2026-12-28
+tags: [etymology, acronyms, frozen]
+updated: 2026-12-29
 summary: Words wrongly thought to be acronyms, such as SOS, Wi-Fi and Adidas, and their real origins
 ---
 # The impostors

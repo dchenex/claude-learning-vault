@@ -1,6 +1,6 @@
 ---
-tags: [etymology, acronyms]
-updated: 2026-12-28
+tags: [etymology, acronyms, frozen]
+updated: 2026-12-29
 summary: Acronyms for sensing and signals, such as radar, sonar, lidar and laser
 ---
 # Detection and signals

@@ -1,6 +1,6 @@
 ---
-tags: [keyboard, layout]
-updated: 2026-12-28
+tags: [keyboard, layout, frozen]
+updated: 2026-12-29
 summary: QWERTY's drawbacks, and how Dvorak, Colemak, Colemak-DH and Workman differ
 ---
 # Keyboards: Alpha Layouts

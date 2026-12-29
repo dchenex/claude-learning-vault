@@ -1,5 +1,5 @@
 ---
-tags: [keyboard, kyria, zmk]
+tags: [keyboard, kyria, zmk, frozen]
 updated: 2026-12-29
 summary: Every key combo on my Kyria layout
 ---

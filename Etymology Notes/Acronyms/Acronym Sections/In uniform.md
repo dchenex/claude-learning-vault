@@ -1,6 +1,6 @@
 ---
-tags: [etymology, acronyms]
-updated: 2026-12-28
+tags: [etymology, acronyms, frozen]
+updated: 2026-12-29
 summary: Military acronyms such as NATO, MRE, SITREP and FUBAR
 ---
 # In uniform

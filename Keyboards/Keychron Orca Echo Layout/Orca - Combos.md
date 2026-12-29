@@ -1,5 +1,5 @@
 ---
-tags: [keyboard, orca, zmk]
+tags: [keyboard, orca, zmk, frozen]
 updated: 2026-12-29
 summary: How the two-key combos on my Orca layout differ from the Kyria
 ---

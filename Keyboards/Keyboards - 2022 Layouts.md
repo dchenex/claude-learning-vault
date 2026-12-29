@@ -1,6 +1,6 @@
 ---
-tags: [keyboard, layout, archive]
-updated: 2026-12-28
+tags: [keyboard, layout, archive, frozen]
+updated: 2026-12-29
 summary: Pictures of my old Kyria and Framework keyboard layouts from March 2022
 ---
 # Keyboards: 2022 Layouts

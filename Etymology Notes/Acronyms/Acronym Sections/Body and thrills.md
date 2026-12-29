@@ -1,6 +1,6 @@
 ---
-tags: [etymology, acronyms]
-updated: 2026-12-28
+tags: [etymology, acronyms, frozen]
+updated: 2026-12-29
 summary: Acronyms for bodies and sports, such as ASMR, CRISPR, SCUBA and BASE jumping
 ---
 # Body and thrills

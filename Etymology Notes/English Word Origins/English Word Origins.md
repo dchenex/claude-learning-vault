@@ -1,5 +1,5 @@
 ---
-tags: [etymology]
+tags: [etymology, frozen]
 updated: 2026-12-29
 summary: How words got into English, in four branches, with links to each language's word list
 ---

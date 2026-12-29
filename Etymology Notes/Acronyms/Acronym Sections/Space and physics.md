@@ -1,6 +1,6 @@
 ---
-tags: [etymology, acronyms]
-updated: 2026-12-28
+tags: [etymology, acronyms, frozen]
+updated: 2026-12-29
 summary: Space and physics acronyms such as NASA, CERN, quasar and tokamak
 ---
 # Space and physics

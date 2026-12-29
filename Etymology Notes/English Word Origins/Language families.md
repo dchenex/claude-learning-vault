@@ -1,5 +1,5 @@
 ---
-tags: [etymology]
+tags: [etymology, frozen]
 updated: 2026-12-29
 summary: The world's major languages by family, with number of speakers and script
 ---

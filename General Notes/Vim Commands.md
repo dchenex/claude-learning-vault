@@ -1,5 +1,5 @@
 ---
-tags: [vim, shortcuts]
+tags: [vim, shortcuts, frozen]
 updated: 2026-12-29
 summary: Cheat sheet of Vim commands
 ---

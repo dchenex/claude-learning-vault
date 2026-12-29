@@ -1,6 +1,6 @@
 ---
-tags: [keyboard, switches]
-updated: 2026-12-28
+tags: [keyboard, switches, frozen]
+updated: 2026-12-29
 summary: The three types of keyboard switch and the parts inside one
 ---
 # Keyboards: Switches

@@ -1,6 +1,6 @@
 ---
-tags: [etymology, acronyms]
-updated: 2026-12-28
+tags: [etymology, acronyms, frozen]
+updated: 2026-12-29
 summary: Brand names that are acronyms or blends, such as LEGO, Velcro, WD-40 and 3M
 ---
 # Brands and names

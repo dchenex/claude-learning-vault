@@ -1,6 +1,6 @@
 ---
-tags: [etymology]
-updated: 2026-12-28
+tags: [etymology, frozen]
+updated: 2026-12-29
 summary: The methods etymologists use to find where a word comes from, most relied on first
 ---
 Part of [[English Word Origins]].

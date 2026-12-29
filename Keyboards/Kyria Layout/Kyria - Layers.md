@@ -1,6 +1,6 @@
 ---
-tags: [keyboard, kyria, zmk]
-updated: 2026-12-28
+tags: [keyboard, kyria, zmk, frozen]
+updated: 2026-12-29
 summary: What every key does on each layer of my Kyria layout
 ---
 # Kyria: Layers

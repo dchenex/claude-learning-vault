@@ -1,5 +1,5 @@
 ---
-tags: [etymology]
+tags: [etymology, frozen]
 updated: 2026-12-29
 summary: English words from French, how common they are, spelling clues and examples traced back
 ---

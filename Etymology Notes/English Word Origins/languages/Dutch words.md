@@ -1,5 +1,5 @@
 ---
-tags: [etymology]
+tags: [etymology, frozen]
 updated: 2026-12-29
 summary: English words from Dutch and Low German, how common they are and examples traced back
 ---

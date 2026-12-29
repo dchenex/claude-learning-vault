@@ -1,6 +1,6 @@
 ---
-tags: [keyboard]
-updated: 2026-12-28
+tags: [keyboard, frozen]
+updated: 2026-12-29
 summary: Index of the keyboard notes, with my layouts, inspiration builds and useful sites
 ---
 # Keyboards: Overview

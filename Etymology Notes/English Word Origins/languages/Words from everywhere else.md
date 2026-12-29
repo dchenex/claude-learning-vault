@@ -1,6 +1,6 @@
 ---
-tags: [etymology]
-updated: 2026-12-28
+tags: [etymology, frozen]
+updated: 2026-12-29
 summary: English words from languages that each gave under 1%, such as German, Italian and Japanese
 ---
 Part of [[English Word Origins]].

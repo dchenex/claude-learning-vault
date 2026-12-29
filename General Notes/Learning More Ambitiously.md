@@ -1,6 +1,6 @@
 ---
-tags: [learning, ai]
-updated: 2026-12-28
+tags: [learning, ai, frozen]
+updated: 2026-12-29
 summary: Habits and a reusable prompt for deeper learning sessions with any AI tool.
 written_by: ai
 ---

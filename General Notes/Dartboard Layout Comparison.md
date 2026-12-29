@@ -1,5 +1,5 @@
 ---
-tags: [darts, math, optimization]
+tags: [darts, math, optimization, frozen]
 updated: 2026-12-29
 summary: A new dartboard layout beats the standard one and Matt Parker's on most scores, but barely changes finishing
 ---

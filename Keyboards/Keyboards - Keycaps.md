@@ -1,6 +1,6 @@
 ---
-tags: [keyboard, keycaps]
-updated: 2026-12-28
+tags: [keyboard, keycaps, frozen]
+updated: 2026-12-29
 summary: Keycap profiles with heights, materials and printing methods
 ---
 # Keyboards: Keycaps
