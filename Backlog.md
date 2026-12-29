@@ -34,4 +34,5 @@ Notes and topics to add to the vault later.
 
 ## Math
 
+- [ ] Map of mathematics (all the branches and how they fit together)
 - [ ] Calculus (limits, derivatives and integrals, through to vector calculus: gradient, divergence, curl)
