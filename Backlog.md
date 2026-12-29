@@ -26,4 +26,4 @@ Notes and topics to add to the vault later.
 
 ## Engineering
 
-- [ ] Materials science, expanding on [[Engineering - Materials]]
+- [ ] Materials science (crystal structure, packing density, shear planes), expanding on [[Engineering - Materials]]
