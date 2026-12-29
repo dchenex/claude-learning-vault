@@ -24,6 +24,7 @@ Notes and topics to add to the vault later.
 
 - [ ] States of matter
 - [ ] Spectroscopy
+- [ ] Batteries (all the types that exist, and which are being developed now)
 
 ## Engineering
 
