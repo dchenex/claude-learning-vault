@@ -12,6 +12,6 @@ written_by: ai
 - **Concision:** written for a sharp engineer who's new to this field. It says what it needs to in as few words as it takes.
 - **Split:** one topic per note, divided where the content divides, not by count or length.
 
-Use only the criteria that suit the note. A list of acronyms, for example, doesn't need to say why.
+Use only the criteria that suit the note.
 
 Have a new agent judge a note by these criteria, not the one that wrote it.
