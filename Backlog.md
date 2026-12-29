@@ -12,4 +12,7 @@ Notes and topics to add to the vault later.
 
 - [ ] Famous telescopes
 - [ ] Famous astronomers
-- [ ] Objects in our solar system (the Sun, planets, moons, asteroids, comets); might replace [[Astronomy - Planets]]
+- [ ] Objects in our solar system; might replace [[Astronomy - Planets]]
+  - The Sun, planets, asteroids and comets
+  - Major moons of Jupiter and Saturn
+  - Dwarf planets: Pluto, Eris, Haumea, Makemake, Ceres
