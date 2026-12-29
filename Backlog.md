@@ -11,3 +11,4 @@ Notes and topics to add to the vault later.
 ## Astronomy
 
 - [ ] Famous telescopes
+- [ ] Famous astronomers
