@@ -1,6 +1,6 @@
 ---
 tags: [etymology]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: English words from Dutch and Low German, how common they are and examples traced back
 ---
 Part of [[English Word Origins]].
@@ -34,7 +34,6 @@ Traders, sailors and brewers across the North Sea.
 | mate | maet |  |
 | tip | tip |  |
 | grab | grabben |  |
-| package | pak |  |
 | clock | clocke |  |
 | kit | kitte |  |
 | deck | deck |  |
@@ -43,7 +42,6 @@ Traders, sailors and brewers across the North Sea.
 | strip | strippe |  |
 | poll | polle |  |
 | boom | boom |  |
-| packed | pak |  |
 | cruise | kruisen |  |
 | plug | plugge |  |
 | tattoo (the drum signal) | taptoe |  |

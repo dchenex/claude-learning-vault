@@ -35,7 +35,7 @@ Each step halves the gap left, so it shrinks below any size you name.
 | **You stay quiet** | 1 / 1 | 10 / 0 |
 | **You betray** | 0 / 10 | 5 / 5 |
 
-Whatever they do, betraying is better for you: 0 instead of 1, or 5 instead of 10. Both reason like this and get 5 instead of 1. See [[Statistics - Expected Value]].
+Whatever they do, betraying is better for you: 0 instead of 1, or 5 instead of 10. Both reason like this and get 5 instead of 1.
 
 **Hilbert's hotel.** *Room for one more?* **Yes, even when full.** With infinitely many rooms, move the guest in room 1 to room 2, room 2 to 3, and so on. There is no last room, so everyone fits and room 1 is free.
 

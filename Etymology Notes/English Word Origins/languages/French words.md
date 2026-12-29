@@ -1,6 +1,6 @@
 ---
 tags: [etymology]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: English words from French, how common they are, spelling clues and examples traced back
 ---
 Part of [[English Word Origins]].
@@ -26,7 +26,6 @@ Arrived with the Normans after 1066, then kept coming. Law, government, food and
 | because | cause |  |
 | very | verai | *weh₁-*, “true” |
 | use | user |  |
-| used | user |  |
 | part | partir | *per-*, “through; forward” |
 | state | estat | *steh₂-*, “to stand” |
 | around | ronde |  |
@@ -48,4 +47,4 @@ Arrived with the Normans after 1066, then kept coming. Law, government, food and
 | support | supporter |  |
 | music | musique |  |
 
-**More:** power, states, national, try, order, service, country, general, war, car, face, president, story, important, able, information, post, court, level, control, hours, office, pay, problem, research, university, matter, remember, air, nice, class, close, past, cause, due, move, wait, community, future, million, police, stay, age, reason, report, check, development, form, act, art, easy, market, plan, quite, final, front, list, college, current, experience, program, type, chance, process, across
+**More:** power, national, try, order, service, country, general, war, car, face, president, story, important, able, information, post, court, level, control, hours, office, pay, problem, research, university, matter, remember, air, nice, class, close, past, cause, due, move, wait, community, future, million, police, stay, age, reason, report, check, development, form, act, art, easy, market, plan, quite, final, front, list, college, current, experience, program, type, chance, process, across

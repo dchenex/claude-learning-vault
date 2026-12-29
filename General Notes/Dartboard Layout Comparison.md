@@ -1,11 +1,11 @@
 ---
 tags: [darts, math, optimization]
-updated: 2026-12-28
-summary: Compares the standard dartboard with Matt Parker's redesign and a new layout found by exact search
+updated: 2026-12-29
+summary: A new dartboard layout beats the standard one and Matt Parker's on most scores, but barely changes finishing
 ---
 # Dartboard Layout Comparison
 
-Can a dartboard's number order be improved? This compares the standard board, Matt Parker's redesign (the "Parker board") and a new layout found by exact search. It started from Matt Parker's Stand-up Maths video.
+**A dartboard's number order can be improved, but it barely changes the chance of finishing.** A new layout is best or tied for best on 7 of 9 scores. This note compares the standard board, Matt Parker's redesign (the "Parker board") and that new layout, found by exact search. It started from Matt Parker's Stand-up Maths video.
 
 Interactive version: [Dartboard penalty explorer](https://claude.ai/artifact/5gYrdVEf94y6vUgE2kZdzz) (private to my Claude account)
 
@@ -64,6 +64,7 @@ It has the most points lost per near miss of any layout that meets all of these 
 - Near misses are weighted by where pros aim (a [[Statistics - Expected Value|weighted average]]): triple 20 68.3%, triple 19 16.1%, all doubles 9.7%, triple 18 4.5%, triple 17 1.4%.
 - The doubles share includes the bullseye and is split evenly across the 20 doubles, because the source gives only one total.
 - Diagonal misses count half as much as sideways ones.
+- The diagonal penalty adds up, for every pair of neighbors $a$ and $b$, $2|3a-b| + 2|3b-a| + |2a-b| + |2b-a|$. That is a triple landing in either single next door, and a double landing in the one single next to it.
 - Checkout scores use the ten most common pro finishes, about half of all legs: 40, 20, 32, 16, 36, 8, 24, 60, 10 and 25.
 - Checkout routes are typical ones, such as 40 → 20 → 10, not logged throws.
 - Shorter checkout travel is counted as easier.

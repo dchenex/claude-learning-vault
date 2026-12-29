@@ -1,6 +1,6 @@
 ---
 tags: [dune, books]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: Plot and themes of Frank Herbert's Dune novels from Dune Messiah to Chapterhouse
 written_by: ai
 ---
@@ -51,17 +51,17 @@ written_by: ai
 ## Heretics of Dune
 - 1,500 years later, Sheeana can command the worms.
 - The Honored Matres, a violent order of women, return from the Scattering, the mass exodus after Leto's death.
-- Miles Teg gains superhuman speed and dies on Rakis (Arrakis), which is destroyed.
+- Miles Teg, the Bene Gesserit's retired military commander, gains superhuman speed and dies on Rakis (Arrakis), which is destroyed.
 - The Bene Gesserit escape with Sheeana and one worm.
 
 ### Themes
 - **Change or die:** Rigid rules could finish the Bene Gesserit. It's the heretics who save them.
 - **Religion as a tool:** Sheeana's gift is inherited, not holy, but priests and Sisterhood both use it.
-- **Love makes us human:** The Sisterhood suppresses love. Odrade comes to see that as the real danger.
+- **Love makes us human:** The Sisterhood suppresses love. Darwi Odrade, a senior Bene Gesserit and Teg's daughter, comes to see that as the real danger.
 
 ## Chapterhouse: Dune
 - The Bene Gesserit hide and turn their home planet to desert to keep the spice going.
-- Odrade dies in a gamble against the Honored Matres. Murbella ends up leading both groups.
+- Odrade, now the Bene Gesserit's leader, dies in a gamble against the Honored Matres. Murbella, an Honored Matre whom the Bene Gesserit captured and trained, ends up leading both groups.
 - Duncan and Sheeana flee on an untraceable ship, with Teg's ghola and some worms aboard. It ends on a cliffhanger.
 
 ### Themes

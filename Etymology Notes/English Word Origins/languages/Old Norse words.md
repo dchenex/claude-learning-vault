@@ -1,6 +1,6 @@
 ---
 tags: [etymology]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: English words from the Vikings' Old Norse, how common they are and examples traced back
 ---
 Part of [[English Word Origins]].
@@ -31,7 +31,6 @@ Brought by Viking settlers from the 800s on. It gave English everyday words, eve
 | same | samr | *sem-*, “one; together” |
 | both | báðir |  |
 | until | til |  |
-| called | kalla |  |
 | call | kalla |  |
 | though | þó |  |
 | law | lǫg |  |
@@ -41,11 +40,10 @@ Brought by Viking settlers from the 800s on. It gave English everyday words, eve
 | low | lágr |  |
 | club | klubba |  |
 | likely | líkligr |  |
-| happen | happ |  |
 | trust | traust |  |
 | seem | sœma |  |
 | crazy | krasa |  |
 | die | deyja |  |
 | ball | bǫllr |  |
 
-**More:** husband, kid, link, calling, gun, sister, awesome, band, skin, score, seat, window, bag, cast, till, gift, birth, fellow, raise, links, sky, loan, mistake, angry, leg, weak, smile, wing, bond, guest, tight, cake, lift, rid, gap, awful, egg, gear, loose, anger, odd, skill, ugly, knife, root, tho, creek, drag, bulk, ski, booth, skull, scare, sheer, steak, skirt, spike, scrap, thrust, bait, slaughter, rotten, crawl, thrive, rift
+**More:** husband, kid, link, gun, sister, awesome, band, skin, score, seat, window, bag, cast, till, gift, birth, fellow, raise, sky, loan, mistake, angry, leg, weak, smile, wing, bond, guest, tight, cake, lift, rid, gap, awful, egg, gear, loose, odd, skill, ugly, knife, root, tho, creek, drag, bulk, ski, booth, skull, scare, sheer, steak, skirt, spike, scrap, thrust, bait, slaughter, rotten, crawl, thrive, rift

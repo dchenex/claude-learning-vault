@@ -1,6 +1,6 @@
 ---
 tags: [vim, shortcuts]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: Cheat sheet of Vim commands
 ---
 # Vim Commands
@@ -36,6 +36,8 @@ summary: Cheat sheet of Vim commands
 | ~ | Switch case |
 | ctrl + a / ctrl + x | Increase / decrease number |
 | "+p | Paste from clipboard (ctrl + shift + v does it in many terminals) |
+
+`c`, `d`, `y`, `gu` and `gU` wait for a [movement](#Movement) or a [selection](#Selecting): `dw` deletes to the next word, `d$` to the end of the line, `yG` copies to the end of the file.
 
 ## Movement
 

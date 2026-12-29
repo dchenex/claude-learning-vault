@@ -51,17 +51,6 @@ Odds compare what you win with what you pay, here \$15 to \$5, or 3 to 1.
 
 A triple 17 miss costs 85% as much but adds under 2% as much, because pros rarely aim there.
 
-## Worked example: prisoner's dilemma
-
-In the [[Philosophy - Thought Experiments|prisoner's dilemma]], staying quiet costs you 1 year if the other person does too and 10 if they betray you. Betraying costs 0 or 5. Let $q$ be the chance that they stay quiet.
-
-| You | Your expected years |
-|---|---|
-| Stay quiet | $1q+10(1-q)=10-9q$ |
-| Betray | $0q+5(1-q)=5-5q$ |
-
-Betraying saves you $5-4q$ years, at least 1 whatever $q$ is. So both betray and get 5 years instead of 1.
-
 ## Common mistakes
 
 - **Expecting it to happen.** A die averages 3.5 and never rolls it.
