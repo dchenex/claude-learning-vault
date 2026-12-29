@@ -31,3 +31,7 @@ Notes and topics to add to the vault later.
 - [ ] Materials science (crystal structure, packing density, shear planes), expanding on [[Engineering - Materials]]
 - [ ] Electrical engineering (circuit laws, resistors, capacitors and inductors, AC vs DC, transistors, the power grid)
 - [ ] Energy storage (pumped hydro, flywheels, compressed air, thermal, hydrogen, supercapacitors, batteries)
+
+## Math
+
+- [ ] Calculus (limits, derivatives and integrals, through to vector calculus: gradient, divergence, curl)
