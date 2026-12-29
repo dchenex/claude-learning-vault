@@ -18,3 +18,4 @@ Notes and topics to add to the vault later.
   - Dwarf planets: Pluto, Eris, Haumea, Makemake, Ceres
 - [ ] Spaceflight trajectories (Hohmann transfer, bi-elliptic transfer, gravity assist)
 - [ ] Celestial reference points (Lagrange points, the ecliptic and its poles, equinoxes, solstices, orbital nodes)
+- [ ] Moon phases and seasons (equinoxes, solstices)
