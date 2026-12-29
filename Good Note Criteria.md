@@ -10,7 +10,7 @@ written_by: ai
 - **Clarity:** every number, symbol and step is explained once, in the note or in one it links to.
 - **Findability:** the main point comes first, and any fact can be found again in seconds.
 - **Concision:** written for a sharp engineer who's new to this field. It says what it needs to in as few words as it takes.
-- **Visuals:** a diagram or table wherever it shows something faster than words.
+- **Visuals:** add a diagram, chart, or table when words alone would be slower to follow, and prefer the field's established one over making our own.
 - **Split:** one topic per note, divided where the content divides, not by count or length.
 
 Use only the criteria that suit the note.
