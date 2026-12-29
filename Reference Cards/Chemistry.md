@@ -1,8 +1,8 @@
 ---
-tags: [reference-card, chemistry, nuclear]
+tags: [reference-card, chemistry, nuclear, frozen]
 card: 2
 side: front
-updated: 2026-12-27
+updated: 2026-12-29
 ---
 
 # Chemistry

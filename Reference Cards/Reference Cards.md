@@ -1,6 +1,6 @@
 ---
-tags: [reference-card, index]
-updated: 2026-12-26
+tags: [reference-card, index, frozen]
+updated: 2026-12-29
 ---
 
 # Reference Cards

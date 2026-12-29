@@ -1,8 +1,8 @@
 ---
-tags: [reference-card, music, acoustics]
+tags: [reference-card, music, acoustics, frozen]
 card: 4
 side: front
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 # Music

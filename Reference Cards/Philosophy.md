@@ -1,8 +1,8 @@
 ---
-tags: [reference-card, philosophy]
+tags: [reference-card, philosophy, frozen]
 card: 3
 side: back
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 # Philosophy

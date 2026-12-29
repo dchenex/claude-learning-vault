@@ -1,8 +1,8 @@
 ---
-tags: [reference-card, computing, logic]
+tags: [reference-card, computing, logic, frozen]
 card: 4
 side: back
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 # Computation

@@ -1,8 +1,8 @@
 ---
-tags: [reference-card, astronomy, physics]
+tags: [reference-card, astronomy, physics, frozen]
 card: 3
 side: front
-updated: 2026-12-27
+updated: 2026-12-29
 ---
 
 # Astronomy

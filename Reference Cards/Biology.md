@@ -1,8 +1,8 @@
 ---
-tags: [reference-card, biology, evolution]
+tags: [reference-card, biology, evolution, frozen]
 card: 2
 side: back
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 # Biology
