@@ -43,3 +43,5 @@ Notes and topics to add to the vault later.
 - [ ] Group theory
 - [ ] Topology
 - [ ] Euclidean geometry
+- [ ] Game theory
+- [ ] Fourier analysis
