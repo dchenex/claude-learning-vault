@@ -23,6 +23,7 @@ Notes and topics to add to the vault later.
 ## Chemistry
 
 - [ ] States of matter
+- [ ] Spectroscopy
 
 ## Engineering
 
