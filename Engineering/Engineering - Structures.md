@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, engineering, physics]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: How to check a part for bending, buckling, pressure and combined stress, with worked examples
 written_by: ai
 ---
@@ -11,6 +11,8 @@ Explains part of my [[Engineering]] card (card 1, back). See also [[Engineering 
 ## Structures
 
 A part can fail by stress (it breaks or bends for good), deflection (it bends too far) or buckling (it bows sideways).
+
+![[card-structures.png|600]]
 
 In every formula, $\sigma$ is stress, $L$ length, $P$ load, and $E$ the material's stiffness. $I$, the second moment of area, is the shape's stiffness, in in⁴. Area far from the middle counts most. All hold only below yield.
 

@@ -12,6 +12,8 @@ Explains part of my [[Physics and Math]] card (card 1, front).
 
 ### Unit circle
 
+![[card-unit-circle.png|400]]
+
 **Cosine is how far across, sine is how far up.** Go counterclockwise by angle $\theta$ from the right of a circle of radius 1. You are at $(\cos\theta,\ \sin\theta)$.
 
 **Radians** measure the distance walked around the edge, so a full lap (360°) is $2\pi$. Multiply degrees by $\pi/180$: 150° is $5\pi/6$.

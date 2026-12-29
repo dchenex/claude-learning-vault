@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, music, acoustics]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: How to read sharps, flats, related keys, relative minors and Camelot mixing codes off the circle.
 written_by: ai
 ---
@@ -11,6 +11,8 @@ Explains part of my [[Music]] card (card 4, front). See also [[Music - Chords]],
 ## Circle of fifths with Camelot codes
 
 A **key** is the seven notes a song uses, with one that feels like home. Neighbors on the circle share 6 of the 7, so moving between them sounds smooth. Opposite keys share only 2. Each step clockwise moves home up a **perfect fifth**, 7 [[Music - Frequencies, Intervals and Harmonics#Notes in hertz|semitones]]. Clockwise, with C at the top:
+
+![[card-circle-of-fifths.png|500]]
 
 | Number | 8 | 9 | 10 | 11 | 12 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|

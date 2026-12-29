@@ -10,6 +10,8 @@ Explains part of my [[Astronomy]] card (card 3, front).
 
 ## Stars (H-R diagram)
 
+![[card-hr-diagram.png|600]]
+
 **Each dot is a star, and where it sits tells you its life stage.** Up is brighter (total power, Sun = 1). Left is hotter (surface temperature). A cool surface gives little light per square meter, so a cool but bright star, upper right, must be huge.
 
 | Region | What is happening |

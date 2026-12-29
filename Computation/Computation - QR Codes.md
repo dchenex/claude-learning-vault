@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, computing, logic]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: The five parts of a QR code, how it repairs damage, and what the 30% means
 written_by: ai
 ---
@@ -9,6 +9,8 @@ written_by: ai
 Explains part of my [[Computation]] card (card 4, back).
 
 ## QR code anatomy
+
+![[card-qr-anatomy.png|700]]
 
 A grid of dots, dark for 1 and light for 0, holding a message plus repair data.
 

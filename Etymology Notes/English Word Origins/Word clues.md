@@ -1,6 +1,6 @@
 ---
 tags: [etymology]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: Latin and Greek roots, and spellings that hint at where a word came from
 ---
 Part of [[English Word Origins]].
@@ -54,7 +54,7 @@ Learn one root and you can crack open dozens of words. **trans** (across) + **po
 | **hlāf** | loaf of bread | loaf, lord, lady |
 | **dæg** | day | day, dawn, daisy |
 | **grōwan** | grow | grow, green, grass |
-| **frēon** | love | friend, free, friday |
+| **frēon** | love | friend, free |
 | **fōda** | food | food, feed, fodder, foster |
 | **līc** | body, form | like, each, which, such |
 | **bītan** | bite | bite, bitter, beetle |

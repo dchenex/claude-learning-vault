@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, biology, evolution]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: When each thing on the card arrived and what it is, from Earth to farming, plus how to read the log scale and how firm the dates are
 written_by: ai
 ---
@@ -9,6 +9,8 @@ written_by: ai
 Explains part of my [[Biology]] card (card 2, back). See also [[Biology - Geologic Periods and Mass Extinctions]] for the five crosses on the scale.
 
 ## What arrived when
+
+![[card-timeline-of-life.png|600]]
 
 Almost everything familiar came late. Animals appear only in the last sixth of Earth's history, and humans in the last 0.01%.
 

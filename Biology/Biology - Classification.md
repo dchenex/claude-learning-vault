@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, biology, evolution]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: The eight levels from domain to species, with a dog as the example, and how to read the card's family tree
 written_by: ai
 ---
@@ -9,6 +9,8 @@ written_by: ai
 Explains part of my [[Biology]] card (card 2, back). See also [[Biology - Timeline of Life]].
 
 ## Classification: a dog and its relatives
+
+![[card-family-tree.png|600]]
 
 Living things are sorted into groups within groups. Each level down has fewer members and a more recent shared ancestor. Each relative belongs to its row's group but not the next.
 

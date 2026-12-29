@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, chemistry, nuclear]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: How electrons fill orbitals, why that gives the periodic table its shape, and how outer electrons make the three kinds of bonds
 written_by: ai
 ---
@@ -9,6 +9,8 @@ written_by: ai
 Explains part of my [[Chemistry]] card (card 2, front). See also [[Chemistry - Nuclide Chart and Decay]].
 
 ## Periodic table
+
+![[card-periodic-table.png|700]]
 
 An element behaves the way its outer electrons do, and the table is laid out to show them.
 

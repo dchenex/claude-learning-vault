@@ -1,6 +1,6 @@
 ---
 tags: [keyboard, ergonomics]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: Keyboard sizes, ortholinear and split boards, and three common strain problems with fixes
 ---
 # Keyboards: Sizes and Ergonomics
@@ -14,7 +14,7 @@ Back to [[Keyboards - Overview]].
 | 100% (full size) | 104–108 | Nothing |
 | 1800 | 99–104 | Lock and pause keys, and most of the gaps |
 | 96% or 90% | 99 | Like 1800, with no gaps |
-| 80% (tenkeyless, TKL) | 88 | Number pad |
+| 80% (tenkeyless, TKL) | 87–88 | Number pad |
 | 75% | 84 | Like TKL, with fewer navigation keys and no gaps |
 | 65% | 68 | Number pad and F-row |
 | 60% | 61 | Also the arrows and navigation keys |
@@ -39,7 +39,7 @@ Regional variants. **ANSI** (US) has a wide, flat Enter. **ISO** (Europe) has a 
 
 "Ortho" means straight: the keys sit in a straight vertical grid.
 
-- Row stagger only exists because typewriter arms would jam. Modern keyboards don't need it.
+- Row stagger exists because each typewriter key needed room for its arm between the others. Modern keyboards don't need it.
 - The grid is symmetrical, while stagger leans one way for both hands.
 - Each key has one logical finger, which helps muscle memory. On a staggered board the bottom row is ambiguous.
 
@@ -74,4 +74,6 @@ Each half sits at shoulder width and can be angled ("splayed") to match your han
 ## Sources
 
 - [ANSI vs ISO](https://switchandclick.com/ansi-vs-iso-layout/), Switch and Click
+- [Why rows are staggered](https://deskthority.net/wiki/Staggering), Deskthority
+- [Tenkeyless key counts](https://unikeyboards.com/blogs/weekeebpedia/what-is-a-tkl-keyboard-a-complete-guide-to-tenkeyless-keyboards), Unikeyboards
 - Cornell University Ergonomics: [keyboard design](https://ergo.human.cornell.edu/AHTutorials/ckd.htm), [keyboard notes](https://ergo.human.cornell.edu/DEA3250Flipbook/DEA3250notes/keyboards.html)

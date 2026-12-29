@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, computing, logic]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: How RSA, ECC, LWE and AES lock data, with a small worked example of each public key method
 written_by: ai
 ---
@@ -40,6 +40,8 @@ Elliptic curve cryptography. The curve is all points $(x, y)$ that fit this, wit
 $$y^2 = x^3 + ax + b$$
 
 To "add" two points, draw a line through them, find where it hits the curve again, and flip that point top to bottom. To add a point to itself, use the line that just touches the curve there.
+
+![[ecc-point-addition.png|700]]
 
 - **Private key:** a whole number $k$, nearly 80 digits long in real use.
 - **Public key:** $kG$, an agreed public point $G$ added up $k$ times.

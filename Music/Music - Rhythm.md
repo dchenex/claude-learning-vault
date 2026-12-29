@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, music, acoustics]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: Note and rest lengths, dots, time signatures, and tempo words with seconds per beat.
 written_by: ai
 ---
@@ -11,6 +11,8 @@ Explains part of my [[Music]] card (card 4, front). See also [[Music - Frequenci
 ## Rhythm
 
 A **beat** is the steady pulse you tap your foot to. A **bar** is one repeating group of beats. Notes and rests say how many beats a sound or a silence lasts:
+
+![[card-note-lengths.png|500]]
 
 | Length | Beats | Note | Rest |
 |---|---|---|---|

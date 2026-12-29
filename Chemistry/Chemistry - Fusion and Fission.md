@@ -12,6 +12,8 @@ Explains part of my [[Chemistry]] card (card 2, front). See also [[Chemistry - N
 
 Fusion joins light nuclei and fission splits heavy ones. Both release energy because the new nuclei are more tightly bound: they move toward the peak of the curve.
 
+![[card-binding-energy.png|400]]
+
 **The curve** shows the energy needed to pull a nucleus apart into its protons and neutrons (nucleons), divided by how many it has. Higher means more tightly bound. The unit is MeV, a million [[Physics - Constants#Atomic|electron volts]].
 
 **Why it rises, then falls.** In small nuclei, each added nucleon gives the others more neighbors to stick to. In big ones, the protons' repulsion builds up and loosens the whole.

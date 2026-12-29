@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, chemistry, nuclear]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: The map of all nuclei by protons and neutrons, why some are stable, and how each kind of decay moves a nucleus on it
 written_by: ai
 ---
@@ -9,6 +9,8 @@ written_by: ai
 Explains part of my [[Chemistry]] card (card 2, front). See also [[Chemistry - Fusion and Fission]].
 
 ## Nuclide chart
+
+![[card-nuclide-chart.png|500]]
 
 A map of every known nucleus: protons up, neutrons across. A row is one element, and the nuclei along it are its isotopes, which differ only in neutrons. Solid squares are stable, and the outline encloses the known unstable ones.
 
@@ -28,6 +30,8 @@ A map of every known nucleus: protons up, neutrons across. A row is one element,
 Doubly magic does not guarantee stable. Sn-132 has far too many neutrons, and half of it is gone in 40 seconds. The other three effectively last forever.
 
 ## Decay moves
+
+![[card-decay-moves.png|300]]
 
 An unstable nucleus changes in steps until it is stable.
 

@@ -1,6 +1,6 @@
 ---
 tags: [reference-card, explained, biology, evolution]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: The twelve periods with their start dates, and when, why and how badly each of the five mass extinctions hit
 written_by: ai
 ---
@@ -11,6 +11,8 @@ Explains part of my [[Biology]] card (card 2, back). See also [[Biology - Timeli
 ## Geologic periods and mass extinctions
 
 Periods are chapters of Earth's history, split where the fossils change sharply. Most mass extinctions sit on such a split. Each killed about 75% or more of species in a geologically short time.
+
+![[card-geologic-periods.png|600]]
 
 The number under each box is when the period began. It ended when the next began. Each cross is a mass extinction, with the share of species lost, estimated from fossils.
 
