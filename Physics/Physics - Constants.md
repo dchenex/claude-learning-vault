@@ -8,8 +8,6 @@ written_by: ai
 
 Explains part of my [[Physics and Math]] card (card 1, front).
 
-**Many constants convert one quantity into another, and the unit tells you which.** Boltzmann's $k$ is in joules per kelvin: multiply by a temperature and you get an energy.
-
 ## Planck
 
 | Symbol | Value | What it is |
