@@ -1,6 +1,6 @@
 ---
 tags: [math]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Matrices as movements of space, and what products, determinants, inverses, rank, eigenvectors and the SVD mean
 written_by: ai
 ---
@@ -15,6 +15,13 @@ This $A$ sends $(1, 0)$ to its first column, $(2, 1)$, and $(0, 1)$ to its secon
 The picture multiplies every point of the F by $A$. It gets bigger and slanted:
 
 ![[linear-algebra-transformation.png|650]]
+
+| Idea | What it tells you | For $A$ above |
+|---|---|---|
+| [[#Determinant]] | How much areas grow | 3 |
+| [[#Inverse]] | How to undo the movement | $\frac13\begin{bmatrix} 2 & -1 \\ -1 & 2 \end{bmatrix}$ |
+| [[#How many solutions\|Rank]] | How many dimensions survive | 2 |
+| [[#Eigenvectors]] | Which directions only stretch | $(1, 1)$ by 3, $(1, -1)$ by 1 |
 
 ## Multiplying matrices
 
