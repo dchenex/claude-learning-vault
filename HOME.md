@@ -3,7 +3,7 @@ tags: [index]
 updated: 2026-12-30
 summary: Starting point for the vault, with a map of every folder.
 ---
-# Home
+# HOME
 
 My reference vault. Start here, open a topic's starting notes, then follow its links. Rules for AI tools are in [[AGENTS]], and what makes a good note is in [[Good Note Criteria]]. Topics to add later are in [[BACKLOG]].
 
