@@ -1,12 +1,10 @@
 ---
 tags: [explained, physics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Why SU(3), SU(2) and U(1) each lead to a force, what the Higgs field and hypercharge do to them, and the math behind it
 written_by: ai
 ---
 # Physics - Gauge Symmetry
-
-Explains the $SU(3)_C \times SU(2)_L \times U(1)_Y$ line in [[Physics - Standard Model]], which has the particles, their masses and what each force does.
 
 ## What it is
 

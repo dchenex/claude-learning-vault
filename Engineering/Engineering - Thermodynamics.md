@@ -1,12 +1,10 @@
 ---
 tags: [explained, engineering, physics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: The three laws of thermodynamics, why heat flows from hot to cold, and the best efficiency an engine can have
 written_by: ai
 ---
 # Engineering - Thermodynamics
-
-You can't make or destroy energy, turn all of an engine's heat into work, or reach absolute zero.
 
 ## Laws of thermodynamics
 

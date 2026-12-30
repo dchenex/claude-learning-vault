@@ -1,12 +1,10 @@
 ---
 tags: [explained, engineering, physics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: What seven physics equations say, what each symbol means, and what each is used for
 written_by: ai
 ---
 # Engineering - Physics Equations
-
-The von Mises equation is in [[Engineering - Structures#Von Mises stress]].
 
 ## Physics equations
 

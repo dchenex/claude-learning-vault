@@ -6,7 +6,7 @@ written_by: ai
 ---
 # Math - Generalized Stokes Theorem
 
-**The big theorems of calculus are five versions of one theorem: add up a derivative over a region, and you get the field itself at the region's edge.** Only the kind of region changes, starting with the fundamental theorem of calculus, where the region is a line and its edge is two points.
+**The big theorems of calculus are five versions of one theorem: add up a derivative over a region, and you get the field itself at the region's edge.**
 
 | Theorem | Region → its edge | Derivative inside = field at the edge |
 |---|---|---|

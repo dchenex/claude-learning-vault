@@ -6,7 +6,7 @@ written_by: ai
 ---
 # Computation - ResNet
 
-**ResNet made very deep neural networks trainable with one small change: each block of layers learns what to add to its input, instead of building its whole output from scratch.** It comes from "Deep Residual Learning for Image Recognition" by Kaiming He, Xiangyu Zhang, Shaoqing Ren and Jian Sun at Microsoft Research (2015). It builds on [[Computation - Machine Learning]].
+**ResNet made very deep neural networks trainable with one small change: each block of layers learns what to add to its input, instead of building its whole output from scratch.** It comes from "Deep Residual Learning for Image Recognition" by Kaiming He, Xiangyu Zhang, Shaoqing Ren and Jian Sun at Microsoft Research (2015).
 
 | | |
 |---|---|

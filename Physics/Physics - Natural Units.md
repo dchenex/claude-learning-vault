@@ -1,12 +1,10 @@
 ---
 tags: [explained, physics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: What it means to set c and ħ to 1, how mass, energy, length and time turn into each other, and how to convert back
 written_by: ai
 ---
 # Physics - Natural Units
-
-Used in [[Physics - Gauge Symmetry#The math, in four steps]] and in the masses in [[Physics - Standard Model]]. The values of the constants are in [[Physics - Constants]].
 
 **Natural units are chosen so that the speed of light $c$ and the reduced Planck constant $\hbar$ both equal 1.** Both then drop out of the equations, and one unit, usually the GeV, measures almost everything.
 

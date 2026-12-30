@@ -5,8 +5,6 @@ summary: How uncertainty in measurements carries into a result calculated from t
 ---
 # Statistics - Error Propagation
 
-How uncertainty in measurements carries into something you calculate from them.
-
 **For products and powers, multiply each percentage uncertainty by its power, then add the squares and take the square root.** A 1% uncertainty in something cubed becomes 3%, because $1.01^3 \approx 1.03$.
 
 For $y = C\,x_1^p\,x_2^q\cdots$ ($C$ constant, $x_i$ the measurements):

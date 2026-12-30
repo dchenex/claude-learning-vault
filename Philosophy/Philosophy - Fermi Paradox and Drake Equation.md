@@ -1,12 +1,10 @@
 ---
 tags: [explained, philosophy]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Why the silence of the galaxy is a puzzle, and how the Drake equation estimates the number of civilizations we could detect
 written_by: ai
 ---
 # Philosophy - Fermi Paradox and Drake Equation
-
-Others have had plenty of time to reach us, yet we see nobody. The Drake equation estimates how many there are, mostly from guesses.
 
 ## Fermi paradox and the Drake equation
 
