@@ -44,6 +44,7 @@ Notes and topics to add to the vault later.
 
 - [ ] Map of mathematics (all the branches and how they fit together)
 - [x] Calculus: [[Math - Calculus]]
+- [ ] Differential equations; follows on from [[Math - Calculus]]
 - [ ] Modular arithmetic
 - [ ] Dirichlet series (zeta function and the Riemann hypothesis, L-functions)
 - [ ] Series (including Taylor series)
