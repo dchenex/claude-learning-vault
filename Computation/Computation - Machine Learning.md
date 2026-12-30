@@ -75,7 +75,7 @@ $$y = x + g(x) \qquad \frac{dy}{dx} = 1 + g'(x)$$
 
 Even when $g'(x)$ is close to 0, the 1 carries the gradient back. In the chart, this alone lifts layer 1 of the sigmoid network from under a trillionth of layer 20's gradient to about 2%.
 
-**They also fix a second problem.** Even with gradients kept healthy by normalization, a plain 56-layer network had a higher *training* error than a 20-layer one, so this wasn't overfitting. Extra layers struggle to learn to do nothing. With a skip connection, that just means $g(x) = 0$. This let **ResNet** (2015) reach 152 layers.
+They also let networks go far deeper for a second reason, covered in [[Computation - ResNet]], the 2015 paper that introduced them in this form.
 
 ## Common designs
 
@@ -93,7 +93,7 @@ For medium-sized tables of data (around 10,000 rows), large groups of decision t
 - [Kinds of machine learning](https://sebastianraschka.com/blog/2020/intro-to-dl-ch01.html), Sebastian Raschka
 - [Training neural networks](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1194/readings/cs224n-2019-notes03-neuralnets.pdf), Stanford CS224n: learning rates and starting weights
 - [Activation functions and the vanishing gradient](https://bnaskrecki.faculty.wmi.amu.edu.pl/nnets/_build/html/part5_backpropagation/ch17_activation_functions.html), Bartosz Naskręcki
-- [Deep Residual Learning](https://ar5iv.labs.arxiv.org/html/1512.03385v1), He and others, 2015: skip connections and the 56-layer comparison
+- [Deep Residual Learning](https://ar5iv.labs.arxiv.org/html/1512.03385v1), He and others, 2015: skip connections
 - [On the difficulty of training recurrent neural networks](https://arxiv.org/abs/1211.5063), Pascanu and others: gradient clipping
 - [Trees vs deep learning on tables](https://arxiv.org/abs/2207.08815), Grinsztajn and others, 2022
 - The gradient chart is our own simulation
