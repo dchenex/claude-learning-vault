@@ -10,13 +10,15 @@ written_by: ai
 
 $$A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$$
 
-This $A$ sends $(1, 0)$ to its first column, $(2, 1)$, and $(0, 1)$ to its second, $(1, 2)$. The rest of the grid follows.
+This $A$ sends $(1, 0)$ to its first column, $(2, 1)$, and $(0, 1)$ to its second, $(1, 2)$. Every other point follows from those two: $(2, 3)$ is 2 of the first and 3 of the second, so it lands on $2(2, 1) + 3(1, 2) = (7, 8)$.
+
+The picture multiplies every point of the F by $A$. It gets bigger and slanted:
 
 ![[linear-algebra-transformation.png|650]]
 
 ## Multiplying matrices
 
-**Matrix × vector mixes the columns.** The vector says how much of each to take:
+**Matrix × vector mixes the columns,** as with the F's corner. The vector says how much of each to take:
 
 $$\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}\begin{bmatrix} 2 \\ 1 \end{bmatrix} = 2\begin{bmatrix} 2 \\ 1 \end{bmatrix} + 1\begin{bmatrix} 1 \\ 2 \end{bmatrix} = \begin{bmatrix} 5 \\ 4 \end{bmatrix}$$
 
@@ -47,6 +49,8 @@ The **transpose** $A^T$ is $A$ with its rows and columns swapped.
 $$\det\begin{bmatrix} a & b \\ c & d \end{bmatrix} = ad - bc$$
 
 **The factor by which areas grow, or volumes in 3D.** For $A$ it is $2 \times 2 - 1 \times 1 = 3$. Negative means space was also flipped, like a mirror image. Zero means it was squashed flat, and no movement can undo that.
+
+![[linear-algebra-determinant.png|600]]
 
 ## Inverse
 
@@ -99,7 +103,7 @@ For $\lambda = 3$, $A - 3I = \begin{bmatrix} -1 & 1 \\ 1 & -1 \end{bmatrix}$ doe
 
 ![[linear-algebra-zero-determinant.png|600]]
 
-For most values of $\lambda$ the square keeps some area, so only 0 reaches 0 and there is no eigenvector. Setting the determinant to 0 picks out the values that work:
+For most values of $\lambda$ the unit square keeps some area, so only 0 reaches 0 and there is no eigenvector. Setting the determinant to 0 picks out the values that work:
 
 $$\det\begin{bmatrix} 2-\lambda & 1 \\ 1 & 2-\lambda \end{bmatrix} = (2-\lambda)^2 - 1 = 0 \quad\Rightarrow\quad \lambda = 3 \text{ or } 1$$
 
