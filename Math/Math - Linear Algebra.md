@@ -73,7 +73,9 @@ where $A^T$ is $A$ with its rows and columns swapped. This is **least squares**,
 
 $$Av = \lambda v$$
 
-**An eigenvector $v$ stays on its own line, and its eigenvalue $\lambda$ is how much it stretches.** A negative $\lambda$ reverses it. The zero vector doesn't count.
+**An eigenvector $v$ stays on its own line, and its eigenvalue $\lambda$ is how much it stretches.** A negative $\lambda$ reverses it. The zero vector doesn't count. Here $A$ triples $(1, 1)$ and leaves $(1, -1)$ unchanged, but turns $(1, 0)$, which isn't an eigenvector:
+
+![[linear-algebra-eigenvectors.png|650]]
 
 **To find them, look for the $\lambda$ that makes $\det(A - \lambda I) = 0$.** Here is why:
 
@@ -90,7 +92,7 @@ For most values of $\lambda$ the square keeps some area, so only 0 reaches 0 and
 
 $$\det\begin{bmatrix} 2-\lambda & 1 \\ 1 & 2-\lambda \end{bmatrix} = (2-\lambda)^2 - 1 = 0 \quad\Rightarrow\quad \lambda = 3 \text{ or } 1$$
 
-Putting each back in gives $v = (1, 1)$ and $(1, -1)$, the dashed lines in the first picture.
+Putting each back in gives $v = (1, 1)$ and $(1, -1)$, the two directions drawn at the start of this section.
 
 **Check:** eigenvalues multiply to the determinant ($3 \times 1 = 3$) and add up to the trace, the sum of the main diagonal ($2 + 2 = 4$).
 
