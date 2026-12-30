@@ -47,7 +47,7 @@ Notes and topics to add to the vault later.
 - [ ] Modular arithmetic
 - [ ] Dirichlet series (zeta function and the Riemann hypothesis, L-functions)
 - [ ] Series (including Taylor series)
-- [ ] Linear algebra
+- [x] Linear algebra: [[Math - Linear Algebra]]
 - [ ] Group theory
 - [ ] Topology
 - [ ] Euclidean geometry
