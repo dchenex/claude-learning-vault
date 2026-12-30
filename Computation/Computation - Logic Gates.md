@@ -10,7 +10,7 @@ written_by: ai
 
 A gate takes in 0s and 1s (low and high voltages in a chip) and gives out a single 0 or 1.
 
-![[logic-gate-symbols.png|600]]
+![[logic-gates.png|800]]
 
 | Gate | Output is 1 when | Formula | Shape |
 |---|---|---|---|
@@ -22,14 +22,7 @@ A gate takes in 0s and 1s (low and high voltages in a chip) and gives out a sing
 | NOR | Both are 0 | $\neg(A \lor B)$ | OR with a small circle |
 | XNOR | The inputs match | $\neg(A \oplus B)$ | XOR with a small circle |
 
-The small circle means "flip the output", so NAND, NOR and XNOR are always the opposite of AND, OR and XOR:
-
-| $A$ | $B$ | AND | OR | XOR | NAND | NOR | XNOR |
-|---|---|---|---|---|---|---|---|
-| 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
-| 0 | 1 | 0 | 1 | 1 | 1 | 0 | 0 |
-| 1 | 0 | 0 | 1 | 1 | 1 | 0 | 0 |
-| 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 |
+The small circle means "flip the output", so NAND, NOR and XNOR are always the opposite of AND, OR and XOR.
 
 **Why NAND matters:** every other gate can be built from it, so one type is enough for a whole chip. Feed $A$ into both inputs for NOT. Put that NOT after a NAND for AND, or on each input for OR. NOR can also do this.
 
