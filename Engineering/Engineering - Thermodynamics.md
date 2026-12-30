@@ -1,7 +1,7 @@
 ---
 tags: [explained, engineering, physics]
 updated: 2026-12-30
-summary: The three laws of thermodynamics, why heat flows from hot to cold, and the best efficiency an engine can have
+summary: The three laws of thermodynamics, why heat flows from hot to cold, the best efficiency an engine can have, and the heat transfer equations
 written_by: ai
 ---
 # Engineering - Thermodynamics
@@ -36,7 +36,19 @@ A perfect crystal at absolute zero (−273 °C) has only one arrangement, and $\
 
 [[Statistics - Entropy]] links entropy to information.
 
+## Heat transfer
+
+$\dot{Q}$ is the heat moved per second, in watts, through or from an area $A$.
+
+| Type | Equation | Symbols |
+|---|---|---|
+| Conduction | $\dot{Q} = \dfrac{kA(T_\text{hot} - T_\text{cold})}{L}$ | $k$: thermal conductivity, W/(m·K)<br>$L$: thickness |
+| Convection | $\dot{Q} = hA(T_\text{surface} - T_\text{fluid})$ | $h$: heat transfer coefficient, W/(m²·K) |
+| Radiation | $\dot{Q} = \varepsilon\sigma A(T_\text{surface}^4 - T_\text{surroundings}^4)$ | $\varepsilon$: emissivity, 0 to 1<br>$\sigma = 5.67 \times 10^{-8}$ W/(m²·K⁴)<br>$T$ in kelvin |
+| Several in a row, such as wall layers | $\dot{Q} = \dfrac{T_\text{hot} - T_\text{cold}}{R_1 + R_2 + \dots}$ | $R$: thermal resistance, K/W<br>Conduction: $R = L/(kA)$<br>Convection: $R = 1/(hA)$ |
+
 ## Sources
 
 - [The four laws of thermodynamics](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_\(Physical_and_Theoretical_Chemistry\)/Thermodynamics/The_Four_Laws_of_Thermodynamics), LibreTexts
 - [Classical thermodynamics](https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S4.html), David Tong, Cambridge
+- [Thermal conduction](https://en.wikipedia.org/wiki/Thermal_conduction), [Newton's law of cooling](https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling) and [Stefan–Boltzmann law](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law), Wikipedia
