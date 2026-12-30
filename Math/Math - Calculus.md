@@ -1,0 +1,215 @@
+---
+tags: [explained, math]
+updated: 2026-12-30
+summary: Derivatives and integrals, then the same ideas in 3D, with gradient, divergence, curl and the theorems that connect them
+written_by: ai
+---
+# Math - Calculus
+
+**Calculus answers two questions: how fast is something changing (the derivative), and how much has it added up to (the integral). Each undoes the other.** Vector calculus asks the same questions about things spread through space, such as temperature or wind.
+
+| Tool | Symbol | What it tells you | Takes → gives |
+|---|---|---|---|
+| [[#Derivatives\|Derivative]] | $\dfrac{df}{dx}$ or $f'(x)$ | Rate of change | function → function |
+| [[#Integrals\|Integral]] | $\displaystyle\int_a^b f\,dx$ | Running total from $a$ to $b$ | function → number |
+| [[#Partial derivatives\|Partial derivative]] | $\dfrac{\partial f}{\partial x}$ | Rate of change when only $x$ moves | scalar field → scalar field |
+| [[#Gradient\|Gradient]] | $\nabla f$ | Which way is steepest uphill, and how steep | scalar field → vector field |
+| [[#Divergence\|Divergence]] | $\nabla\cdot\mathbf{F}$ | How much flows out of a point | vector field → scalar field |
+| [[#Curl\|Curl]] | $\nabla\times\mathbf{F}$ | How much it swirls around a point | vector field → vector field |
+| [[#Laplacian\|Laplacian]] | $\nabla^2 f$ | How a point compares with its surroundings | scalar field → scalar field |
+
+A **scalar field** has a number at every point, like temperature. A **vector field** has an arrow at every point, like wind.
+
+## One variable
+
+### Limits
+
+**A limit is the value a function closes in on, even if it never gets there.** At $x = 0$, $\frac{\sin x}{x}$ is $\frac00$, which has no value. But at $x = 0.1$ it is 0.998 and at $x = 0.01$ it is 0.99998, so
+
+$$\lim_{x\to0}\frac{\sin x}{x} = 1$$
+
+Limits make both big ideas exact: a slope over a step that shrinks to 0, and a sum of strips whose width shrinks to 0.
+
+### Derivatives
+
+**The derivative is the slope of the curve at one point:** rise over run, as the run $h$ shrinks to 0.
+
+$$f'(x) = \lim_{h\to0}\frac{f(x+h) - f(x)}{h}$$
+
+*Example:* a car has gone $x = t^2$ meters after $t$ seconds. Its speed is the derivative:
+
+$$\frac{(t+h)^2 - t^2}{h} = \frac{2th + h^2}{h} = 2t + h \;\to\; 2t$$
+
+At 3 seconds it is doing 6 m/s.
+
+![[calculus-slope-and-area.png|700]]
+
+**The second derivative, $f''$,** is the rate of change of the rate of change. Here it is the acceleration, 2 m/s².
+
+**To find a peak or a dip, solve $f' = 0$.** The curve is flat there. $f'' < 0$ means a peak and $f'' > 0$ a dip. If $f'' = 0$, check the slope on either side: if its sign doesn't change, it is neither, like $x^3$ at 0.
+
+### Integrals
+
+**The integral is the area under the curve:** cut it into thin strips, each $f(x)$ tall and $dx$ wide, and add them up. Area below the axis counts as negative.
+
+**The fundamental theorem of calculus** saves you from adding strips. If $F$ is any function whose derivative is $f$, then
+
+$$\int_a^b f(x)\,dx = F(b) - F(a)$$
+
+*Example:* the car's speed is $2t$, and $t^2$ has derivative $2t$. So in the first 3 seconds it goes $\int_0^3 2t\,dt = 3^2 - 0^2 = 9$ meters.
+
+**Why it works:** speed × a moment of time is the distance gone in that moment. Add up every moment, and you have the change in position.
+
+An integral with no limits, $\int f\,dx = F(x) + C$, means every function whose derivative is $f$. The constant $C$ is there because adding a constant doesn't change a slope.
+
+### Table of derivatives and integrals
+
+Read left to right to differentiate, and right to left to integrate (then add $C$).
+
+| Function | Derivative |
+|---|---|
+| $x^n$ | $nx^{n-1}$ |
+| $\dfrac{x^{n+1}}{n+1}$, for $n \ne -1$ | $x^n$ |
+| $\ln\lvert x\rvert$ | $1/x$ |
+| $e^{kx}$ | $ke^{kx}$ |
+| $a^x$, for $a > 0$ | $a^x\ln a$ |
+| $\sin x$ | $\cos x$ |
+| $\cos x$ | $-\sin x$ |
+| $\tan x$ | $1/\cos^2x$ |
+| $\arcsin x$ | $1/\sqrt{1-x^2}$ |
+| $\arctan x$ | $1/(1+x^2)$ |
+
+The trig rows need [[Math - Unit Circle and Euler's Identity#Unit circle|radians]].
+
+### Rules for combining functions
+
+| Rule | Formula | Example |
+|---|---|---|
+| Sums and constants | $(af + bg)' = af' + bg'$, for constants $a$ and $b$ | $(3x^2 + 5x)' = 6x + 5$ |
+| Product | $(fg)' = f'g + fg'$ | $(x\sin x)' = \sin x + x\cos x$ |
+| Quotient | $\left(\dfrac fg\right)' = \dfrac{f'g - fg'}{g^2}$ | $\left(\dfrac{x}{x+1}\right)' = \dfrac{1}{(x+1)^2}$ |
+| Chain (a function inside another) | $f(g(x))' = f'(g(x))\,g'(x)$ | $(\sin x^2)' = \cos(x^2)\cdot2x$ |
+| Substitution (chain rule backward) | $\displaystyle\int f(g(x))\,g'(x)\,dx = \int f(u)\,du$, with $u = g(x)$ | $\displaystyle\int 2x\cos(x^2)\,dx = \sin(x^2) + C$ |
+| By parts (product rule backward) | $\displaystyle\int fg'\,dx = fg - \int f'g\,dx$ | $\displaystyle\int xe^x\,dx = xe^x - e^x + C$ |
+
+**Why the chain rule multiplies:** if $u$ changes 3 times as fast as $x$, and $y$ changes 2 times as fast as $u$, then $y$ changes 6 times as fast as $x$.
+
+## Several variables
+
+### Partial derivatives
+
+**Move one variable and treat the rest as constants.** For a hill of height $f = 100 - 0.01x^2 - 0.02y^2$, with $x$ meters east and $y$ meters north of the top:
+
+$$\frac{\partial f}{\partial x} = -0.02x \qquad \frac{\partial f}{\partial y} = -0.04y$$
+
+### Gradient
+
+**The gradient collects the partial derivatives into an arrow that points steepest uphill. Its length is the slope in that direction.**
+
+$$\nabla f = \left(\frac{\partial f}{\partial x},\ \frac{\partial f}{\partial y},\ \frac{\partial f}{\partial z}\right)$$
+
+*Example:* 30 m east and 10 m north of the top, $\nabla f = (-0.6, -0.4)$. So steepest uphill is west and a bit south, with a slope of $\sqrt{0.6^2 + 0.4^2} = 0.72$: 72 cm up per meter across.
+
+![[calculus-gradient.png|520]]
+
+- **Slope in any other direction:** $\nabla f\cdot\mathbf{u}$, where $\mathbf{u}$ is an arrow of length 1. The [[Math - Linear Algebra#Dot product|dot product]] multiplies matching parts and adds them. Due north is $(0, 1)$, so the slope is $-0.4$.
+- **Along a contour line** the height doesn't change, so the gradient always crosses contours at a right angle.
+- **At a peak, dip or saddle** (a mountain pass), $\nabla f = 0$.
+- **Going downhill, $-\nabla f$,** is how heat flows (hot to cold) and how neural networks learn (step toward less error).
+
+### Integrals over areas and volumes
+
+**$\iint f\,dA$ adds up $f$ over an area, and $\iiint f\,dV$ over a volume.** Do one variable at a time, from the inside out.
+
+In other coordinates, a tiny patch changes size from place to place. A polar patch is $dr$ long and $r\,d\theta$ wide, so it grows with $r$:
+
+| Coordinates | Tiny patch |
+|---|---|
+| Flat, $x, y$ | $dA = dx\,dy$ |
+| Polar, $r, \theta$ | $dA = r\,dr\,d\theta$ |
+| Cylindrical, $r, \theta, z$ | $dV = r\,dr\,d\theta\,dz$ |
+| Spherical, $r, \phi, \theta$ ($\phi$ measured down from the $z$ axis, $\theta$ around it) | $dV = r^2\sin\phi\,dr\,d\phi\,d\theta$ |
+
+*Example:* the area of a circle of radius $R$ is $\int_0^{2\pi}\int_0^R r\,dr\,d\theta = 2\pi\cdot\frac{R^2}{2} = \pi R^2$.
+
+## Vector fields
+
+**Treat $\nabla$ as an arrow made of derivatives, $\left(\frac{\partial}{\partial x}, \frac{\partial}{\partial y}, \frac{\partial}{\partial z}\right)$.** Multiply a scalar field by it for the gradient. Dot it with a vector field $\mathbf{F} = (F_x, F_y, F_z)$ for divergence, and cross it with one for curl.
+
+Picture $\mathbf{F}$ as the velocity of flowing water. The yellow cross is a tiny paddle wheel, and the yellow arrow is the way it turns:
+
+![[calculus-divergence-and-curl.png|800]]
+
+### Divergence
+
+**Divergence is the net flow out of a tiny box around a point, per unit of volume.** Positive is a source, like a tap. Negative is a drain. Zero means that what flows in flows out.
+
+$$\nabla\cdot\mathbf{F} = \frac{\partial F_x}{\partial x} + \frac{\partial F_y}{\partial y} + \frac{\partial F_z}{\partial z}$$
+
+*Example:* in the left picture, $\mathbf{F} = (x, y)$, so the divergence is $1 + 1 = 2$ everywhere.
+
+### Curl
+
+**Curl is how a tiny paddle wheel would spin if you dropped it in.** It points along the wheel's axle: curl your right hand's fingers with the spin, and your thumb gives the direction. Its length is twice the wheel's turning rate in radians per second.
+
+$$\nabla\times\mathbf{F} = \left(\frac{\partial F_z}{\partial y} - \frac{\partial F_y}{\partial z},\ \ \frac{\partial F_x}{\partial z} - \frac{\partial F_z}{\partial x},\ \ \frac{\partial F_y}{\partial x} - \frac{\partial F_x}{\partial y}\right)$$
+
+For flow in a flat plane, only the last part is left. Positive is counterclockwise.
+
+*Example:* in the middle picture, $\mathbf{F} = (-y, x)$, so the curl is $1 - (-1) = 2$. In the right one, $\mathbf{F} = (y, 0)$, so it is $0 - 1 = -1$.
+
+**Straight flow can still have curl.** In the right-hand picture nothing goes in circles, but the water pushes the top of the wheel right and the bottom left, so the wheel turns clockwise.
+
+### Laplacian
+
+**The Laplacian is the divergence of the gradient. It is positive where a point is lower than the average around it, and negative where it is higher.**
+
+$$\nabla^2 f = \nabla\cdot\nabla f = \frac{\partial^2f}{\partial x^2} + \frac{\partial^2f}{\partial y^2} + \frac{\partial^2f}{\partial z^2}$$
+
+Heat follows it: a spot cooler than its surroundings warms up.
+
+### Two results that are always zero
+
+These hold for any smooth field:
+
+- **$\nabla\times(\nabla f) = \mathbf{0}$:** a gradient never swirls. If it did, you could walk uphill all the way around a loop and end where you started.
+- **$\nabla\cdot(\nabla\times\mathbf{F}) = 0$:** a curl has no sources or drains.
+
+## The theorems that connect them
+
+**All four say the same thing: add up the change inside a region, and you get what happens at its edge.**
+
+| Theorem | Equation | Inside = edge |
+|---|---|---|
+| Fundamental theorem | $\displaystyle\int_a^b f'\,dx = f(b) - f(a)$ | Change along a line = difference between its ends |
+| Gradient theorem | $\displaystyle\int_C \nabla f\cdot d\mathbf{r} = f(\text{end}) - f(\text{start})$ | Slope along a path = height gained, whichever path you take |
+| Stokes' theorem | $\displaystyle\iint_S (\nabla\times\mathbf{F})\cdot d\mathbf{S} = \oint_C \mathbf{F}\cdot d\mathbf{r}$ | Swirl through a surface = flow around its rim |
+| Divergence theorem | $\displaystyle\iiint_V \nabla\cdot\mathbf{F}\,dV = \iint_S \mathbf{F}\cdot d\mathbf{S}$ | Sources inside a volume = flow out through its skin |
+
+- **$\int_C \mathbf{F}\cdot d\mathbf{r}$ (line integral):** step along path $C$, adding up how much of $\mathbf{F}$ points along each step $d\mathbf{r}$. If $\mathbf{F}$ is a force, this is the work it does. $\oint$ means the path is a closed loop.
+- **$\iint_S \mathbf{F}\cdot d\mathbf{S}$ (flux):** how much of $\mathbf{F}$ passes through surface $S$. $d\mathbf{S}$ is an arrow at a right angle to the surface, as long as a tiny patch's area. For the divergence theorem it points outward.
+- **Directions for Stokes:** curl your right hand's fingers the way you go around the rim, and your thumb gives the direction of $d\mathbf{S}$.
+
+**Why it works:** split the region into tiny cells. Flow out of one cell is flow into the next, so everything inside cancels and only the edge is left. Swirl cancels the same way, along the sides that cells share.
+
+*Example (Stokes):* take the middle picture, $\mathbf{F} = (-y, x)$, and a circle of radius $R$.
+
+- **Inside:** curl × area is $2\times\pi R^2 = 2\pi R^2$.
+- **Edge:** the flow runs along the circle at speed $R$, so speed × length is $R\times2\pi R = 2\pi R^2$.
+
+For a flat region like this, Stokes' theorem is called **Green's theorem**.
+
+## Where it's used in this vault
+
+- [[Physics - Maxwell's Equations]]: electricity and magnetism, written as two divergences and two curls
+- [[Engineering - Physics Equations]]: fluid flow and quantum waves, both with a Laplacian
+- [[Statistics - Error Propagation]]: partial derivatives carry uncertainty into a result
+
+## Sources
+
+- [Calculus Volume 1: derivatives](https://openstax.org/books/calculus-volume-1/pages/3-key-equations), [peaks and dips](https://openstax.org/books/calculus-volume-1/pages/4-key-concepts) and [the fundamental theorem](https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus), OpenStax
+- [Table of derivatives](https://openstax.org/books/calculus-volume-2/pages/b-table-of-derivatives), OpenStax
+- [The directional derivative and the gradient](https://www-users.cse.umn.edu/~nykamp/m2374/readings/directderiv), University of Minnesota
+- [Area and volume integrals](https://openstax.org/books/calculus-volume-3/pages/5-key-equations), OpenStax
+- [Divergence and curl](https://openstax.org/books/calculus-volume-3/pages/6-5-divergence-and-curl) and [the theorems](https://openstax.org/books/calculus-volume-3/pages/6-key-equations), OpenStax
+- [Curl as twice the turning rate](https://math.mit.edu/~jorloff/suppnotes/suppnotes02/v4.pdf), MIT

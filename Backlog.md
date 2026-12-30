@@ -1,6 +1,6 @@
 ---
 tags: [index]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Checklist of notes and topics to add to the vault later.
 written_by: ai
 ---
@@ -43,7 +43,7 @@ Notes and topics to add to the vault later.
 ## Math
 
 - [ ] Map of mathematics (all the branches and how they fit together)
-- [ ] Calculus (limits, derivatives and integrals, through to vector calculus: gradient, divergence, curl)
+- [x] Calculus: [[Math - Calculus]]
 - [ ] Modular arithmetic
 - [ ] Dirichlet series (zeta function and the Riemann hypothesis, L-functions)
 - [ ] Series (including Taylor series)
