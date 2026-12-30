@@ -43,8 +43,8 @@ Notes and topics to add to the vault later.
 ## Math
 
 - [ ] Map of mathematics (all the branches and how they fit together)
-- [x] Calculus: [[Math - Calculus]]
-- [ ] Differential equations; follows on from [[Math - Calculus]]
+- [x] Vector calculus: [[Math - Vector Calculus]]
+- [ ] Differential equations; relates to [[Math - Vector Calculus]]
 - [ ] Modular arithmetic
 - [ ] Dirichlet series (zeta function and the Riemann hypothesis, L-functions)
 - [ ] Series (including Taylor series)

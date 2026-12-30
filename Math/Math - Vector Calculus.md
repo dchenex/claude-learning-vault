@@ -1,17 +1,15 @@
 ---
 tags: [explained, math]
 updated: 2026-12-30
-summary: Derivatives and integrals, then the same ideas in 3D, with gradient, divergence, curl and the one idea behind the big theorems
+summary: Gradient, divergence, curl and del, finding the best value in several variables, and the one idea behind the big theorems
 written_by: ai
 ---
-# Math - Calculus
+# Math - Vector Calculus
 
-**Calculus answers two questions: how fast is something changing (the derivative), and how much has it added up to (the integral). Each undoes the other.** Vector calculus asks the same questions about things spread through space, such as temperature or wind. One symbol, [[#Del|del]] ($\nabla$), ties its tools together.
+**Vector calculus is derivatives and integrals for things spread through space, such as temperature or wind.** One symbol, [[#Del|del]] ($\nabla$), ties its tools together.
 
 | Tool | Symbol | What it tells you | Takes → gives |
 |---|---|---|---|
-| [[#Derivatives\|Derivative]] | $\dfrac{df}{dx}$ or $f'(x)$ | Rate of change | function → function |
-| [[#Integrals\|Integral]] | $\displaystyle\int_a^b f\,dx$ | Running total from $a$ to $b$ | function → number |
 | [[#Partial derivatives\|Partial derivative]] | $\dfrac{\partial f}{\partial x}$ | Rate of change when only $x$ moves | scalar field → scalar field |
 | [[#Gradient\|Gradient]] | $\nabla f$ | Which way is steepest uphill, and how steep | scalar field → vector field |
 | [[#Divergence\|Divergence]] | $\nabla\cdot\mathbf{F}$ | How much flows out of a point | vector field → scalar field |
@@ -20,81 +18,7 @@ written_by: ai
 
 A **scalar field** has a number at every point, like temperature. A **vector field** has an arrow at every point, like wind.
 
-## One variable
-
-### Limits
-
-**A limit is the value a function closes in on, even if it never gets there.** At $x = 0$, $\frac{\sin x}{x}$ is $\frac00$, which has no value. But at $x = 0.1$ it is 0.998 and at $x = 0.01$ it is 0.99998, so
-
-$$\lim_{x\to0}\frac{\sin x}{x} = 1$$
-
-Limits make both big ideas exact: a slope over a step that shrinks to 0, and a sum of strips whose width shrinks to 0.
-
-### Derivatives
-
-**The derivative is the slope of the curve at one point:** rise over run, as the run $h$ shrinks to 0.
-
-$$f'(x) = \lim_{h\to0}\frac{f(x+h) - f(x)}{h}$$
-
-*Example:* a car has gone $x = t^2$ meters after $t$ seconds. Its speed is the derivative:
-
-$$\frac{(t+h)^2 - t^2}{h} = \frac{2th + h^2}{h} = 2t + h \;\to\; 2t$$
-
-At 3 seconds it is doing 6 m/s.
-
-![[calculus-slope-and-area.png|700]]
-
-**The second derivative, $f''$,** is the rate of change of the rate of change. Here it is the acceleration, 2 m/s².
-
-**To find a peak or a dip, solve $f' = 0$.** The curve is flat there. $f'' < 0$ means a peak and $f'' > 0$ a dip. If $f'' = 0$, check the slope on either side: if its sign doesn't change, it is neither, like $x^3$ at 0.
-
-### Integrals
-
-**The integral is the area under the curve:** cut it into thin strips, each $f(x)$ tall and $dx$ wide, and add them up. Area below the axis counts as negative.
-
-**The fundamental theorem of calculus** saves you from adding strips. If $F$ is any function whose derivative is $f$, then
-
-$$\int_a^b f(x)\,dx = F(b) - F(a)$$
-
-*Example:* the car's speed is $2t$, and $t^2$ has derivative $2t$. So in the first 3 seconds it goes $\int_0^3 2t\,dt = 3^2 - 0^2 = 9$ meters.
-
-**Why it works:** speed × a moment of time is the distance gone in that moment. Add up every moment, and you have the change in position.
-
-An integral with no limits, $\int f\,dx = F(x) + C$, means every function whose derivative is $f$. The constant $C$ is there because adding a constant doesn't change a slope.
-
-### Table of derivatives and integrals
-
-Read left to right to differentiate, and right to left to integrate (then add $C$).
-
-| Function | Derivative |
-|---|---|
-| $x^n$ | $nx^{n-1}$ |
-| $\dfrac{x^{n+1}}{n+1}$, for $n \ne -1$ | $x^n$ |
-| $\ln\lvert x\rvert$ | $1/x$ |
-| $e^{kx}$ | $ke^{kx}$ |
-| $a^x$, for $a > 0$ | $a^x\ln a$ |
-| $\sin x$ | $\cos x$ |
-| $\cos x$ | $-\sin x$ |
-| $\tan x$ | $1/\cos^2x$ |
-| $\arcsin x$ | $1/\sqrt{1-x^2}$ |
-| $\arctan x$ | $1/(1+x^2)$ |
-
-The trig rows need [[Math - Unit Circle and Euler's Identity#Unit circle|radians]].
-
-### Rules for combining functions
-
-| Rule | Formula | Example |
-|---|---|---|
-| Sums and constants | $(af + bg)' = af' + bg'$, for constants $a$ and $b$ | $(3x^2 + 5x)' = 6x + 5$ |
-| Product | $(fg)' = f'g + fg'$ | $(x\sin x)' = \sin x + x\cos x$ |
-| Quotient | $\left(\dfrac fg\right)' = \dfrac{f'g - fg'}{g^2}$ | $\left(\dfrac{x}{x+1}\right)' = \dfrac{1}{(x+1)^2}$ |
-| Chain (a function inside another) | $f(g(x))' = f'(g(x))\,g'(x)$ | $(\sin x^2)' = \cos(x^2)\cdot2x$ |
-| Substitution (chain rule backward) | $\displaystyle\int f(g(x))\,g'(x)\,dx = \int f(u)\,du$, with $u = g(x)$ | $\displaystyle\int 2x\cos(x^2)\,dx = \sin(x^2) + C$ |
-| By parts (product rule backward) | $\displaystyle\int fg'\,dx = fg - \int f'g\,dx$ | $\displaystyle\int xe^x\,dx = xe^x - e^x + C$ |
-
-**Why the chain rule multiplies:** if $u$ changes 3 times as fast as $x$, and $y$ changes 2 times as fast as $u$, then $y$ changes 6 times as fast as $x$.
-
-## Several variables
+## Scalar fields
 
 ### Partial derivatives
 
@@ -245,7 +169,7 @@ These hold for any smooth field:
 
 ## One theorem, five versions
 
-**The big theorems of calculus are all the same idea: add up a derivative over a region, and you get the field itself at the region's edge.** Only the kind of region changes, starting with the [[#Integrals|fundamental theorem of calculus]], where the region is a line and its edge is two points.
+**The big theorems of calculus are all the same idea: add up a derivative over a region, and you get the field itself at the region's edge.** Only the kind of region changes, starting with the fundamental theorem of calculus, where the region is a line and its edge is two points.
 
 | Theorem | Region → its edge | Derivative inside = field at the edge |
 |---|---|---|
@@ -280,8 +204,7 @@ The single theorem behind all five is called the **generalized Stokes theorem**.
 
 ## Sources
 
-- [Calculus Volume 1: derivatives](https://openstax.org/books/calculus-volume-1/pages/3-key-equations), [peaks and dips](https://openstax.org/books/calculus-volume-1/pages/4-key-concepts) and [the fundamental theorem](https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus), OpenStax
-- [Table of derivatives](https://openstax.org/books/calculus-volume-2/pages/b-table-of-derivatives), OpenStax
+- [The fundamental theorem of calculus](https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus), OpenStax
 - [The directional derivative and the gradient](https://www-users.cse.umn.edu/~nykamp/m2374/readings/directderiv), University of Minnesota
 - [Peaks, dips and saddles](https://openstax.org/books/calculus-volume-3/pages/4-7-maxima-minima-problems) and [Lagrange multipliers](https://openstax.org/books/calculus-volume-3/pages/4-8-lagrange-multipliers), OpenStax
 - [What the multiplier means](https://mjo.osborne.economics.utoronto.ca/index.php/tutorial/index/1/35), Martin Osborne, University of Toronto
