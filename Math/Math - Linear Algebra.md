@@ -10,18 +10,11 @@ written_by: ai
 
 $$A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$$
 
-This $A$ sends $(1, 0)$ to its first column, $(2, 1)$, and $(0, 1)$ to its second, $(1, 2)$. Everything else follows.
+This $A$ sends $(1, 0)$ to its first column, $(2, 1)$, and $(0, 1)$ to its second, $(1, 2)$. The rest of the grid follows.
 
 ![[linear-algebra-transformation.png|650]]
 
-| Idea | What it tells you | For $A$ above |
-|---|---|---|
-| [[#Determinant]] | How much areas grow | 3 |
-| [[#Solving equations\|Inverse]] | How to undo the movement | $\frac13\begin{bmatrix} 2 & -1 \\ -1 & 2 \end{bmatrix}$ |
-| [[#Solving equations\|Rank]] | How many dimensions survive | 2 |
-| [[#Eigenvectors]] | Which directions only stretch | $(1, 1)$ by 3, $(1, -1)$ by 1 |
-
-## Multiplying
+## Multiplying matrices
 
 **Matrix × vector mixes the columns.** The vector says how much of each to take:
 
@@ -29,13 +22,25 @@ $$\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}\begin{bmatrix} 2 \\ 1 \end{bmatri
 
 **Matrix × matrix does one movement after another, right to left.** $AB$ means $B$ first, then $A$. Order matters: turn $(1, 0)$ a quarter turn counterclockwise, then double widths, and you get $(0, 1)$. Double first, then turn, and you get $(0, 2)$.
 
-**By hand:** the entry in row $i$, column $j$ of $AB$ is the dot product of row $i$ of $A$ with column $j$ of $B$. So $A$ needs as many columns as $B$ has rows.
-
-### Dot product
+## Dot product
 
 $$a \cdot b = a_1b_1 + a_2b_2 + \dots = |a||b|\cos\theta$$
 
 **It measures how far two vectors point the same way.** $|a|$ is the length of $a$ and $\theta$ the angle between them. Zero means a right angle. [[Computation - Equations#Attention|Attention]] uses it to score how well words match.
+
+**It is also how you multiply matrices by hand:** the entry in row $i$, column $j$ of $AB$ is the dot product of row $i$ of $A$ with column $j$ of $B$. So $A$ needs as many columns as $B$ has rows.
+
+## Matrices worth recognizing
+
+The **transpose** $A^T$ is $A$ with its rows and columns swapped.
+
+| Matrix | What defines it | What it does |
+|---|---|---|
+| Identity, $I$ | 1s on the main diagonal, 0s elsewhere | Moves nothing |
+| Diagonal | 0s off the main diagonal | Stretches along the axes |
+| Rotation | $\begin{bmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{bmatrix}$ | Turns counterclockwise by $\theta$ |
+| Orthogonal | $Q^TQ = I$ | Rotates or reflects, keeping lengths and angles |
+| Symmetric | $A^T = A$ | Stretches along directions at right angles to each other |
 
 ## Determinant
 
@@ -43,19 +48,23 @@ $$\det\begin{bmatrix} a & b \\ c & d \end{bmatrix} = ad - bc$$
 
 **The factor by which areas grow, or volumes in 3D.** For $A$ it is $2 \times 2 - 1 \times 1 = 3$. Negative means space was also flipped, like a mirror image. Zero means it was squashed flat, and no movement can undo that.
 
+## Inverse
+
+**The inverse $A^{-1}$ undoes $A$, so $A^{-1}A = I$.** It exists only when the determinant isn't 0. For a 2 × 2 matrix:
+
+$$\begin{bmatrix} a & b \\ c & d \end{bmatrix}^{-1} = \frac{1}{ad-bc}\begin{bmatrix} d & -b \\ -c & a \end{bmatrix} \qquad A^{-1} = \frac13\begin{bmatrix} 2 & -1 \\ -1 & 2 \end{bmatrix}$$
+
 ## Solving equations
 
-A set of linear equations asks which $x$ lands on $b$:
+**A set of linear equations asks which $x$ lands on $b$:**
 
 $$\begin{aligned} 2x_1 + x_2 &= 5 \\ x_1 + 2x_2 &= 4 \end{aligned} \quad\text{is}\quad Ax = b, \quad\text{so}\quad x = A^{-1}b = \begin{bmatrix} 2 \\ 1 \end{bmatrix}$$
 
-The **inverse** $A^{-1}$ undoes $A$. For a 2 × 2 matrix:
-
-$$\begin{bmatrix} a & b \\ c & d \end{bmatrix}^{-1} = \frac{1}{ad-bc}\begin{bmatrix} d & -b \\ -c & a \end{bmatrix}$$
-
 For anything larger, computers use elimination instead: subtract multiples of one equation from the others until each unknown can be read off. It is faster and more accurate than finding the inverse.
 
-**The columns decide how many solutions there are.** The points $A$ can reach are its **column space**, and the number of dimensions they fill is its **rank**. For a square matrix:
+### How many solutions
+
+The points a matrix can reach are its **column space**, and the number of dimensions they fill is its **rank**. $A$ reaches the whole plane, so its rank is 2. For a square matrix:
 
 | Determinant | Is $b$ in the column space? | Solutions |
 |---|---|---|
@@ -63,11 +72,13 @@ For anything larger, computers use elimination instead: subtract multiples of on
 | 0 | Yes | Infinitely many |
 | 0 | No | None |
 
+### Least squares
+
 **More equations than unknowns** usually means no exact solution, as when fitting a line to many points. The closest $x$, with the smallest squared error, solves
 
 $$A^TAx = A^Tb$$
 
-where $A^T$ is $A$ with its rows and columns swapped. This is **least squares**, the method behind [[Statistics - Linear Regression]]. It has one answer as long as no column of $A$ is a mix of the others.
+This is the method behind [[Statistics - Linear Regression]]. It has one answer as long as no column of $A$ is a mix of the others.
 
 ## Eigenvectors
 
@@ -79,7 +90,7 @@ $$Av = \lambda v$$
 
 **To find them, look for the $\lambda$ that makes $\det(A - \lambda I) = 0$.** Here is why:
 
-1. On an eigenvector, $A$ does the same as multiplying by $\lambda$. Subtract the two and nothing is left: $(A - \lambda I)v = 0$. $I$ is the identity, the matrix that moves nothing, so $\lambda I$ just multiplies by $\lambda$.
+1. On an eigenvector, $A$ does the same as multiplying by $\lambda$. Subtract the two and nothing is left: $(A - \lambda I)v = 0$. $\lambda I$ is the matrix that just multiplies by $\lambda$.
 2. So $A - \lambda I$ sends $v$ to 0, and with it every multiple of $v$. A whole line collapses to a point.
 3. A plane that loses a direction is squashed onto a line, or onto a point if it loses both. Neither has any area.
 4. The determinant is the factor areas grow by, so it must be 0.
@@ -99,15 +110,6 @@ Putting each back in gives $v = (1, 1)$ and $(1, -1)$, the two directions drawn 
 **Why they matter:** along an eigenvector, a matrix is just a number. Apply $A$ ten times and $(1, 1)$ grows by $3^{10}$. So a repeated process can grow if any eigenvalue has size $|\lambda|$ above 1, and dies out if all are below 1.
 
 A quarter turn leaves no direction in place, so it has no real eigenvectors. Its eigenvalues are $\pm i$, the same $i$ that means a quarter turn in [[Math - Unit Circle and Euler's Identity#Euler's identity|Euler's identity]].
-
-## Matrices worth recognizing
-
-| Matrix | What defines it | What it does |
-|---|---|---|
-| Diagonal | Zero off the main diagonal | Stretches along the axes |
-| Rotation | $\begin{bmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{bmatrix}$ | Turns counterclockwise by $\theta$ |
-| Orthogonal | $Q^TQ = I$ | Rotates or reflects, keeping lengths and angles |
-| Symmetric | $A^T = A$ | Stretches along eigenvectors at right angles |
 
 ## Singular value decomposition (SVD)
 
