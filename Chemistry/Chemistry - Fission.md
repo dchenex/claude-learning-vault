@@ -1,7 +1,7 @@
 ---
 tags: [explained, chemistry, nuclear]
 updated: 2026-12-30
-summary: Why splitting a heavy nucleus releases energy, how a chain reaction keeps going, and what affects criticality
+summary: Why splitting a heavy nucleus releases energy, what keeps a chain reaction going, which materials can be used, and how reactors are built and controlled
 written_by: ai
 ---
 # Chemistry - Fission
@@ -49,7 +49,63 @@ Critical mass is not one fixed number. Anything that changes how many neutrons e
 | Absorbers | Removing them | Boron or cadmium, for example, soaks up neutrons |
 | Temperature | Cooler fuel | Hot fuel expands, and its uranium-238 absorbs more neutrons |
 
+## Fissile materials
+
+**Fissile** means a slow neutron can split it, so it can keep a chain reaction going. Each splits in many ways, so these reactions are one example each, with $n$ for a neutron:
+
+| Material | Where it comes from | Example reaction | Neutrons released, on average |
+|---|---|---|---|
+| Uranium-235 | Mined: 0.7% of natural uranium | $^{235}\text{U} + n \to {}^{141}\text{Ba} + {}^{92}\text{Kr} + 3n$ | 2.5 |
+| Plutonium-239 | Made from uranium-238 | $^{239}\text{Pu} + n \to {}^{134}\text{Xe} + {}^{103}\text{Zr} + 3n$ | 2.9 |
+| Uranium-233 | Made from thorium-232 | $^{233}\text{U} + n \to {}^{137}\text{Xe} + {}^{94}\text{Sr} + 3n$ | 2.5 |
+
+All three release about 200 MeV per split. The top numbers balance: $235 + 1 = 141 + 92 + 3$.
+
+**Fertile** materials can't keep a chain going, but turn fissile after absorbing a neutron. Two [[Chemistry - Nuclide Chart and Decay#Decay moves|beta decays]] each turn a neutron into a proton:
+
+$$^{238}\text{U} + n \to {}^{239}\text{U} \xrightarrow{\beta^-} {}^{239}\text{Np} \xrightarrow{\beta^-} {}^{239}\text{Pu}$$
+
+$$^{232}\text{Th} + n \to {}^{233}\text{Th} \xrightarrow{\beta^-} {}^{233}\text{Pa} \xrightarrow{\beta^-} {}^{233}\text{U}$$
+
+This happens in every uranium reactor. Plutonium made in the fuel ends up giving about a third of the energy.
+
+## Reactor design
+
+**A reactor is a way to boil water.** Fission heats the core, a coolant carries the heat away, and steam turns a turbine. This is a pressurized water reactor, the most common kind:
+
+![[fission-reactor.png|700]]
+
+| Part | Job |
+|---|---|
+| Fuel | Uranium oxide pellets stacked in metal tubes, usually enriched to 3.5 to 5% uranium-235 |
+| Moderator | Slows neutrons so they split more uranium-235 |
+| Coolant | Carries heat out of the core. In most reactors, the same water is also the moderator. |
+| Control rods | Absorb neutrons. Pushed in, they slow or stop the reaction. |
+| Containment | Thick concrete and steel that keeps radioactive material in if something breaks |
+
+About a third of the heat becomes electricity. [[Engineering - Thermodynamics]] explains why it can't all be used.
+
+### Main types
+
+| Type | Moderator | Coolant | What sets it apart |
+|---|---|---|---|
+| Pressurized water (PWR) | Water | Water | 150 atmospheres keep the water liquid at 325 °C. It boils a separate loop, so the turbine's steam never touches the core. |
+| Boiling water (BWR) | Water | Water | Water boils in the core and drives the turbine directly. Simpler, but the turbine needs shielding. |
+| Heavy water (CANDU) | Heavy water | Heavy water | Heavy water, made with deuterium, absorbs few neutrons, so natural uranium works without enrichment |
+| Gas-cooled (AGR) | Graphite | Carbon dioxide | Runs hotter, so about 41% of the heat becomes electricity |
+| RBMK (Chernobyl) | Graphite | Water | If the water boils away, the graphite keeps moderating, so the reaction can speed up |
+| Fast reactor | None | Liquid sodium | Uses fast neutrons, and can make more plutonium-239 than it burns |
+
+### Keeping it under control
+
+- **Late neutrons give time to react.** Most neutrons come out at the instant of the split, but 0.66% come seconds to a minute later, from the pieces. Reactors run so that $k$ reaches 1 only with their help, so power changes slowly enough to steer.
+- **Most designs slow themselves down.** Hotter fuel absorbs more neutrons without splitting. In water-moderated reactors, boiling also removes moderator. Both lower $k$.
+- **Heat doesn't stop at shutdown.** The pieces are radioactive and keep decaying: about 6.5% of full power at first, 1.5% after an hour and 0.4% after a day. So a stopped reactor still needs cooling. At Fukushima the pumps lost power, and cores melted.
+
 ## Sources
 
 - [Fission](https://openstax.org/books/college-physics-ap-courses-2e/pages/32-6-fission), OpenStax College Physics
 - [Critical mass](https://en.wikipedia.org/wiki/Critical_mass) and [nuclear chain reaction](https://en.wikipedia.org/wiki/Nuclear_chain_reaction), Wikipedia
+- [Physics of nuclear energy](https://world-nuclear.org/information-library/nuclear-fuel-cycle/introduction/physics-of-nuclear-energy) and [nuclear power reactors](https://world-nuclear.org/information-library/nuclear-power-reactors/overview/nuclear-power-reactors), World Nuclear Association
+- [Uranium-233](https://en.wikipedia.org/wiki/Uranium-233), [plutonium-239](https://en.wikipedia.org/wiki/Plutonium-239) and [decay heat](https://en.wikipedia.org/wiki/Decay_heat), Wikipedia
+- Still without a source: the example reactions for plutonium-239 and uranium-233 (their numbers balance), and uranium-233's 2.5 neutrons
