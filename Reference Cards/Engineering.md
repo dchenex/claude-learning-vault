@@ -2,7 +2,7 @@
 tags: [reference-card, engineering, physics, frozen]
 card: 1
 side: back
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # Engineering
@@ -17,4 +17,5 @@ Card 1, back. Front: [[Physics and Math]].
 - [[Engineering - Materials|Materials]]
 - [[Engineering - Physics Equations|Physics Equations]]
 - [[Engineering - Thermodynamics|Thermodynamics]]
+- [[Engineering - Engine Cycles|Engine Cycles]]
 - [[Engineering - Units and Reference Values|Units and Reference Values]]
