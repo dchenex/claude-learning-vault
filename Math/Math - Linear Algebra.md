@@ -1,7 +1,7 @@
 ---
 tags: [math]
 updated: 2026-12-30
-summary: Matrices as movements of space, and what products, determinants, inverses, rank, eigenvectors and the SVD mean
+summary: Matrices as movements of space, and what products, determinants, inverses and rank mean
 written_by: ai
 ---
 # Math - Linear Algebra
@@ -21,7 +21,8 @@ The picture multiplies every point of the F by $A$. It gets bigger and slanted:
 | [[#Determinant]] | How much areas grow | 3 |
 | [[#Inverse]] | How to undo the movement | $\frac13\begin{bmatrix} 2 & -1 \\ -1 & 2 \end{bmatrix}$ |
 | [[#How many solutions\|Rank]] | How many dimensions survive | 2 |
-| [[#Eigenvectors]] | Which directions only stretch | $(1, 1)$ by 3, $(1, -1)$ by 1 |
+| [[Math - Eigenvectors\|Eigenvectors]] | Which directions only stretch | $(1, 1)$ by 3, $(1, -1)$ by 1 |
+| [[Math - Singular Value Decomposition\|SVD]] | Which turns and stretches it is made of | Turn 45° clockwise, stretch by 3 and 1, turn back |
 
 ## Multiplying matrices
 
@@ -91,48 +92,8 @@ $$A^TAx = A^Tb$$
 
 This is the method behind [[Statistics - Linear Regression]]. It has one answer as long as no column of $A$ is a mix of the others.
 
-## Eigenvectors
-
-$$Av = \lambda v$$
-
-**An eigenvector $v$ stays on its own line, and its eigenvalue $\lambda$ is how much it stretches.** A negative $\lambda$ reverses it. The zero vector doesn't count. Here $A$ triples $(1, 1)$ and leaves $(1, -1)$ unchanged, but turns $(1, 0)$, which isn't an eigenvector:
-
-![[linear-algebra-eigenvectors.png|650]]
-
-**To find them, look for the $\lambda$ that makes $\det(A - \lambda I) = 0$.** Here is why:
-
-1. On an eigenvector, $A$ does the same as multiplying by $\lambda$. Subtract the two and nothing is left: $(A - \lambda I)v = 0$. $\lambda I$ is the matrix that just multiplies by $\lambda$.
-2. So $A - \lambda I$ sends $v$ to 0, and with it every multiple of $v$. A whole line collapses to a point.
-3. A plane that loses a direction is squashed onto a line, or onto a point if it loses both. Neither has any area.
-4. The determinant is the factor areas grow by, so it must be 0.
-
-For $\lambda = 3$, $A - 3I = \begin{bmatrix} -1 & 1 \\ 1 & -1 \end{bmatrix}$ does exactly that:
-
-![[linear-algebra-zero-determinant.png|600]]
-
-For most values of $\lambda$ the unit square keeps some area, so only 0 reaches 0 and there is no eigenvector. Setting the determinant to 0 picks out the values that work:
-
-$$\det\begin{bmatrix} 2-\lambda & 1 \\ 1 & 2-\lambda \end{bmatrix} = (2-\lambda)^2 - 1 = 0 \quad\Rightarrow\quad \lambda = 3 \text{ or } 1$$
-
-Putting each back in gives $v = (1, 1)$ and $(1, -1)$, the two directions drawn at the start of this section.
-
-**Check:** eigenvalues multiply to the determinant ($3 \times 1 = 3$) and add up to the trace, the sum of the main diagonal ($2 + 2 = 4$).
-
-**Why they matter:** along an eigenvector, a matrix is just a number. Apply $A$ ten times and $(1, 1)$ grows by $3^{10}$. So a repeated process can grow if any eigenvalue has size $|\lambda|$ above 1, and dies out if all are below 1.
-
-A quarter turn leaves no direction in place, so it has no real eigenvectors. Its eigenvalues are $\pm i$, the same $i$ that means a quarter turn in [[Math - Unit Circle and Euler's Identity#Euler's identity|Euler's identity]].
-
-## Singular value decomposition (SVD)
-
-$$A = U\Sigma V^T$$
-
-**Every matrix is a rotation, a stretch along the axes, then another rotation.** $U$ and $V$ are orthogonal, so either may also reflect. $\Sigma$ is diagonal and holds the stretches, called singular values, which are never negative. Unlike eigenvectors, this works for any matrix, even one that isn't square.
-
-Keeping only the largest singular values gives the closest matrix of lower rank. That is how the SVD compresses images and finds the main trends in data (principal component analysis).
-
 ## Sources
 
 - [Linear transformations](https://www.3blue1brown.com/lessons/linear-transformations) and [The determinant](https://3blue1brown.com/lessons/determinant), 3Blue1Brown
 - [Interactive Linear Algebra](https://textbooks.math.gatech.edu/ila/), Margalit and Rabinoff, a free textbook covering most of this
-- [Singular value decomposition](https://en.wikipedia.org/wiki/Singular_value_decomposition), Wikipedia
 - [Orthogonal and symmetric matrices](https://mathbooks.unl.edu/LinearAlgebra/Section-Orthogonal-Matrices-and-Symmetric-Matrices.html), University of Nebraska–Lincoln
