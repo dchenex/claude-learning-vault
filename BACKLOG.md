@@ -4,7 +4,7 @@ updated: 2026-12-30
 summary: Checklist of notes and topics to add to the vault later.
 written_by: ai
 ---
-# Backlog
+# BACKLOG
 
 Notes and topics to add to the vault later.
 
