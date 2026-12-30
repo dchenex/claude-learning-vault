@@ -1,35 +1,64 @@
 ---
 tags: [explained, engineering, physics]
 updated: 2026-12-30
-summary: Specific and latent heat, the three laws of thermodynamics, why heat flows from hot to cold, the best efficiency an engine can have, and the heat transfer equations
+summary: What each heat property of a material means, with charts and values, the heat transfer equations, the three laws of thermodynamics, why heat flows from hot to cold, and the best efficiency an engine can have
 written_by: ai
 ---
 # Engineering - Thermodynamics
 
 ## Heat
 
-**Heat** is energy that moves because of a temperature difference. Adding it to a material either warms it or changes its state:
+**Heat** is energy that moves because of a temperature difference. When a material is heated, each of these properties controls one part of what happens:
 
-| | What it is | Equation | Water |
-|---|---|---|---|
-| Specific heat, $c$ | Heat to warm 1 kg by 1 °C | $Q = mc\,\Delta T$ | 4.18 kJ/(kg·°C) |
-| Latent heat of fusion, $L_f$ | Heat to melt 1 kg, with no temperature change | $Q = mL_f$ | 334 kJ/kg |
-| Latent heat of vaporization, $L_v$ | Heat to boil 1 kg, with no temperature change | $Q = mL_v$ | 2,265 kJ/kg |
+![[heat-properties.png|650]]
 
-$Q$ is the heat, $m$ the mass and $\Delta T$ the temperature change. Freezing and condensing give the same latent heat back.
+| Property | Equation | Meaning |
+|---|---|---|
+| Specific heat, $c$ | $Q = mc\,\Delta T$ | Heat $Q$ to warm mass $m$ by $\Delta T$ |
+| Latent heat, $L$ | $Q = mL$ | Heat to melt or boil mass $m$, with no temperature change |
+| Conductivity, $k$ | See heat transfer below | How easily heat passes through |
+| Diffusivity, $\alpha$ | $\alpha = \dfrac{k}{\rho c}$ | How fast warmth spreads, where $\rho$ is density |
+| Expansion, $\alpha_L$ | $\Delta \ell = \alpha_L \ell\,\Delta T$ | How much a length $\ell$ grows |
+| Emissivity, $\varepsilon$ | See heat transfer below | How well a surface radiates, from 0 to 1 |
 
-**Why the temperature stops rising:** in melting and boiling, the heat goes into pulling molecules apart instead of speeding them up. Boiling separates them completely, so it takes far more. Warming 1 kg of water from 0 to 100 °C takes 418 kJ, and boiling it away takes over 5 times that.
+### One material as it heats up
 
-| Material | Specific heat, kJ/(kg·°C) |
-|---|---|
-| Water | 4.18 |
-| Ice | 2.05 |
-| Steam | 2.03 |
-| Air | 1.01 |
-| Aluminum | 0.90 |
-| Concrete | 0.88 |
-| Steel | 0.47 |
-| Copper | 0.39 |
+![[heating-curve.png|650]]
+
+The slopes show specific heat, the flat parts show latent heat, and their heights are the melting and boiling points. While it melts or boils, the heat pulls molecules apart instead of speeding them up. Boiling separates them completely, so it takes over 5 times the heat of warming the water from 0 to 100 °C. Freezing and condensing give the same latent heat back.
+
+### Materials compared
+
+![[heat-materials.png|650]]
+
+**The diagonals are $\rho c$,** the heat needed to warm a cubic meter by 1 °C. Solids and liquids all fall in a narrow band, so whatever conducts well usually warms through fast too. Air barely conducts, but there is so little of it to warm that it still changes temperature quickly.
+
+**Time to warm through** is roughly $t \approx \ell^2/\alpha$ for a thickness $\ell$. For 10 cm of copper that is about 90 seconds, and for 10 cm of glass about 8 hours. Twice as thick takes four times as long.
+
+| Material | $k$, W/(m·K) | $c$, kJ/(kg·°C) | $\alpha$, mm²/s | $\alpha_L$, millionths per °C | $\varepsilon$ | Melts at, °C | $L$ to melt, kJ/kg |
+|---|---|---|---|---|---|---|---|
+| Copper | 401 | 0.39 | 111 | 17 | 0.04 polished, 0.87 oxidized | 1,085 | 209 |
+| Aluminum | 237 | 0.90 | 97 | 23 | 0.04 polished, 0.2 oxidized | 660 | 397 |
+| Carbon steel | 43 | 0.47 | 12 | 11 | 0.06 polished (iron) | 1,538 (iron) | 247 (iron) |
+| Stainless steel | 16 | – | 4.2 | 17 | – | – | – |
+| Concrete | 1.3 | 0.88 | 0.6 | 12 | 0.91 | – | – |
+| Glass | 0.8 | 0.84 | 0.34 | 8.5 | 0.95 | Softens gradually | – |
+| Water | 0.6 | 4.18 | 0.14 | – | 0.96 | 0 | 334 |
+| Pine | 0.1 | – | 0.08 | 3.5 along the grain (fir) | – | Burns | – |
+| Air | 0.026 | 1.01 | 19 | – | – | – | – |
+
+These are typical values near room temperature. Alloys, concrete and wood vary a lot.
+
+### Heat transfer
+
+$\dot{Q}$ is the heat moved per second, in watts, through or from an area $A$.
+
+| Type | Equation | Symbols |
+|---|---|---|
+| Conduction | $\dot{Q} = \dfrac{kA(T_\text{hot} - T_\text{cold})}{\ell}$ | $k$: thermal conductivity, W/(m·K)<br>$\ell$: thickness |
+| Convection | $\dot{Q} = hA(T_\text{surface} - T_\text{fluid})$ | $h$: heat transfer coefficient, W/(m²·K) |
+| Radiation | $\dot{Q} = \varepsilon\sigma A(T_\text{surface}^4 - T_\text{surroundings}^4)$ | $\varepsilon$: emissivity, 0 to 1<br>$\sigma = 5.67 \times 10^{-8}$ W/(m²·K⁴)<br>$T$ in kelvin |
+| Several in a row, such as wall layers | $\dot{Q} = \dfrac{T_\text{hot} - T_\text{cold}}{R_1 + R_2 + \dots}$ | $R$: thermal resistance, K/W<br>Conduction: $R = \ell/(kA)$<br>Convection: $R = 1/(hA)$ |
 
 ## Laws of thermodynamics
 
@@ -63,20 +92,9 @@ A perfect crystal at absolute zero (−273 °C) has only one arrangement, and $\
 
 [[Statistics - Entropy]] links entropy to information.
 
-## Heat transfer
-
-$\dot{Q}$ is the heat moved per second, in watts, through or from an area $A$.
-
-| Type | Equation | Symbols |
-|---|---|---|
-| Conduction | $\dot{Q} = \dfrac{kA(T_\text{hot} - T_\text{cold})}{L}$ | $k$: thermal conductivity, W/(m·K)<br>$L$: thickness |
-| Convection | $\dot{Q} = hA(T_\text{surface} - T_\text{fluid})$ | $h$: heat transfer coefficient, W/(m²·K) |
-| Radiation | $\dot{Q} = \varepsilon\sigma A(T_\text{surface}^4 - T_\text{surroundings}^4)$ | $\varepsilon$: emissivity, 0 to 1<br>$\sigma = 5.67 \times 10^{-8}$ W/(m²·K⁴)<br>$T$ in kelvin |
-| Several in a row, such as wall layers | $\dot{Q} = \dfrac{T_\text{hot} - T_\text{cold}}{R_1 + R_2 + \dots}$ | $R$: thermal resistance, K/W<br>Conduction: $R = L/(kA)$<br>Convection: $R = 1/(hA)$ |
-
 ## Sources
 
 - [The four laws of thermodynamics](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_\(Physical_and_Theoretical_Chemistry\)/Thermodynamics/The_Four_Laws_of_Thermodynamics), LibreTexts
 - [Classical thermodynamics](https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S4.html), David Tong, Cambridge
-- [Latent heat](https://en.wikipedia.org/wiki/Latent_heat) and [specific heat values](https://en.wikipedia.org/wiki/Table_of_specific_heat_capacities), Wikipedia
+- Property values: [conductivity](https://en.wikipedia.org/wiki/List_of_thermal_conductivities), [specific heat](https://en.wikipedia.org/wiki/Table_of_specific_heat_capacities), [diffusivity](https://en.wikipedia.org/wiki/Thermal_diffusivity), [expansion](https://en.wikipedia.org/wiki/Thermal_expansion), [emissivity](https://en.wikipedia.org/wiki/Emissivity), [latent heat](https://en.wikipedia.org/wiki/Latent_heat), [copper](https://en.wikipedia.org/wiki/Copper), [aluminum](https://en.wikipedia.org/wiki/Aluminium) and [iron](https://en.wikipedia.org/wiki/Iron), Wikipedia. The diffusivity of concrete is worked out from its other values.
 - [Thermal conduction](https://en.wikipedia.org/wiki/Thermal_conduction), [Newton's law of cooling](https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling) and [Stefan–Boltzmann law](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law), Wikipedia
