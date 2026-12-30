@@ -1,6 +1,6 @@
 ---
 tags: [statistics, probability]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: How to update a belief when new evidence arrives, with a medical test example
 ---
 # Statistics - Bayes' Theorem
@@ -60,4 +60,4 @@ You test positive on two equally accurate, independent tests. How likely are you
 > [!success]- Answer
 > About 77%. The odds become $18 \times 18 = 324$ to 99, and $\frac{324}{324+99} = 76.6\%$.
 
-Used in [[Statistics - Monty Hall Problem]] and [[Statistics - Empirical Bayes]]. Part of [[Statistics - Overview]].
+Used in [[Statistics - Monty Hall Problem]] and [[Statistics - Empirical Bayes]].

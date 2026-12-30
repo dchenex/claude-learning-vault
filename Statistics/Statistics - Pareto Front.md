@@ -1,6 +1,6 @@
 ---
 tags: [statistics, optimization, decisions]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: How to find the options worth considering when goals trade off
 ---
 # Statistics - Pareto Front
@@ -35,4 +35,4 @@ Choosing between New and Matt's is up to you.
 
 - [Pareto front](https://en.wikipedia.org/wiki/Pareto_front)
 
-The [[Statistics - 80-20 Rule|80-20 rule]] is a different idea named after the same economist, Vilfredo Pareto. Part of [[Statistics - Overview]].
+The [[Statistics - 80-20 Rule|80-20 rule]] is a different idea named after the same economist, Vilfredo Pareto.

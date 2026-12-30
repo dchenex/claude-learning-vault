@@ -56,5 +56,3 @@ A triple 17 miss costs 85% as much but adds under 2% as much, because pros rarel
 - **Expecting it to happen.** A die averages 3.5 and never rolls it.
 - **Ignoring the spread.** A good average doesn't help if one bad result takes you out of the game.
 - **Averaging averages.** Weight each group's average by its size.
-
-Part of [[Statistics - Overview]].

@@ -1,6 +1,6 @@
 ---
 tags: [statistics, probability, machine-learning]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: How to turn a list of scores into probabilities, and what temperature does
 ---
 # Statistics - Softmax
@@ -49,5 +49,3 @@ Language models use softmax to turn match scores between words into weights that
 ## Sources
 
 - [Attention Is All You Need](https://arxiv.org/abs/1706.03762), section 3.2.1
-
-Part of [[Statistics - Overview]].

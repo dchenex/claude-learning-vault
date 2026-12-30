@@ -1,6 +1,6 @@
 ---
 tags: [statistics, probability, puzzles]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: Why switching doors wins 2 times in 3, explained three ways
 ---
 # Statistics - Monty Hall Problem
@@ -50,5 +50,3 @@ What you saw is door 3 opening on a goat, then an offer to switch. A is the chan
 ## Sources
 
 - [Monty Hall problem](https://en.wikipedia.org/wiki/Monty_Hall_problem)
-
-Part of [[Statistics - Overview]].

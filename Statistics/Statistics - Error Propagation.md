@@ -79,4 +79,4 @@ So $N$ could easily be 18 times larger or smaller. For 95% confidence, the facto
 
 - [NIST, combining uncertainty components](https://pml.nist.gov/cuu/Uncertainty/combination.html)
 
-Related: [[Statistics - Linear Regression]], [[Engineering - Structures]] (cantilever deflection). Part of [[Statistics - Overview]].
+Related: [[Statistics - Linear Regression]], [[Engineering - Structures]] (cantilever deflection).

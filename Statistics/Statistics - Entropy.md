@@ -58,5 +58,3 @@ Boltzmann's constant, $k=1.38\times10^{-23}$ joules per kelvin, converts to phys
 ## Sources
 
 - [Entropy (information theory)](https://en.wikipedia.org/wiki/Entropy_(information_theory))
-
-Part of [[Statistics - Overview]].

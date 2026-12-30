@@ -1,6 +1,6 @@
 ---
 tags: [statistics, decisions]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: When a few causes produce most of the effect, and how to check whether your data does this
 ---
 # Statistics - 80-20 Rule
@@ -29,4 +29,4 @@ In Spotispy, 80% was out of reach. Every artist has at least one song, so the bo
 
 - [Pareto principle](https://en.wikipedia.org/wiki/Pareto_principle)
 
-The [[Statistics - Pareto Front|Pareto front]] is a different idea named after the same person. Part of [[Statistics - Overview]].
+The [[Statistics - Pareto Front|Pareto front]] is a different idea named after the same person.

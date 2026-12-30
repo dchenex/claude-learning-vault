@@ -1,6 +1,6 @@
 ---
 tags: [statistics, estimation]
-updated: 2026-12-28
+updated: 2026-12-29
 summary: Improving many noisy averages by pulling each one toward the group average
 ---
 # Statistics - Empirical Bayes
@@ -73,5 +73,3 @@ The standings fit pure luck. That doesn't prove everyone is equally good, only t
 
 - [Efron and Morris, Stein's Paradox in Statistics (1977)](https://www.gwern.net/doc/statistics/bayes/1977-efron.pdf)
 - [Haugh and Wang, skill models for professional darts players](https://arxiv.org/abs/2302.10750v3), used in [[Dartboard Layout Comparison]]
-
-Part of [[Statistics - Overview]].
