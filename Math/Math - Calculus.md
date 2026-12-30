@@ -6,7 +6,7 @@ written_by: ai
 ---
 # Math - Calculus
 
-**Calculus answers two questions: how fast is something changing (the derivative), and how much has it added up to (the integral). Each undoes the other.** Vector calculus asks the same questions about things spread through space, such as temperature or wind.
+**Calculus answers two questions: how fast is something changing (the derivative), and how much has it added up to (the integral). Each undoes the other.** Vector calculus asks the same questions about things spread through space, such as temperature or wind. One symbol, [[#Del|del]] ($\nabla$), ties those tools together.
 
 | Tool | Symbol | What it tells you | Takes → gives |
 |---|---|---|---|
@@ -134,11 +134,28 @@ In other coordinates, a tiny patch changes size from place to place. A polar pat
 
 ## Vector fields
 
-**Treat $\nabla$ as an arrow made of derivatives, $\left(\frac{\partial}{\partial x}, \frac{\partial}{\partial y}, \frac{\partial}{\partial z}\right)$.** Multiply a scalar field by it for the gradient. Dot it with a vector field $\mathbf{F} = (F_x, F_y, F_z)$ for divergence, and cross it with one for curl.
-
 Picture $\mathbf{F}$ as the velocity of flowing water. The yellow cross is a tiny paddle wheel, and the yellow arrow is the way it turns:
 
 ![[calculus-divergence-and-curl.png|800]]
+
+### Del
+
+**Del, $\nabla$ (also called nabla), is an arrow made of derivatives, waiting for something to act on:**
+
+$$\nabla = \left(\frac{\partial}{\partial x},\ \frac{\partial}{\partial y},\ \frac{\partial}{\partial z}\right)$$
+
+It has no value on its own. Treat it like an ordinary arrow, and one symbol gives you all four tools:
+
+| Do this with $\nabla$ | Write | Get |
+|---|---|---|
+| Multiply a scalar field by it | $\nabla f$ | [[#Gradient]] |
+| Dot it with a vector field | $\nabla\cdot\mathbf{F}$ | [[#Divergence]] |
+| Cross it with a vector field | $\nabla\times\mathbf{F}$ | [[#Curl]] |
+| Dot it with itself, then apply it to a scalar field | $\nabla^2 f$ | [[#Laplacian]] |
+
+**The formulas below follow from this.** With $\mathbf{F} = (F_x, F_y, F_z)$, the dot product multiplies matching parts and adds them, so $\frac{\partial}{\partial x}$ meets $F_x$, and so on. The cross product pairs parts that don't match. Its $x$ part is $a_yb_z - a_zb_y$, so curl's is $\frac{\partial F_z}{\partial y} - \frac{\partial F_y}{\partial z}$. For the next part, step every letter along: $x \to y \to z \to x$.
+
+**One difference:** order matters. $\nabla\cdot\mathbf{F}$ is a number at each point, but $\mathbf{F}\cdot\nabla$ is still waiting for something to act on.
 
 ### Divergence
 
