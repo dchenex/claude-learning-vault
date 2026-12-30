@@ -1,7 +1,7 @@
 ---
 tags: [explained, math]
 updated: 2026-12-30
-summary: Del and its four tools (divergence, curl, gradient and Laplacian), and the one idea behind the big theorems
+summary: Del and its four tools (gradient, divergence, curl and Laplacian), and the one idea behind the big theorems
 written_by: ai
 ---
 # Math - Vector Calculus
@@ -10,10 +10,11 @@ written_by: ai
 
 | Tool | Symbol | What it tells you | Takes → gives |
 |---|---|---|---|
-| [[#Del\|Partial derivative]] | $\dfrac{\partial f}{\partial x}$ | Rate of change when only $x$ moves | scalar field → scalar field |
+| [[#Partial derivatives\|Partial derivative]] | $\dfrac{\partial f}{\partial x}$ | Rate of change when only $x$ moves | scalar field → scalar field |
+| [[#Del]] | $\nabla$ | The arrow of derivatives that builds the four tools below | |
+| [[#Gradient]] | $\nabla f$ | Which way is steepest uphill, and how steep | scalar field → vector field |
 | [[#Divergence]] | $\nabla\cdot\mathbf{F}$ | How much flows out of a point | vector field → scalar field |
 | [[#Curl]] | $\nabla\times\mathbf{F}$ | How much it swirls around a point | vector field → vector field |
-| [[#Gradient]] | $\nabla f$ | Which way is steepest uphill, and how steep | scalar field → vector field |
 | [[#Laplacian]] | $\nabla^2 f$ | How a point compares with its surroundings | scalar field → scalar field |
 
 Here are three vector fields, drawn as flowing water:
@@ -22,25 +23,43 @@ Here are three vector fields, drawn as flowing water:
 
 The yellow cross is a tiny paddle wheel dropped into the water, and the yellow arrow is the way it spins.
 
+## Partial derivatives
+
+**A partial derivative, $\frac{\partial f}{\partial x}$, is the rate of change of $f$ when only $x$ moves and everything else stays constant.** For $f = x^2y$, treat $y$ as a number to get $\frac{\partial f}{\partial x} = 2xy$, and treat $x$ as a number to get $\frac{\partial f}{\partial y} = x^2$.
+
 ## Del
 
 **Del, $\nabla$ (also called nabla), is an arrow made of derivatives, waiting for something to act on:**
 
 $$\nabla = \left(\frac{\partial}{\partial x},\ \frac{\partial}{\partial y},\ \frac{\partial}{\partial z}\right)$$
 
-$\frac{\partial}{\partial x}$ is a **partial derivative**: the rate of change when only $x$ moves and everything else stays constant. For $f = x^2y$, $\frac{\partial f}{\partial x} = 2xy$ and $\frac{\partial f}{\partial y} = x^2$.
+**The trick is to treat del like an ordinary arrow.** Multiply a scalar field by it, and you get the gradient. Its dot product with a vector field is the divergence, and its cross product is the curl.
 
-**The trick is to treat del like an ordinary arrow.** Its dot product with a vector field is the divergence, and its cross product is the curl. Multiply a scalar field by it, and you get the gradient.
+## Gradient
+
+**The gradient is an arrow that points steepest uphill. Its length is the slope in that direction.**
+
+$$\nabla f = \left(\frac{\partial f}{\partial x},\ \frac{\partial f}{\partial y},\ \frac{\partial f}{\partial z}\right)$$
+
+*Example:* a hill has height $f = 100 - 0.01x^2 - 0.02y^2$, with $x$ meters east and $y$ meters north of the top. So $\nabla f = (-0.02x, -0.04y)$. At 30 m east and 10 m north, that is $(-0.6, -0.4)$: steepest uphill is west and a bit south, with a slope of $\sqrt{0.6^2 + 0.4^2} = 0.72$, or 72 cm up per meter across.
+
+Each ring below is a contour line, joining points of equal height, and the arrows are gradients:
+
+![[calculus-gradient.png|520]]
+
+- **Slope in any other direction:** $\nabla f\cdot\mathbf{u}$, where $\mathbf{u}$ is an arrow of length 1. This is a [[Math - Linear Algebra#Dot product|dot product]]: multiply matching parts and add them. Due north is $(0, 1)$, so the slope is $-0.4$.
+- **Along a contour line** the slope is 0. A zero dot product means a right angle, so the gradient always crosses contours at a right angle.
+- **Going downhill, $-\nabla f$,** is how heat flows (hot to cold) and how neural networks learn (step toward less error).
 
 ## Divergence
 
 **Divergence is the net flow out of a tiny box around a point, per unit of volume.** Positive is a source, like a tap. Negative is a drain. Zero means that what flows in flows out.
 
-A dot product multiplies matching parts and adds them. With $\mathbf{F} = (F_x, F_y, F_z)$:
+As a dot product, with $\mathbf{F} = (F_x, F_y, F_z)$:
 
 $$\nabla\cdot\mathbf{F} = \frac{\partial F_x}{\partial x} + \frac{\partial F_y}{\partial y} + \frac{\partial F_z}{\partial z}$$
 
-*Example:* in the left picture, $\mathbf{F} = (x, y)$, so the divergence is $1 + 1 = 2$ everywhere. In the other two, neither part changes along its own direction, so it is 0.
+*Example:* in the left picture at the top, $\mathbf{F} = (x, y)$, so the divergence is $1 + 1 = 2$ everywhere. In the other two, neither part changes along its own direction, so it is 0.
 
 ## Curl
 
@@ -55,55 +74,6 @@ In a flat flow the axle points straight out of the page, so only the last part i
 *Example:* in the middle picture, $\mathbf{F} = (-y, x)$, so the curl is $1 - (-1) = 2$. In the right one, $\mathbf{F} = (y, 0)$, so it is $0 - 1 = -1$.
 
 **Straight flow can still have curl.** In the right picture nothing goes in circles, but the water pushes the top of the wheel right and the bottom left, so the wheel turns clockwise.
-
-## Gradient
-
-**The gradient is an arrow that points steepest uphill. Its length is the slope in that direction.**
-
-$$\nabla f = \left(\frac{\partial f}{\partial x},\ \frac{\partial f}{\partial y},\ \frac{\partial f}{\partial z}\right)$$
-
-*Example:* a hill has height $f = 100 - 0.01x^2 - 0.02y^2$, with $x$ meters east and $y$ meters north of the top. So $\nabla f = (-0.02x, -0.04y)$. At 30 m east and 10 m north, that is $(-0.6, -0.4)$: steepest uphill is west and a bit south, with a slope of $\sqrt{0.6^2 + 0.4^2} = 0.72$, or 72 cm up per meter across.
-
-Each ring below is a contour line, joining points of equal height, and the arrows are gradients:
-
-![[calculus-gradient.png|520]]
-
-- **Slope in any other direction:** $\nabla f\cdot\mathbf{u}$, where $\mathbf{u}$ is an arrow of length 1. Due north is $(0, 1)$, so the slope is $-0.4$.
-- **Along a contour line** the slope is 0. A zero [[Math - Linear Algebra#Dot product|dot product]] means a right angle, so the gradient always crosses contours at a right angle.
-- **Going downhill, $-\nabla f$,** is how heat flows (hot to cold) and how neural networks learn (step toward less error).
-
-### Chain rule for several variables
-
-**When several inputs move at once, each adds its own share: the slope in that direction × how fast it moves.**
-
-$$\frac{df}{dt} = \frac{\partial f}{\partial x}\frac{dx}{dt} + \frac{\partial f}{\partial y}\frac{dy}{dt}$$
-
-$t$ is time. This is $\nabla f$ dotted with your velocity.
-
-*Example:* from the same spot on the hill, walk west at 1 m/s while drifting north at 0.5 m/s. You climb at $(-0.6)(-1) + (-0.4)(0.5) = 0.4$ m/s.
-
-**For longer chains, multiply along each path from input to output, then add up the paths.** Neural networks get their gradients this way: working back from the error, layer by layer, gives its slope for every weight in one pass (**backpropagation**).
-
-**Vanishing gradient:** in a deep network, those multiplied slopes can shrink to almost nothing. If each layer's slope is $\frac12$, 20 layers leave $\left(\frac12\right)^{20}$, about a millionth, so the early layers barely learn. More in [[Computation - Machine Learning#Vanishing gradient|Machine Learning]].
-
-### Peaks, dips and saddles
-
-**Solve $\nabla f = 0$ for the flat spots, then use the second derivatives to tell them apart.** For two variables:
-
-$$D = f_{xx}f_{yy} - (f_{xy})^2$$
-
-$f_{xx}$ is $f$ differentiated by $x$ twice, and $f_{xy}$ by $x$ and then $y$. $D$ is the [[Math - Linear Algebra#Determinant|determinant]] of the matrix of second derivatives, called the Hessian.
-
-| $D$ | $f_{xx}$ | The flat spot is a |
-|---|---|---|
-| Positive | Negative | Peak |
-| Positive | Positive | Dip |
-| Negative | Any | Saddle: up one way, down another |
-| 0 | Any | Can't tell from this test |
-
-*Example:* the hill has $f_{xx} = -0.02$, $f_{yy} = -0.04$ and $f_{xy} = 0$, so $D = 0.0008$. That is positive, and $f_{xx}$ is negative: a peak.
-
-A peak or dip here only beats the points around it. A higher or lower one may be elsewhere.
 
 ## Laplacian
 
@@ -151,6 +121,39 @@ The single theorem behind all five is called the **generalized Stokes theorem**.
 
 - **Inside:** curl × area is $2\times\pi R^2 = 2\pi R^2$.
 - **Edge:** the flow runs along the circle at speed $R$, so speed × length is $R\times2\pi R = 2\pi R^2$.
+
+## Chain rule for several variables
+
+**When several inputs move at once, each adds its own share: the slope in that direction × how fast it moves.**
+
+$$\frac{df}{dt} = \frac{\partial f}{\partial x}\frac{dx}{dt} + \frac{\partial f}{\partial y}\frac{dy}{dt}$$
+
+$t$ is time. This is $\nabla f$ dotted with your velocity.
+
+*Example:* on the hill from [[#Gradient]], at the spot where $\nabla f = (-0.6, -0.4)$, walk west at 1 m/s while drifting north at 0.5 m/s. You climb at $(-0.6)(-1) + (-0.4)(0.5) = 0.4$ m/s.
+
+**For longer chains, multiply along each path from input to output, then add up the paths.** Neural networks get their gradients this way: working back from the error, layer by layer, gives its slope for every weight in one pass (**backpropagation**).
+
+**Vanishing gradient:** in a deep network, those multiplied slopes can shrink to almost nothing. If each layer's slope is $\frac12$, 20 layers leave $\left(\frac12\right)^{20}$, about a millionth, so the early layers barely learn. More in [[Computation - Machine Learning#Vanishing gradient|Machine Learning]].
+
+## Peaks, dips and saddles
+
+**Solve $\nabla f = 0$ for the flat spots, then use the second derivatives to tell them apart.** For two variables:
+
+$$D = f_{xx}f_{yy} - (f_{xy})^2$$
+
+$f_{xx}$ is $f$ differentiated by $x$ twice, and $f_{xy}$ by $x$ and then $y$. $D$ is the [[Math - Linear Algebra#Determinant|determinant]] of the matrix of second derivatives, called the Hessian.
+
+| $D$ | $f_{xx}$ | The flat spot is a |
+|---|---|---|
+| Positive | Negative | Peak |
+| Positive | Positive | Dip |
+| Negative | Any | Saddle: up one way, down another |
+| 0 | Any | Can't tell from this test |
+
+*Example:* the same hill, $f = 100 - 0.01x^2 - 0.02y^2$, has $f_{xx} = -0.02$, $f_{yy} = -0.04$ and $f_{xy} = 0$, so $D = 0.0008$. That is positive, and $f_{xx}$ is negative: a peak.
+
+A peak or dip here only beats the points around it. A higher or lower one may be elsewhere.
 
 ## Where it's used in this vault
 
