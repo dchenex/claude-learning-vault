@@ -1,14 +1,14 @@
 ---
 tags: [explained, chemistry, nuclear]
 updated: 2026-12-30
-summary: Why both joining light nuclei and splitting heavy ones release energy, and what a fusion plasma needs to keep itself hot
+summary: What binding energy is, why joining light nuclei releases it, and what a fusion plasma needs to keep itself hot
 written_by: ai
 ---
-# Chemistry - Fusion and Fission
+# Chemistry - Fusion
 
 ## Binding energy
 
-Fusion joins light nuclei and fission splits heavy ones. Both release energy because the new nuclei are more tightly bound: they move toward the peak of the curve.
+Fusion joins light nuclei. It releases energy because the new nucleus is more tightly bound: it sits closer to the peak of the curve. [[Chemistry - Fission|Fission]] reaches the peak from the other side, by splitting heavy nuclei.
 
 ![[card-binding-energy.png|400]]
 

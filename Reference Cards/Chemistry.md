@@ -2,7 +2,7 @@
 tags: [reference-card, chemistry, nuclear, frozen]
 card: 2
 side: front
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # Chemistry
@@ -16,4 +16,5 @@ Card 2, front. Back: [[Biology]].
 - [[Chemistry - Periodic Table and Bonds|Periodic Table and Bonds]]
 - [[Chemistry - pH Scale|pH Scale]]
 - [[Chemistry - Nuclide Chart and Decay|Nuclide Chart and Decay]]
-- [[Chemistry - Fusion and Fission|Fusion and Fission]]
+- [[Chemistry - Fusion|Fusion]]
+- [[Chemistry - Fission|Fission]]
