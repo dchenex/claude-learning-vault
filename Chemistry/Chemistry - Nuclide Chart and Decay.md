@@ -1,12 +1,10 @@
 ---
 tags: [explained, chemistry, nuclear]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: The map of all nuclei by protons and neutrons, why some are stable, and how each kind of decay moves a nucleus on it
 written_by: ai
 ---
 # Chemistry - Nuclide Chart and Decay
-
-See also [[Chemistry - Fusion and Fission]].
 
 ## Nuclide chart
 

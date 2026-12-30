@@ -1,6 +1,6 @@
 ---
 tags: [etymology, acronyms, frozen]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Acronyms for bodies and sports, such as ASMR, CRISPR, SCUBA and BASE jumping
 ---
 # Body and thrills
@@ -17,8 +17,6 @@ Sneezes, jumps and tingles.
 | SCUBA | Self-Contained Underwater Breathing Apparatus | |
 | TENS unit | Transcutaneous Electrical Nerve Stimulation | The sticky pads that buzz sore muscles |
 | TKO | Technical KnockOut | The referee stops the fight, even if nobody is out cold |
-
-Related: [[Biology - DNA and RNA]]
 
 Back to [[Acronyms]]
 

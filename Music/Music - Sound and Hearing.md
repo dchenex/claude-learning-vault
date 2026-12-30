@@ -1,12 +1,10 @@
 ---
 tags: [explained, music, acoustics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: What decibels mean, how long loud sound is safe, the speed of sound, and the range of the ear.
 written_by: ai
 ---
 # Music - Sound and Hearing
-
-See also [[Music - Frequencies, Intervals and Harmonics]].
 
 ## Sound facts
 

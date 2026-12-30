@@ -1,12 +1,10 @@
 ---
 tags: [explained, chemistry, nuclear]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: How electrons fill orbitals, why that gives the periodic table its shape, and how outer electrons make the three kinds of bonds
 written_by: ai
 ---
 # Chemistry - Periodic Table and Bonds
-
-See also [[Chemistry - Nuclide Chart and Decay]].
 
 ## Periodic table
 

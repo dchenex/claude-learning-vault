@@ -1,6 +1,6 @@
 ---
 tags: [dune, books, movies, frozen]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: How the movie Dune Part Three differs from Dune Messiah, and why Paul's holy war happened
 written_by: ai
 ---
@@ -45,10 +45,6 @@ Scytale is a Face Dancer, a shapeshifter who can copy anyone's face, and one of 
 - **Paul's defense:** He foresaw it, believed he couldn't stop it, and tried to steer toward the least bad future.
 - **How one planet did it:** Control of spice meant control of space travel.
 - **The toll:** 61 billion dead, 90 planets sterilized, 500 more demoralized.
-
-## Related
-
-- [[Dune - The Rest of the Series]]
 
 ## Sources
 

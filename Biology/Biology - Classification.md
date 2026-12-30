@@ -1,12 +1,10 @@
 ---
 tags: [explained, biology, evolution]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: The eight levels from domain to species, with a dog as the example, and how to read a family tree
 written_by: ai
 ---
 # Biology - Classification
-
-See also [[Biology - Timeline of Life]].
 
 ## Classification: a dog and its relatives
 

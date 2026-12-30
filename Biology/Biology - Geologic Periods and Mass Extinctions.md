@@ -1,12 +1,10 @@
 ---
 tags: [explained, biology, evolution]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: The twelve periods with their start dates, and when, why and how badly each of the five mass extinctions hit
 written_by: ai
 ---
 # Biology - Geologic Periods and Mass Extinctions
-
-See also [[Biology - Timeline of Life]].
 
 ## Geologic periods and mass extinctions
 

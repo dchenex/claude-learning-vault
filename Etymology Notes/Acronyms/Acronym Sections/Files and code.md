@@ -1,6 +1,6 @@
 ---
 tags: [etymology, acronyms, frozen]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Computing acronyms such as GIF, CAPTCHA, BIOS and RAID
 ---
 # Files and code
@@ -17,8 +17,6 @@ What computers are made to understand.
 | JPEG | Joint Photographic Experts Group | The photo format is named after the committee that made it |
 | NFT | Non-Fungible Token | "Non-fungible" means it can't be swapped like for like |
 | RAID | Redundant Array of Inexpensive Disks | Many drives acting as one, so most setups survive a dead one; the I was later changed to "Independent" |
-
-Related: [[Computation - Timeline]]
 
 Back to [[Acronyms]]
 

@@ -1,6 +1,6 @@
 ---
 tags: [statistics, measurement, engineering]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: How uncertainty in measurements carries into a result calculated from them
 ---
 # Statistics - Error Propagation
@@ -78,5 +78,3 @@ So $N$ could easily be 18 times larger or smaller. For 95% confidence, the facto
 ## Sources
 
 - [NIST, combining uncertainty components](https://pml.nist.gov/cuu/Uncertainty/combination.html)
-
-Related: [[Statistics - Linear Regression]], [[Engineering - Structures]] (cantilever deflection).

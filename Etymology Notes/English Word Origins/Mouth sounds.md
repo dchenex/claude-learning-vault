@@ -1,6 +1,6 @@
 ---
 tags: [etymology, frozen]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: The IPA consonants and vowels, by where in the mouth each is made
 ---
 Part of [[English Word Origins]].
@@ -40,8 +40,6 @@ Front of the mouth on the left, tongue high at the top. In a pair, the right one
 | 11 | **Vocal cords** | Glottal | h ʔ | Only breath, or a full stop, as in *uh-oh*. | French lost its h, though the spelling keeps it. |
 
 **Three things describe a consonant:** where it is made (the table above), how the air flows (stopped like t, or squeezed like s), and whether the voice buzzes (z does, s does not).
-
-See [[Missing sounds by language]].
 
 ## Sources
 

@@ -1,12 +1,10 @@
 ---
 tags: [physics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: How to read a Feynman diagram, the rules at each vertex, and what the picture stands for
 written_by: ai
 ---
 # Physics - Feynman Diagrams
-
-See also [[Physics - Standard Model]], which covers the particles.
 
 **A Feynman diagram shows particles meeting, swapping other particles and leaving.** This one is [[Chemistry - Nuclide Chart and Decay#Decay moves|beta decay]]: a down quark becomes an up by giving off a W, which turns into an electron and an antineutrino.
 

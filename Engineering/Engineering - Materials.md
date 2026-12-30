@@ -1,12 +1,10 @@
 ---
 tags: [explained, engineering, physics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Density, stiffness and strength of seven common materials, what their names mean, and how to choose between them
 written_by: ai
 ---
 # Engineering - Materials
-
-See also [[Engineering - Structures]].
 
 **Stiffness is how little a part deforms. Strength is how much load it takes before damage.** Between alloys of the same metal, strength changes a lot and stiffness hardly at all. Stiffness comes from the bonds between atoms, which alloying usually changes little. Strength depends on how easily layers of atoms slide, which alloying and heat treatment do change. So a part that bends too far but springs back needs to be thicker, while one that stays bent needs a stronger alloy.
 

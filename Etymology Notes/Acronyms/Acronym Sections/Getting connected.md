@@ -1,6 +1,6 @@
 ---
 tags: [etymology, acronyms, frozen]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Acronyms for devices and networks, such as USB, SIM, URL and QR code
 ---
 # Getting connected
@@ -17,8 +17,6 @@ Plugs, chips and calls.
 | URL | Uniform Resource Locator | A web address |
 | USB | Universal Serial Bus | One plug meant to replace many different ones |
 | VoIP | Voice over Internet Protocol | Phone calls that travel over the internet |
-
-Related: [[Computation - QR Codes]], [[Computation - Encryption]]
 
 Back to [[Acronyms]]
 

@@ -1,12 +1,10 @@
 ---
 tags: [explained, music, acoustics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: How to read sharps, flats, related keys, relative minors and Camelot mixing codes off the circle.
 written_by: ai
 ---
 # Music - Circle of Fifths
-
-See also [[Music - Chords]], [[Music - Frequencies, Intervals and Harmonics]].
 
 ## Circle of fifths with Camelot codes
 

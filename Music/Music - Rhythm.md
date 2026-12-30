@@ -1,12 +1,10 @@
 ---
 tags: [explained, music, acoustics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Note and rest lengths, dots, time signatures, and tempo words with seconds per beat.
 written_by: ai
 ---
 # Music - Rhythm
-
-See also [[Music - Frequencies, Intervals and Harmonics]].
 
 ## Rhythm
 

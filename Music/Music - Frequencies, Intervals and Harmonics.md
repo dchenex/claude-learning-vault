@@ -1,12 +1,10 @@
 ---
 tags: [explained, music, acoustics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Turning notes into hertz, what each interval ratio means and sounds like, and why strings produce those ratios.
 written_by: ai
 ---
 # Music - Frequencies, Intervals and Harmonics
-
-See also [[Music - Circle of Fifths]], [[Music - Chords]], [[Music - Sound and Hearing]].
 
 The ear compares pitches by the ratio of their frequencies. Doubling is always an octave.
 

@@ -1,6 +1,6 @@
 ---
 tags: [etymology, acronyms, frozen]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Space and physics acronyms such as NASA, CERN, quasar and tokamak
 ---
 # Space and physics
@@ -17,8 +17,6 @@ From dark matter to one of the darkest coatings.
 | Tokamak | TOroidal'naya KAmera s MAgnitnymi Katushkami | Russian for "toroidal chamber with magnetic coils"; a doughnut-shaped fusion reactor |
 | Vantablack | Vertically Aligned NanoTube Array + black | An extremely dark black coating |
 | WIMP | Weakly Interacting Massive Particle | A dark matter candidate; its rival, MACHO, was named in reply |
-
-Related: [[Astronomy - Stars]], [[Physics - Standard Model]] (the Higgs boson), [[Chemistry - Fusion and Fission]]
 
 Back to [[Acronyms]]
 

@@ -1,12 +1,10 @@
 ---
 tags: [explained, biology, evolution]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: How DNA is copied into RNA and read three letters at a time to build a protein, with a worked example
 written_by: ai
 ---
 # Biology - DNA and RNA
-
-See also [[Biology - Timeline of Life]].
 
 ## DNA and RNA
 

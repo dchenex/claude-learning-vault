@@ -1,12 +1,10 @@
 ---
 tags: [explained, engineering, physics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: How to check a part for bending, buckling, pressure and combined stress, with worked examples
 written_by: ai
 ---
 # Engineering - Structures
-
-See also [[Engineering - Materials]].
 
 ## Structures
 

@@ -1,12 +1,10 @@
 ---
 tags: [explained, biology, evolution]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: When each milestone arrived and what it is, from Earth to farming, plus how to read the log scale and how firm the dates are
 written_by: ai
 ---
 # Biology - Timeline of Life
-
-See also [[Biology - Geologic Periods and Mass Extinctions]] for the five crosses on the scale.
 
 ## What arrived when
 
@@ -42,7 +40,7 @@ Almost everything familiar came late. Animals appear only in the last sixth of E
 | Dogs | 16,000 | First domesticated animal |
 | Farming | 12,000 | Made towns possible |
 
-**Reading the log scale.** Each labeled step down is 10 times fewer years. The ticks below 1 billion are 900 million, 800 million and so on to 200 million, then the 100 million label. On an ordinary scale, everything since the first dinosaurs would be squeezed into the last 5% ($233/4500$).
+**Reading the log scale.** The five crosses are [[Biology - Geologic Periods and Mass Extinctions|mass extinctions]]. Each labeled step down is 10 times fewer years. The ticks below 1 billion are 900 million, 800 million and so on to 200 million, then the 100 million label. On an ordinary scale, everything since the first dinosaurs would be squeezed into the last 5% ($233/4500$).
 
 **How firm the dates are.** Most come from fossils and objects, which show that something existed by then. It may have begun earlier. LUCA, photosynthesis, mitochondria, animals and modern cats are dated from DNA: mutations build up at a rough rate, so more differences between living species mean an older shared ancestor. The oldest could be off by hundreds of millions of years.
 

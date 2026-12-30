@@ -1,6 +1,6 @@
 ---
 tags: [statistics, modeling, engineering]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Fitting a straight line to data, judging the fit, and avoiding overfitting
 ---
 # Statistics - Linear Regression
@@ -65,5 +65,3 @@ The opposite is **underfitting**: a model too simple for the pattern does badly 
 - **Extending the line past the data.** The bars stop following it once they yield (bend permanently).
 - **Skipping the plot.** One outlier can set the slope. Plot the residuals too: a pattern there means a line is the wrong shape.
 - **Swapping $x$ and $y$.** That gives a different line, because only vertical misses are counted.
-
-Related: [[Astronomy - Distances and Expansion]] (Hubble's law is a fitted line).

@@ -1,12 +1,10 @@
 ---
 tags: [explained, music, acoustics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: The typical range of the six voice types in notes and hertz, and how to move a song to fit yours.
 written_by: ai
 ---
 # Music - Voice Ranges
-
-See also [[Music - Frequencies, Intervals and Harmonics]], [[Music - Circle of Fifths]].
 
 ## Voices (typical range)
 

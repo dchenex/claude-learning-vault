@@ -1,12 +1,10 @@
 ---
 tags: [explained, music, acoustics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Reading the fretboard pattern, moving it to any key, and what each of the seven modes sounds like.
 written_by: ai
 ---
 # Music - Guitar Modes
-
-See also [[Music - Circle of Fifths]], [[Music - Chords]].
 
 ## Guitar modes
 
