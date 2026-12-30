@@ -98,7 +98,6 @@ Heat follows it: a spot cooler than its surroundings warms up.
 - [[Engineering - Physics Equations]]: fluid flow and quantum waves, both with a Laplacian
 - [[Statistics - Error Propagation]]: partial derivatives carry uncertainty into a result
 - [[Math - Generalized Stokes Theorem]]: how divergence, curl and gradient inside a region add up to the field at its edge
-- [[Math - Lagrange Multipliers]]: lining up gradients to find the best value under a constraint
 
 ## Sources
 

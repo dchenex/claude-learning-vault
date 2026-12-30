@@ -44,6 +44,7 @@ Notes and topics to add to the vault later.
 
 - [ ] Map of mathematics (all the branches and how they fit together)
 - [x] Vector calculus: [[Math - Vector Calculus]]
+- [ ] Lagrange multipliers (the best value under a limit, like the biggest area from a fixed length of fence); start from intuition, not the gradient equation; [earlier version](https://github.com/dchenex/claude-learning-vault/blob/c8b466d/Math/Math%20-%20Lagrange%20Multipliers.md)
 - [ ] Differential equations; relates to [[Math - Vector Calculus]]
 - [ ] Modular arithmetic
 - [ ] Dirichlet series (zeta function and the Riemann hypothesis, L-functions)
