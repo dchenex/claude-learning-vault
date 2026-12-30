@@ -21,8 +21,8 @@ The picture multiplies every point of the F by $A$. It gets bigger and slanted:
 | [[#Determinant]] | How much areas grow | 3 |
 | [[#Inverse]] | How to undo the movement | $\frac13\begin{bmatrix} 2 & -1 \\ -1 & 2 \end{bmatrix}$ |
 | [[#How many solutions\|Rank]] | How many dimensions survive | 2 |
-| [[Math - Eigenvectors\|Eigenvectors]] | Which directions only stretch | $(1, 1)$ by 3, $(1, -1)$ by 1 |
-| [[Math - Singular Value Decomposition\|SVD]] | Which turns and stretches it is made of | Turn 45° clockwise, stretch by 3 and 1, turn back |
+| [[Math - Eigenvectors and SVD#Eigenvectors\|Eigenvectors]] | Which directions only stretch | $(1, 1)$ by 3, $(1, -1)$ by 1 |
+| [[Math - Eigenvectors and SVD#Singular value decomposition\|SVD]] | Which turns and stretches it is made of | Turn 45° clockwise, stretch by 3 and 1, turn back |
 
 ## Multiplying matrices
 
