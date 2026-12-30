@@ -56,3 +56,4 @@ Notes and topics to add to the vault later.
 - [ ] Cognitive biases (such as confirmation bias and anchoring); relates to [[Statistics - Bayes' Theorem]] and [[Statistics - Monty Hall Problem]]
 - [ ] Memory and learning (forgetting curve, spaced repetition, why self-testing beats rereading)
 - [ ] Decision-making (how the brain weighs choices, loss aversion); relates to [[Statistics - Expected Value]] and game theory
+- [ ] Developmental psychology (how people grow and change from infancy onwards)
