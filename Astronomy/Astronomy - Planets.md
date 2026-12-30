@@ -1,14 +1,25 @@
 ---
 tags: [explained, astronomy, physics]
 updated: 2026-12-29
-summary: What sets a planet's gravity and year, and how close a moon can orbit before it breaks up
+summary: Size, gravity and year of the eight planets, what sets a planet's gravity and year, and how close a moon can orbit before it breaks up
 written_by: ai
 ---
 # Astronomy - Planets
 
 ## Planets
 
-**Planets are easiest to compare as multiples of Earth:** diameter 12,756 km, gravity 9.8 m/s², year 365 days. Jupiter to Neptune have no solid surface, so their gravity is at the cloud tops.
+**Every number in the table is a multiple of Earth's:** diameter 12,756 km, gravity 9.8 m/s², year 365 days. Jupiter to Neptune have no solid surface, so their gravity is at the cloud tops.
+
+| Planet | Diameter | Gravity | Year |
+|---|---|---|---|
+| Mercury | 0.38 | 0.38 | 0.24 |
+| Venus | 0.95 | 0.91 | 0.62 |
+| Earth | 1 | 1 | 1 |
+| Mars | 0.53 | 0.38 | 1.9 |
+| Jupiter | 11 | 2.4 | 12 |
+| Saturn | 9.4 | 0.92 | 29 |
+| Uranus | 4.0 | 0.89 | 84 |
+| Neptune | 3.9 | 1.1 | 164 |
 
 **Gravity** grows with mass, but on a wider planet you stand farther from the center. With everything as a multiple of Earth's, mass $M$ and radius $R$ give:
 
@@ -16,7 +27,7 @@ $$g = \frac{M}{R^2}$$
 
 *Example:* Mars has 0.107 Earth masses and 0.53 of Earth's diameter, so 0.53 of its radius: $g = 0.107/0.53^2 = 0.38$.
 
-Saturn, at 95 Earth masses, comes out at $95/9.4^2 = 1.08$, but the real value is 0.92, because its fast spin offsets part of the pull.
+Saturn, at 95 Earth masses, comes out at $95/9.4^2 = 1.08$, but the table says 0.92, because its fast spin offsets part of the pull.
 
 **A year** depends only on distance from the Sun: farther out, the path is longer and the weaker pull means slower motion. This is Kepler's third law:
 
