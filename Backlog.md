@@ -26,6 +26,12 @@ Notes and topics to add to the vault later.
 - [ ] Spectroscopy
 - [ ] Batteries (all the types that exist, and which are being developed now)
 
+## Computation
+
+- [ ] Machine learning and neural networks
+- [ ] Algorithms and data structures; relates to [[Computation - Big O and Computing Limits]]
+- [ ] How a computer works, from the processor up; relates to [[Computation - Logic Gates]]
+
 ## Engineering
 
 - [ ] Materials science (crystal structure, packing density, shear planes), expanding on [[Engineering - Materials]]
