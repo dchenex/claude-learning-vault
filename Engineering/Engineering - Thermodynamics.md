@@ -1,7 +1,7 @@
 ---
 tags: [explained, engineering, physics]
 updated: 2026-12-30
-summary: What each heat property of a material means, with charts and values, the heat transfer equations, the three laws of thermodynamics, why heat flows from hot to cold, and the best efficiency an engine can have
+summary: What each heat property of a material means, with charts and values, the heat transfer equations, the ideal gas law and why squeezing a gas heats it, the three laws of thermodynamics, why heat flows from hot to cold, and the best efficiency an engine can have
 written_by: ai
 ---
 # Engineering - Thermodynamics
@@ -60,6 +60,37 @@ $\dot{Q}$ is the heat moved per second, in watts, through or from an area $A$.
 | Radiation | $\dot{Q} = \varepsilon\sigma A(T_\text{surface}^4 - T_\text{surroundings}^4)$ | $\varepsilon$: emissivity, 0 to 1<br>$\sigma = 5.67 \times 10^{-8}$ W/(m²·K⁴)<br>$T$ in kelvin |
 | Several in a row, such as wall layers | $\dot{Q} = \dfrac{T_\text{hot} - T_\text{cold}}{R_1 + R_2 + \dots}$ | $R$: thermal resistance, K/W<br>Conduction: $R = \ell/(kA)$<br>Convection: $R = 1/(hA)$ |
 
+## Gases
+
+### Ideal gas law
+
+$$pV = nRT$$
+
+$p$ is pressure, $V$ volume, $n$ the amount in moles, $T$ temperature in kelvin, and $R = 8.314$ J/(mol·K). One mole is $6.02 \times 10^{23}$ molecules. With the volume fixed, doubling the kelvin temperature doubles the pressure.
+
+**Why it works:** pressure is molecules hitting the walls, and temperature measures their average energy of motion, $\tfrac{3}{2}kT$ for each molecule, where $k = 1.38 \times 10^{-23}$ J/K is Boltzmann's constant. Hotter molecules hit harder and more often. A smaller volume means more hits.
+
+**Where it fails:** it ignores the size of the molecules and the pull between them. Both matter at high pressure or near the point where the gas turns to liquid.
+
+### Why squeezing a gas heats it
+
+A moving piston hits molecules and they bounce off faster, like a ball off a swung bat. The work goes into the gas as energy. If no heat escapes, pressure rises more than the smaller volume alone would explain:
+
+$$pV^\gamma = \text{constant} \qquad \frac{T_2}{T_1} = \left(\frac{V_1}{V_2}\right)^{\gamma-1}$$
+
+**Example:** squeeze air at 27 °C (300 K) to a tenth of its volume, as a gasoline engine does. It reaches $300 \times 10^{0.4} = 754$ K, or about 480 °C, and 25 times the pressure instead of 10. Letting it expand again cools it the same way.
+
+**What $\gamma$ is:** the specific heat at constant pressure divided by the specific heat at constant volume, $c_p/c_v$. Heating a gas at constant pressure takes more, because it also expands and does work.
+
+| Gas | $\gamma$ at 20 °C |
+|---|---|
+| Helium | 1.66 |
+| Air | 1.40 |
+| Steam | 1.33 |
+| Carbon dioxide | 1.30 |
+
+Molecules with more ways to spin and vibrate store energy there too, so they heat up less when squeezed.
+
 ## Laws of thermodynamics
 
 ### 1st: energy is never made or lost
@@ -74,7 +105,7 @@ $$\Delta S \ge 0$$
 
 Isolated means no heat, work or matter goes in or out. $\Delta S = 0$ is the ideal, lossless case. A freezer can lower the entropy of food because the food isn't isolated: the heat it releases raises the kitchen's entropy by more.
 
-**What entropy is:** $S = k\ln\Omega$. $\Omega$ is how many microscopic arrangements look the same from outside, and $k = 1.38 \times 10^{-23}$ J/K is Boltzmann's constant. Spread-out energy has vastly more arrangements, so things drift that way by sheer odds.
+**What entropy is:** $S = k\ln\Omega$. $\Omega$ is how many microscopic arrangements look the same from outside, and $k$ is Boltzmann's constant again. Spread-out energy has vastly more arrangements, so things drift that way by sheer odds.
 
 **Why heat flows from hot to cold:** heat $Q$ moving at temperature $T$ (in kelvin) carries entropy $Q/T$. The same heat matters more to something cold: with little energy to begin with, its number of arrangements grows by a larger factor. When 100 J goes from 400 K to 300 K, the hot side loses $100/400 = 0.25$ J/K and the cold side gains $100/300 = 0.33$ J/K. The total rises, so it happens. The reverse would lower it.
 
@@ -98,3 +129,4 @@ A perfect crystal at absolute zero (−273 °C) has only one arrangement, and $\
 - [Classical thermodynamics](https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S4.html), David Tong, Cambridge
 - Property values: [conductivity](https://en.wikipedia.org/wiki/List_of_thermal_conductivities), [specific heat](https://en.wikipedia.org/wiki/Table_of_specific_heat_capacities), [diffusivity](https://en.wikipedia.org/wiki/Thermal_diffusivity), [expansion](https://en.wikipedia.org/wiki/Thermal_expansion), [emissivity](https://en.wikipedia.org/wiki/Emissivity), [latent heat](https://en.wikipedia.org/wiki/Latent_heat), [copper](https://en.wikipedia.org/wiki/Copper), [aluminum](https://en.wikipedia.org/wiki/Aluminium) and [iron](https://en.wikipedia.org/wiki/Iron), Wikipedia. The diffusivity of concrete is worked out from its other values.
 - [Thermal conduction](https://en.wikipedia.org/wiki/Thermal_conduction), [Newton's law of cooling](https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling) and [Stefan–Boltzmann law](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law), Wikipedia
+- [Ideal gas law](https://en.wikipedia.org/wiki/Ideal_gas_law), [adiabatic process](https://en.wikipedia.org/wiki/Adiabatic_process) and [heat capacity ratio](https://en.wikipedia.org/wiki/Heat_capacity_ratio), Wikipedia
