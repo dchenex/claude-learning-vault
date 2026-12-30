@@ -29,8 +29,10 @@ Notes and topics to add to the vault later.
 ## Computation
 
 - [ ] Machine learning and neural networks
+- [ ] Large language models and transformers (the technology behind AI chatbots); relates to [[Computation - Equations#Attention]]
 - [ ] Algorithms and data structures; relates to [[Computation - Big O and Computing Limits]]
 - [ ] How a computer works, from the processor up; relates to [[Computation - Logic Gates]]
+- [ ] Quantum computing; pairs with quantum mechanics under Physics
 
 ## Engineering
 
