@@ -1,7 +1,7 @@
 ---
 tags: [explained, chemistry, nuclear]
 updated: 2026-12-30
-summary: Why splitting a heavy nucleus releases energy, what keeps a chain reaction going, which materials can be used, and how reactors are built and controlled
+summary: Why splitting a heavy nucleus releases energy, what keeps a chain reaction going, which materials can be used, how reactors are built and controlled, and their safety systems
 written_by: ai
 ---
 # Chemistry - Fission
@@ -71,9 +71,9 @@ This happens in every uranium reactor. Plutonium made in the fuel ends up giving
 
 ## Reactor design
 
-**A reactor is a way to boil water.** Fission heats the core, a coolant carries the heat away, and steam turns a turbine. This is a pressurized water reactor, the most common kind:
+**A reactor is a way to boil water.** Fission heats the core, a coolant carries the heat away, and steam turns a turbine. This is a pressurized water reactor, the most common kind, with its safety systems in orange:
 
-![[fission-reactor.png|700]]
+![[fission-reactor.png|800]]
 
 | Part | Job |
 |---|---|
@@ -102,10 +102,26 @@ About a third of the heat becomes electricity. [[Engineering - Thermodynamics]] 
 - **Most designs slow themselves down.** Hotter fuel absorbs more neutrons without splitting. In water-moderated reactors, boiling also removes moderator. Both lower $k$.
 - **Heat doesn't stop at shutdown.** The pieces are radioactive and keep decaying: about 6.5% of full power at first, 1.5% after an hour and 0.4% after a day. So a stopped reactor still needs cooling. At Fukushima the pumps lost power, and cores melted.
 
+### Safety systems
+
+Three jobs must always get done: stop the reaction, cool the core, and keep radioactive material in. **Every key part has a backup,** so one failure can't stop a job. There are at least two separate sets of pumps, with separate power, and one set is enough. These are for a pressurized water reactor:
+
+| System | What it does | If that fails |
+|---|---|---|
+| Control rods | Drop into the core and stop the reaction. Magnets hold them up, so losing power drops them. | Water with boron, which absorbs neutrons |
+| Backup feedwater | Keeps the steam generators supplied, so they go on removing heat | Some pumps run on electricity and others on the plant's own steam |
+| Emergency cooling pumps | Replace water lost through a leak. High-pressure pumps handle small leaks, and low-pressure pumps large ones. | A second set. When the tank runs low, they reuse the water that collected on the floor. |
+| Passive tanks | Gas pushes water into the core as soon as its pressure falls, with no pumps or power | There are several |
+| Containment spray | Cools the steam from a leak, so pressure can't break the building | A second set of pumps |
+| Diesel generators | Power the pumps if the grid goes down | A second generator, then batteries for the controls |
+
+**Radioactive material has three walls to get through:** the metal tubes around the fuel, the steel vessel and pipes, and the containment building.
+
 ## Sources
 
 - [Fission](https://openstax.org/books/college-physics-ap-courses-2e/pages/32-6-fission), OpenStax College Physics
 - [Critical mass](https://en.wikipedia.org/wiki/Critical_mass) and [nuclear chain reaction](https://en.wikipedia.org/wiki/Nuclear_chain_reaction), Wikipedia
 - [Physics of nuclear energy](https://world-nuclear.org/information-library/nuclear-fuel-cycle/introduction/physics-of-nuclear-energy) and [nuclear power reactors](https://world-nuclear.org/information-library/nuclear-power-reactors/overview/nuclear-power-reactors), World Nuclear Association
 - [Uranium-233](https://en.wikipedia.org/wiki/Uranium-233), [plutonium-239](https://en.wikipedia.org/wiki/Plutonium-239) and [decay heat](https://en.wikipedia.org/wiki/Decay_heat), Wikipedia
+- [Pressurized water reactor systems](https://www.nrc.gov/docs/ML1122/ML11221A150.pdf), US Nuclear Regulatory Commission, and [reactor safety systems](https://en.wikipedia.org/wiki/Nuclear_reactor_safety_system), Wikipedia
 - Still without a source: the example reactions for plutonium-239 and uranium-233 (their numbers balance), and uranium-233's 2.5 neutrons
