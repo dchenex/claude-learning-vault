@@ -122,39 +122,6 @@ The single theorem behind all five is called the **generalized Stokes theorem**.
 - **Inside:** curl × area is $2\times\pi R^2 = 2\pi R^2$.
 - **Edge:** the flow runs along the circle at speed $R$, so speed × length is $R\times2\pi R = 2\pi R^2$.
 
-## Chain rule for several variables
-
-**When several inputs move at once, each adds its own share: the slope in that direction × how fast it moves.**
-
-$$\frac{df}{dt} = \frac{\partial f}{\partial x}\frac{dx}{dt} + \frac{\partial f}{\partial y}\frac{dy}{dt}$$
-
-$t$ is time. This is $\nabla f$ dotted with your velocity.
-
-*Example:* on the hill from [[#Gradient]], at the spot where $\nabla f = (-0.6, -0.4)$, walk west at 1 m/s while drifting north at 0.5 m/s. You climb at $(-0.6)(-1) + (-0.4)(0.5) = 0.4$ m/s.
-
-**For longer chains, multiply along each path from input to output, then add up the paths.** Neural networks get their gradients this way: working back from the error, layer by layer, gives its slope for every weight in one pass (**backpropagation**).
-
-**Vanishing gradient:** in a deep network, those multiplied slopes can shrink to almost nothing. If each layer's slope is $\frac12$, 20 layers leave $\left(\frac12\right)^{20}$, about a millionth, so the early layers barely learn. More in [[Computation - Machine Learning#Vanishing gradient|Machine Learning]].
-
-## Peaks, dips and saddles
-
-**Solve $\nabla f = 0$ for the flat spots, then use the second derivatives to tell them apart.** For two variables:
-
-$$D = f_{xx}f_{yy} - (f_{xy})^2$$
-
-$f_{xx}$ is $f$ differentiated by $x$ twice, and $f_{xy}$ by $x$ and then $y$. $D$ is the [[Math - Linear Algebra#Determinant|determinant]] of the matrix of second derivatives, called the Hessian.
-
-| $D$ | $f_{xx}$ | The flat spot is a |
-|---|---|---|
-| Positive | Negative | Peak |
-| Positive | Positive | Dip |
-| Negative | Any | Saddle: up one way, down another |
-| 0 | Any | Can't tell from this test |
-
-*Example:* the same hill, $f = 100 - 0.01x^2 - 0.02y^2$, has $f_{xx} = -0.02$, $f_{yy} = -0.04$ and $f_{xy} = 0$, so $D = 0.0008$. That is positive, and $f_{xx}$ is negative: a peak.
-
-A peak or dip here only beats the points around it. A higher or lower one may be elsewhere.
-
 ## Where it's used in this vault
 
 - [[Physics - Maxwell's Equations]]: electricity and magnetism, written as two divergences and two curls
@@ -166,9 +133,6 @@ A peak or dip here only beats the points around it. A higher or lower one may be
 
 - [The fundamental theorem of calculus](https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus), OpenStax
 - [The directional derivative and the gradient](https://www-users.cse.umn.edu/~nykamp/m2374/readings/directderiv), University of Minnesota
-- [Peaks, dips and saddles](https://openstax.org/books/calculus-volume-3/pages/4-7-maxima-minima-problems), OpenStax
-- [Backpropagation calculus](https://3blue1brown.com/lessons/backpropagation-calculus), 3Blue1Brown
-- [The vanishing gradient problem](https://eng.libretexts.org/Bookshelves/Computer_Science/Applied_Programming/Neural_Networks_and_Deep_Learning_\(Nielsen\)/05%3A_Why_are_deep_neural_networks_hard_to_train/5.01%3A_The_vanishing_gradient_problem), Nielsen
 - [Divergence and curl](https://openstax.org/books/calculus-volume-3/pages/6-5-divergence-and-curl) and [the theorems](https://openstax.org/books/calculus-volume-3/pages/6-key-equations), OpenStax
 - [Curl as twice the turning rate](https://math.mit.edu/~jorloff/suppnotes/suppnotes02/v4.pdf), MIT
 - [Generalized Stokes theorem](https://en.wikipedia.org/wiki/Generalized_Stokes_theorem), Wikipedia

@@ -36,7 +36,7 @@ To choose among several classes, the last layer uses [[Statistics - Softmax|soft
 Repeat over small batches of examples:
 
 1. **Forward:** run the inputs through and compute the loss, such as squared error for numbers or cross-entropy for classes.
-2. **Backward:** get the loss's slope for every weight in one pass, using the [[Math - Vector Calculus#Chain rule for several variables|chain rule]] from the output back (**backpropagation**).
+2. **Backward:** get the loss's slope for every weight in one pass, using the chain rule from the output back (**backpropagation**).
 3. **Step downhill (gradient descent):** $w \leftarrow w - \eta\,\dfrac{\partial L}{\partial w}$, where $\eta$ is the learning rate.
 
 *Example:* the model is $\hat y = wx$, with $w = 3$, and one example says $x = 2$ should give $y = 10$.
