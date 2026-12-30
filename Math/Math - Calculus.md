@@ -6,7 +6,7 @@ written_by: ai
 ---
 # Math - Calculus
 
-**Calculus answers two questions: how fast is something changing (the derivative), and how much has it added up to (the integral). Each undoes the other.** Vector calculus asks the same questions about things spread through space, such as temperature or wind. One symbol, [[#Del|del]] ($\nabla$), ties those tools together.
+**Calculus answers two questions: how fast is something changing (the derivative), and how much has it added up to (the integral). Each undoes the other.** Vector calculus asks the same questions about things spread through space, such as temperature or wind. One symbol, [[#Del|del]] ($\nabla$), ties its tools together.
 
 | Tool | Symbol | What it tells you | Takes → gives |
 |---|---|---|---|
@@ -114,8 +114,57 @@ $$\nabla f = \left(\frac{\partial f}{\partial x},\ \frac{\partial f}{\partial y}
 
 - **Slope in any other direction:** $\nabla f\cdot\mathbf{u}$, where $\mathbf{u}$ is an arrow of length 1. The [[Math - Linear Algebra#Dot product|dot product]] multiplies matching parts and adds them. Due north is $(0, 1)$, so the slope is $-0.4$.
 - **Along a contour line** the height doesn't change, so the gradient always crosses contours at a right angle.
-- **At a peak, dip or saddle** (a mountain pass), $\nabla f = 0$.
+- **At a peak, dip or saddle** (a mountain pass), $\nabla f = 0$. [[#Peaks, dips and saddles|How to tell which]].
 - **Going downhill, $-\nabla f$,** is how heat flows (hot to cold) and how neural networks learn (step toward less error).
+
+### Chain rule for several variables
+
+**When several inputs move at once, each adds its own share: the slope in that direction × how fast it moves.**
+
+$$\frac{df}{dt} = \frac{\partial f}{\partial x}\frac{dx}{dt} + \frac{\partial f}{\partial y}\frac{dy}{dt}$$
+
+*Example:* from the same spot on the hill, walk west at 1 m/s while drifting north at 0.5 m/s. You climb at $(-0.6)(-1) + (-0.4)(0.5) = 0.4$ m/s.
+
+**For longer chains, multiply along each path from input to output, then add up the paths.** Neural networks get their gradients this way: working back from the error, layer by layer, gives its slope for every weight in one pass (**backpropagation**).
+
+### Peaks, dips and saddles
+
+**Solve $\nabla f = 0$ for the flat spots, then use the second derivatives to tell them apart.** For two variables:
+
+$$D = f_{xx}f_{yy} - (f_{xy})^2$$
+
+$f_{xx}$ is $f$ differentiated by $x$ twice, and $f_{xy}$ by $x$ and then $y$. $D$ is the [[Math - Linear Algebra#Determinant|determinant]] of the matrix of second derivatives, called the Hessian.
+
+| $D$ | $f_{xx}$ | The flat spot is a |
+|---|---|---|
+| Positive | Negative | Peak |
+| Positive | Positive | Dip |
+| Negative | Any | Saddle: up one way, down another |
+| 0 | Any | Can't tell from this test |
+
+*Example:* the hill has $f_{xx} = -0.02$, $f_{yy} = -0.04$ and $f_{xy} = 0$, so $D = 0.0008$. That is positive, and $f_{xx}$ is negative: a peak.
+
+A peak or dip here only beats the points around it. A higher or lower one may be elsewhere.
+
+### Lagrange multipliers
+
+**To find the best $f$ while a constraint $g = c$ holds, look where the two gradients line up, so one is a number $\lambda$ (lambda) times the other:**
+
+$$\nabla f = \lambda\nabla g \qquad g = c$$
+
+*Example:* what is the largest rectangle you can fence with 40 m? Maximize the area $f = xy$ while the fence $g = 2x + 2y = 40$.
+
+1. The gradients are $\nabla f = (y, x)$ and $\nabla g = (2, 2)$.
+2. Lining them up gives $y = 2\lambda$ and $x = 2\lambda$, so $x = y$: a square.
+3. The fence gives $x = y = 10$ m, so the area is 100 m².
+
+![[calculus-lagrange.png|480]]
+
+**Why it works:** walk along the constraint line. While it crosses contours of $f$, you can still do better by going on. The best point is where it only touches one. There, line and contour run the same way, so the gradients, at right angles to them, do too.
+
+**The multiplier $\lambda$ is what loosening the constraint a bit is worth.** Here $\lambda = 5$, so one more meter of fence adds about 5 m².
+
+The equations find worst points as well as best ones, so compare $f$ at each answer, and at the ends of the constraint line if it has any.
 
 ### Integrals over areas and volumes
 
@@ -153,7 +202,7 @@ It has no value on its own. Treat it like an ordinary arrow, and one symbol give
 | Cross it with a vector field | $\nabla\times\mathbf{F}$ | [[#Curl]] |
 | Dot it with itself, then apply it to a scalar field | $\nabla^2 f$ | [[#Laplacian]] |
 
-**The formulas below follow from this.** With $\mathbf{F} = (F_x, F_y, F_z)$, the dot product multiplies matching parts and adds them, so $\frac{\partial}{\partial x}$ meets $F_x$, and so on. The cross product pairs parts that don't match. Its $x$ part is $a_yb_z - a_zb_y$, so curl's is $\frac{\partial F_z}{\partial y} - \frac{\partial F_y}{\partial z}$. For the next part, step every letter along: $x \to y \to z \to x$.
+**The formulas below follow from this.** With $\mathbf{F} = (F_x, F_y, F_z)$, the dot product multiplies matching parts and adds them, so $\frac{\partial}{\partial x}$ meets $F_x$, and so on. The cross product pairs parts that don't match. The $x$ part of $\mathbf{a}\times\mathbf{b}$ is $a_yb_z - a_zb_y$, so curl's is $\frac{\partial F_z}{\partial y} - \frac{\partial F_y}{\partial z}$. For the next part, step every letter along: $x \to y \to z \to x$.
 
 **One difference:** order matters. $\nabla\cdot\mathbf{F}$ is a number at each point, but $\mathbf{F}\cdot\nabla$ is still waiting for something to act on.
 
@@ -227,6 +276,9 @@ For a flat region like this, Stokes' theorem is called **Green's theorem**.
 - [Calculus Volume 1: derivatives](https://openstax.org/books/calculus-volume-1/pages/3-key-equations), [peaks and dips](https://openstax.org/books/calculus-volume-1/pages/4-key-concepts) and [the fundamental theorem](https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus), OpenStax
 - [Table of derivatives](https://openstax.org/books/calculus-volume-2/pages/b-table-of-derivatives), OpenStax
 - [The directional derivative and the gradient](https://www-users.cse.umn.edu/~nykamp/m2374/readings/directderiv), University of Minnesota
+- [Peaks, dips and saddles](https://openstax.org/books/calculus-volume-3/pages/4-7-maxima-minima-problems) and [Lagrange multipliers](https://openstax.org/books/calculus-volume-3/pages/4-8-lagrange-multipliers), OpenStax
+- [What the multiplier means](https://mjo.osborne.economics.utoronto.ca/index.php/tutorial/index/1/35), Martin Osborne, University of Toronto
+- [Backpropagation calculus](https://3blue1brown.com/lessons/backpropagation-calculus), 3Blue1Brown
 - [Area and volume integrals](https://openstax.org/books/calculus-volume-3/pages/5-key-equations), OpenStax
 - [Divergence and curl](https://openstax.org/books/calculus-volume-3/pages/6-5-divergence-and-curl) and [the theorems](https://openstax.org/books/calculus-volume-3/pages/6-key-equations), OpenStax
 - [Curl as twice the turning rate](https://math.mit.edu/~jorloff/suppnotes/suppnotes02/v4.pdf), MIT
