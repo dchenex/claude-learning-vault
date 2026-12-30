@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, computing, logic]
-updated: 2026-12-28
+tags: [explained, computing, logic]
+updated: 2026-12-29
 summary: How the work a method needs grows with input size, plus two limits, the halting problem and P vs NP
 written_by: ai
 ---
 # Computation - Big O and Computing Limits
-
-Explains part of my [[Computation]] card (card 4, back).
 
 ## Big O
 

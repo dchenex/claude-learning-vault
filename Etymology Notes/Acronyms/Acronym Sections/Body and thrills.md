@@ -18,7 +18,7 @@ Sneezes, jumps and tingles.
 | TENS unit | Transcutaneous Electrical Nerve Stimulation | The sticky pads that buzz sore muscles |
 | TKO | Technical KnockOut | The referee stops the fight, even if nobody is out cold |
 
-Related: [[Biology]] (DNA)
+Related: [[Biology - DNA and RNA]]
 
 Back to [[Acronyms]]
 

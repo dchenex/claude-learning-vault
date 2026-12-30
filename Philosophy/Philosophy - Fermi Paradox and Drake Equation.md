@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, philosophy]
-updated: 2026-12-28
+tags: [explained, philosophy]
+updated: 2026-12-29
 summary: Why the silence of the galaxy is a puzzle, and how the Drake equation estimates the number of civilizations we could detect
 written_by: ai
 ---
 # Philosophy - Fermi Paradox and Drake Equation
-
-Explains part of my [[Philosophy]] card (card 3, back).
 
 Others have had plenty of time to reach us, yet we see nobody. The Drake equation estimates how many there are, mostly from guesses.
 
@@ -24,7 +22,7 @@ $$N = R_* \times f_p \times n_e \times f_l \times f_i \times f_c \times L$$
 
 $N$ is the number of civilizations in our galaxy that we could detect now. Each $f$ is a fraction, from 0 to 1.
 
-| Symbol | On the card | Meaning | Value |
+| Symbol | In short | Meaning | Value |
 |---|---|---|---|
 | $R_*$ | stars | New stars per year | About 1 to 3 |
 | $f_p$ | planets | Fraction with planets | Near 1 |

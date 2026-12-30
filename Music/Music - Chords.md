@@ -1,12 +1,12 @@
 ---
-tags: [reference-card, explained, music, acoustics]
-updated: 2026-12-28
+tags: [explained, music, acoustics]
+updated: 2026-12-29
 summary: How to build the eight chord types on any root, how each sounds, and which chords belong to a key.
 written_by: ai
 ---
 # Music - Chords
 
-Explains part of my [[Music]] card (card 4, front). See also [[Music - Circle of Fifths]], [[Music - Frequencies, Intervals and Harmonics]].
+See also [[Music - Circle of Fifths]], [[Music - Frequencies, Intervals and Harmonics]].
 
 ## Chords
 

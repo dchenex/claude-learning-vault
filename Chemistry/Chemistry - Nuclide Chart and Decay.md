@@ -1,12 +1,12 @@
 ---
-tags: [reference-card, explained, chemistry, nuclear]
+tags: [explained, chemistry, nuclear]
 updated: 2026-12-29
 summary: The map of all nuclei by protons and neutrons, why some are stable, and how each kind of decay moves a nucleus on it
 written_by: ai
 ---
 # Chemistry - Nuclide Chart and Decay
 
-Explains part of my [[Chemistry]] card (card 2, front). See also [[Chemistry - Fusion and Fission]].
+See also [[Chemistry - Fusion and Fission]].
 
 ## Nuclide chart
 
@@ -18,7 +18,7 @@ A map of every known nucleus: protons up, neutrons across. A row is one element,
 
 **Why the stable line bends.** The strong force, which holds a nucleus together, reaches only neighbors, but protons repel each other across the whole nucleus. So big nuclei need extra neutrons, which add glue without repulsion.
 
-**Magic numbers** (2, 8, 20, 28, 50, 82, 126) are counts of protons or neutrons that fill a shell, like the electrons in [[Chemistry - Periodic Table and Bonds]]. Such nuclei are harder to break. The card's straight lines mark the numbers from 20 up. Its circles mark four **doubly magic** nuclei, where both counts are magic:
+**Magic numbers** (2, 8, 20, 28, 50, 82, 126) are counts of protons or neutrons that fill a shell, like the electrons in [[Chemistry - Periodic Table and Bonds]]. Such nuclei are harder to break. The chart's straight lines mark the numbers from 20 up. Its circles mark four **doubly magic** nuclei, where both counts are magic:
 
 | Nuclide | Protons | Neutrons |
 |---|---|---|

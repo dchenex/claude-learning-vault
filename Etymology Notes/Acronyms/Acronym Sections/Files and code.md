@@ -18,7 +18,7 @@ What computers are made to understand.
 | NFT | Non-Fungible Token | "Non-fungible" means it can't be swapped like for like |
 | RAID | Redundant Array of Inexpensive Disks | Many drives acting as one, so most setups survive a dead one; the I was later changed to "Independent" |
 
-Related: [[Computation]] (computing timeline)
+Related: [[Computation - Timeline]]
 
 Back to [[Acronyms]]
 

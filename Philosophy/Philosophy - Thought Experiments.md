@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, philosophy]
+tags: [explained, philosophy]
 updated: 2026-12-29
-summary: The card's twelve thought experiments, with the short answer to each and the reasoning behind it
+summary: Twelve thought experiments, with the short answer to each and the reasoning behind it
 written_by: ai
 ---
 # Philosophy - Thought Experiments
-
-Explains part of my [[Philosophy]] card (card 3, back).
 
 ## Thought experiments
 

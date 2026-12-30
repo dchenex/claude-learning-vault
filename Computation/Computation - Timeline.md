@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, computing, logic]
-updated: 2026-12-28
+tags: [explained, computing, logic]
+updated: 2026-12-29
 summary: Key machines, ideas and programming languages from 1936 to 2022, plus Moore's law
 written_by: ai
 ---
 # Computation - Timeline
-
-Explains part of my [[Computation]] card (card 4, back).
 
 ## Computing timeline
 

@@ -1,12 +1,12 @@
 ---
-tags: [reference-card, explained, music, acoustics]
+tags: [explained, music, acoustics]
 updated: 2026-12-29
 summary: How to read sharps, flats, related keys, relative minors and Camelot mixing codes off the circle.
 written_by: ai
 ---
 # Music - Circle of Fifths
 
-Explains part of my [[Music]] card (card 4, front). See also [[Music - Chords]], [[Music - Frequencies, Intervals and Harmonics]].
+See also [[Music - Chords]], [[Music - Frequencies, Intervals and Harmonics]].
 
 ## Circle of fifths with Camelot codes
 

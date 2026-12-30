@@ -1,12 +1,12 @@
 ---
-tags: [reference-card, explained, biology, evolution]
-updated: 2026-12-28
+tags: [explained, biology, evolution]
+updated: 2026-12-29
 summary: How DNA is copied into RNA and read three letters at a time to build a protein, with a worked example
 written_by: ai
 ---
 # Biology - DNA and RNA
 
-Explains part of my [[Biology]] card (card 2, back). See also [[Biology - Timeline of Life]].
+See also [[Biology - Timeline of Life]].
 
 ## DNA and RNA
 
@@ -29,7 +29,7 @@ DNA stores the recipes for proteins. RNA carries a copy of one recipe (a gene) t
 
 **Why three letters?** Proteins use 20 amino acids. Two letters give only $4^2 = 16$ codons. Three give $4^3 = 64$, so several codons can mean the same amino acid. That is why changing one letter of a gene can leave the protein the same.
 
-**Shape is function.** The chain folds, and its shape decides what it can grip and do. The card draws the two common folds: a coil, and flat arrows for strands that line up into a sheet.
+**Shape is function.** The chain folds, and its shape decides what it can grip and do. The two common folds are a coil and a sheet of strands lined up side by side, usually drawn as flat arrows.
 
 ## Sources
 

@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, astronomy, physics]
-updated: 2026-12-28
+tags: [explained, astronomy, physics]
+updated: 2026-12-29
 summary: How far things are in light travel time, and how fast space is stretching
 written_by: ai
 ---
 # Astronomy - Distances and Expansion
-
-Explains part of my [[Astronomy]] card (card 3, front).
 
 ## Distances
 

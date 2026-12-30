@@ -1,12 +1,12 @@
 ---
-tags: [reference-card, explained, music, acoustics]
+tags: [explained, music, acoustics]
 updated: 2026-12-29
 summary: Note and rest lengths, dots, time signatures, and tempo words with seconds per beat.
 written_by: ai
 ---
 # Music - Rhythm
 
-Explains part of my [[Music]] card (card 4, front). See also [[Music - Frequencies, Intervals and Harmonics]].
+See also [[Music - Frequencies, Intervals and Harmonics]].
 
 ## Rhythm
 
@@ -34,7 +34,7 @@ A **beat** is the steady pulse you tap your foot to. A **bar** is one repeating 
 
 A 6/8 bar is as long as a 3/4 bar, but its six 8ths fall into two groups of three, not three of two. You count 8ths and tap once per group, so the beat is a dotted quarter, not the quarter used in the table above.
 
-**Tempo** is beats per minute (bpm). Each word covers a range, and the card gives a typical value. Seconds per beat is $60/\text{bpm}$:
+**Tempo** is beats per minute (bpm). Each word covers a range, and these are typical values. Seconds per beat is $60/\text{bpm}$:
 
 | Word | bpm | Seconds per beat | Feel |
 |---|---|---|---|

@@ -1,12 +1,12 @@
 ---
-tags: [reference-card, explained, chemistry, nuclear]
+tags: [explained, chemistry, nuclear]
 updated: 2026-12-29
 summary: Why both joining light nuclei and splitting heavy ones release energy, and what a fusion plasma needs to keep itself hot
 written_by: ai
 ---
 # Chemistry - Fusion and Fission
 
-Explains part of my [[Chemistry]] card (card 2, front). See also [[Chemistry - Nuclide Chart and Decay]].
+See also [[Chemistry - Nuclide Chart and Decay]].
 
 ## Binding energy
 

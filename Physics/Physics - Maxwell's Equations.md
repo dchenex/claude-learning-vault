@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, physics]
+tags: [explained, physics]
 updated: 2026-12-29
 summary: The four laws of electricity and magnetism, and why they predict light
 written_by: ai
 ---
 # Physics - Maxwell's Equations
-
-Explains part of my [[Physics and Math]] card (card 1, front).
 
 ## Maxwell's equations
 

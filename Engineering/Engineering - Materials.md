@@ -1,12 +1,12 @@
 ---
-tags: [reference-card, explained, engineering, physics]
-updated: 2026-12-28
-summary: Density, stiffness and strength of the card's seven materials, what their names mean, and how to choose between them
+tags: [explained, engineering, physics]
+updated: 2026-12-29
+summary: Density, stiffness and strength of seven common materials, what their names mean, and how to choose between them
 written_by: ai
 ---
 # Engineering - Materials
 
-Explains part of my [[Engineering]] card (card 1, back). See also [[Engineering - Structures]].
+See also [[Engineering - Structures]].
 
 **Stiffness is how little a part deforms. Strength is how much load it takes before damage.** Between alloys of the same metal, strength changes a lot and stiffness hardly at all. Stiffness comes from the bonds between atoms, which alloying usually changes little. Strength depends on how easily layers of atoms slide, which alloying and heat treatment do change. So a part that bends too far but springs back needs to be thicker, while one that stays bent needs a stronger alloy.
 
@@ -48,6 +48,6 @@ Divide by density. The units don't matter, only the comparison.
 
 ## Sources
 
-Density, stiffness and strength of the metals: [material properties](https://mechanicalc.com/reference/material-properties-tables), MechaniCalc. The carbon fiber values are the card's and have no source here.
+Density, stiffness and strength of the metals: [material properties](https://mechanicalc.com/reference/material-properties-tables), MechaniCalc. The carbon fiber values have no source yet.
 
 Specification minimums, which the metal yields match: [6061 and 7075](https://www.aluminum.org/sites/default/files/2022-12/Table_11.1.pdf), [titanium](https://www.upmet.com/sites/default/files/products/datasheet/ti-6al-4v-datasheet.pdf), [304L](https://nks.com/coil/304-stainless-steel/), [17-4](https://www.ssa-corp.com/documents/Data%20Sheet%2017-4-Stainless-Steel-AMS-5643-UNSS17400.pdf), [718](https://www.ssa-corp.com/documents/Data%20Sheet%20718-Nickel-Inconel-718-AMS-5662-UNSN07718.pdf)

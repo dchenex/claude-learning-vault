@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, philosophy]
-updated: 2026-12-28
-summary: The card's seven razors, each with an example, the reason behind it, and where it fails
+tags: [explained, philosophy]
+updated: 2026-12-29
+summary: Seven razors, each with an example, the reason behind it, and where it fails
 written_by: ai
 ---
 # Philosophy - Razors
-
-Explains part of my [[Philosophy]] card (card 3, back).
 
 A razor is a quick rule for cutting away weak ideas. It proves nothing.
 

@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, computing, logic]
-updated: 2026-12-28
-summary: Nyquist sampling and attention explained, with links to the notes on the card's other equations
+tags: [explained, computing, logic]
+updated: 2026-12-29
+summary: Nyquist sampling and attention explained, with links to the notes on four related equations
 written_by: ai
 ---
 # Computation - Equations
-
-Explains part of my [[Computation]] card (card 4, back).
 
 ## Computing equations
 

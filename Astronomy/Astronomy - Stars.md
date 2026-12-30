@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, astronomy, physics]
+tags: [explained, astronomy, physics]
 updated: 2026-12-29
 summary: Reading the H-R diagram, how stars live and die, and the equations for their size, color and end state
 written_by: ai
 ---
 # Astronomy - Stars
-
-Explains part of my [[Astronomy]] card (card 3, front).
 
 ## Stars (H-R diagram)
 

@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, chemistry, nuclear]
+tags: [explained, chemistry, nuclear]
 updated: 2026-12-29
-summary: What pH measures, how to turn a difference in pH into "how many times more acidic", and all ten substances on the card
+summary: What pH measures, how to turn a difference in pH into "how many times more acidic", and ten common substances
 written_by: ai
 ---
 # Chemistry - pH Scale
-
-Explains part of my [[Chemistry]] card (card 2, front).
 
 ## pH scale
 
@@ -40,5 +38,5 @@ So $[\text{H}^+] = 0.001 = 10^{-3}$ gives pH 3. The minus sign is why more $\tex
 
 ## Sources
 
-- [The pH scale](https://courses.lumenlearning.com/suny-wmopen-biology1/chapter/the-ph-scale/), Lumen Learning. Its values are typical and differ a little from the card.
+- [The pH scale](https://courses.lumenlearning.com/suny-wmopen-biology1/chapter/the-ph-scale/), Lumen Learning. Its values are typical and differ a little from the table above.
 - [What is pH?](https://www.epa.gov/goldkingmine/what-ph), US EPA

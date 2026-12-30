@@ -1,12 +1,12 @@
 ---
-tags: [reference-card, explained, music, acoustics]
-updated: 2026-12-28
+tags: [explained, music, acoustics]
+updated: 2026-12-29
 summary: Turning notes into hertz, what each interval ratio means and sounds like, and why strings produce those ratios.
 written_by: ai
 ---
 # Music - Frequencies, Intervals and Harmonics
 
-Explains part of my [[Music]] card (card 4, front). See also [[Music - Circle of Fifths]], [[Music - Chords]], [[Music - Sound and Hearing]].
+See also [[Music - Circle of Fifths]], [[Music - Chords]], [[Music - Sound and Hearing]].
 
 The ear compares pitches by the ratio of their frequencies. Doubling is always an octave.
 
@@ -20,7 +20,7 @@ $f$ is the note's frequency in hertz (Hz), vibrations per second. $n$ is its dis
 
 **Why 12 and 2.** An octave doubles the frequency, split into 12 equal ratios. Each semitone multiplies by $2^{1/12} \approx 1.06$.
 
-**The 4 in A4 is the octave number.** It goes up at each C: B3, then C4 (middle C). The card shows octave 4. For others, double or halve: A5 is 880, A3 is 220.
+**The 4 in A4 is the octave number.** It goes up at each C: B3, then C4 (middle C). For the same note in another octave, double or halve: A5 is 880, A3 is 220.
 
 ## Intervals
 
@@ -57,7 +57,7 @@ $f_1$ is the lowest frequency, the root, and $f_k$ is the $k$th harmonic. On an 
 |---|---|---|
 | 1 | 110 | root |
 | 2 | 220 | octave |
-| 3 | 330 | octave + fifth ("+ fifth" on the card) |
+| 3 | 330 | octave + fifth |
 | 4 | 440 | 2 octaves |
 
 **The simple ratios appear here.** Harmonics 2 and 1 are an octave (2:1), 3 and 2 a 5th (3:2), 4 and 3 a 4th (4:3). A plucked string plays many harmonics at once, and their mix is why a guitar and a flute sound different on the same note. Touch the string lightly at its midpoint (the 12th fret) and only the even harmonics are left, so you hear the octave.

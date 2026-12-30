@@ -1,12 +1,12 @@
 ---
-tags: [reference-card, explained, engineering, physics]
+tags: [explained, engineering, physics]
 updated: 2026-12-29
-summary: What the card's seven physics equations say, what each symbol means, and what each is used for
+summary: What seven physics equations say, what each symbol means, and what each is used for
 written_by: ai
 ---
 # Engineering - Physics Equations
 
-Explains part of my [[Engineering]] card (card 1, back). The von Mises equation is in [[Engineering - Structures#Von Mises stress]].
+The von Mises equation is in [[Engineering - Structures#Von Mises stress]].
 
 ## Physics equations
 

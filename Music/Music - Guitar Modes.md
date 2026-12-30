@@ -1,12 +1,12 @@
 ---
-tags: [reference-card, explained, music, acoustics]
-updated: 2026-12-28
+tags: [explained, music, acoustics]
+updated: 2026-12-29
 summary: Reading the fretboard pattern, moving it to any key, and what each of the seven modes sounds like.
 written_by: ai
 ---
 # Music - Guitar Modes
 
-Explains part of my [[Music]] card (card 4, front). See also [[Music - Circle of Fifths]], [[Music - Chords]].
+See also [[Music - Circle of Fifths]], [[Music - Chords]].
 
 ## Guitar modes
 
@@ -14,7 +14,7 @@ A **mode** is a major scale with a different note treated as home. Same seven no
 
 ![[Card 4 front - Music.png]]
 
-**Reading the drawing** (the fretboard on the card). Each horizontal line is a string, with the thickest (low E) at the bottom and the headstock to the left. Each box is one fret, one [[Music - Frequencies, Intervals and Harmonics#Notes in hertz|semitone]]. The numbers are notes of the major scale, which starts on 1.
+**Reading the drawing** (the fretboard under "Guitar modes"). Each horizontal line is a string, with the thickest (low E) at the bottom and the headstock to the left. Each box is one fret, one [[Music - Frequencies, Intervals and Harmonics#Notes in hertz|semitone]]. The numbers are notes of the major scale, which starts on 1.
 
 - **Solid dots (1 2 3 5 6)** are the major pentatonic, a safe scale to improvise with. It skips 4 and 7, the notes most likely to clash.
 - **Open circles (4, 7)** complete the major scale.

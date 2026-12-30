@@ -18,7 +18,7 @@ Plugs, chips and calls.
 | USB | Universal Serial Bus | One plug meant to replace many different ones |
 | VoIP | Voice over Internet Protocol | Phone calls that travel over the internet |
 
-Related: [[Computation]] (QR codes, encryption)
+Related: [[Computation - QR Codes]], [[Computation - Encryption]]
 
 Back to [[Acronyms]]
 

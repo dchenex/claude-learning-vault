@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, physics]
+tags: [explained, physics]
 updated: 2026-12-29
-summary: What each physical constant on the card means, with values, units and a use for each, plus hydrogen's 21 cm line
+summary: What each physical constant means, with values, units and a use for each, plus hydrogen's 21 cm line
 written_by: ai
 ---
 # Physics - Constants
-
-Explains part of my [[Physics and Math]] card (card 1, front).
 
 ## Planck
 
@@ -15,7 +13,7 @@ Explains part of my [[Physics and Math]] card (card 1, front).
 | $h$ | $6.63\times10^{-34}$ J s | Planck constant: energy of a light packet per hertz of frequency |
 | $\hbar$ | $1.05\times10^{-34}$ J s | Reduced Planck constant, $h/2\pi$: for frequency in radians per second |
 | $l_P$ | $1.62\times10^{-35}$ m | Planck length, $\sqrt{\hbar G/c^3}$ |
-| $\bar l_P$ | $8.10\times10^{-35}$ m | Reduced Planck length, $\hbar/(\bar m_Pc) = \sqrt{8\pi}\,l_P$. Longer than $l_P$, because it goes with the smaller reduced mass. Not on the card. |
+| $\bar l_P$ | $8.10\times10^{-35}$ m | Reduced Planck length, $\hbar/(\bar m_Pc) = \sqrt{8\pi}\,l_P$. Longer than $l_P$, because it goes with the smaller reduced mass. |
 | $t_P$ | $5.39\times10^{-44}$ s | Planck time, $l_P/c$: how long light takes to cross $l_P$ |
 | $m_P$ | $2.18\times10^{-8}$ kg | Planck mass, $\sqrt{\hbar c/G}$ |
 | $\bar m_P$ | $4.34\times10^{-9}$ kg | Reduced Planck mass, $m_P/\sqrt{8\pi}$: shortens gravity formulas, which are full of $8\pi G$ |
@@ -53,7 +51,7 @@ $c = 1/\sqrt{\mu_0\varepsilon_0}$, because light is an [[Physics - Maxwell's Equ
 | $e$ | $1.60\times10^{-19}$ C | Charge of a proton. An electron has $-e$. |
 | $N_A$ | $6.02\times10^{23}$ per mole | Avogadro: particles in a mole. That many carbon-12 atoms (mass 12) weigh 12 g. |
 
-**eV as a mass:** $E = mc^2$, so divide by $c^2$: $1.60\times10^{-19}/(3.00\times10^8)^2 = 1.78\times10^{-36}$ kg. Physicists drop the $c^2$, so the card gives masses in GeV (billions of eV). [[Physics - Natural Units]] explains why they can.
+**eV as a mass:** $E = mc^2$, so divide by $c^2$: $1.60\times10^{-19}/(3.00\times10^8)^2 = 1.78\times10^{-36}$ kg. Physicists drop the $c^2$, so particle masses are given in GeV (billions of eV). [[Physics - Natural Units]] explains why they can.
 
 ## Hydrogen's 21 cm line
 

@@ -6,7 +6,7 @@ written_by: ai
 ---
 # Physics - Natural Units
 
-Used in [[Physics - Gauge Symmetry#The math, in four steps]] and in the masses on my [[Physics and Math]] card. The values of the constants are in [[Physics - Constants]].
+Used in [[Physics - Gauge Symmetry#The math, in four steps]] and in the masses in [[Physics - Standard Model]]. The values of the constants are in [[Physics - Constants]].
 
 **Natural units are chosen so that the speed of light $c$ and the reduced Planck constant $\hbar$ both equal 1.** Both then drop out of the equations, and one unit, usually the GeV, measures almost everything.
 

@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, computing, logic]
+tags: [explained, computing, logic]
 updated: 2026-12-29
 summary: What AND, OR, NAND and NOT do, how gates add numbers, and De Morgan's law
 written_by: ai
 ---
 # Computation - Logic Gates
-
-Explains part of my [[Computation]] card (card 4, back).
 
 ## Logic gates
 
@@ -14,7 +12,7 @@ Explains part of my [[Computation]] card (card 4, back).
 
 A gate takes in 0s and 1s (low and high voltages in a chip) and gives out a single 0 or 1.
 
-| Gate | Output is 1 when | Formula | Shape on the card |
+| Gate | Output is 1 when | Formula | Shape |
 |---|---|---|---|
 | AND | Both are 1 | $A \land B$ | Flat back, round front |
 | OR | At least one is 1 | $A \lor B$ | Curved back, pointed front |

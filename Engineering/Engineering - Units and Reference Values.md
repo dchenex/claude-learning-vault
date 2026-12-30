@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, engineering, physics]
-updated: 2026-12-28
+tags: [explained, engineering, physics]
+updated: 2026-12-29
 summary: Unit conversions, the difference between lb, lbf and slug, and reference values for Earth and space
 written_by: ai
 ---
 # Engineering - Units and Reference Values
-
-Explains part of my [[Engineering]] card (card 1, back).
 
 **The trap:** lb is mass, lbf is force. On Earth, 1 lb weighs 1 lbf.
 
@@ -47,7 +45,7 @@ The 32.2 is Earth's gravity in ft/s². In free fall, 1 lbf accelerates 1 lb at 3
 |---|---|---|
 | Gravity | 9.81 m/s² | Speed a falling object gains each second, ignoring air. The same for any mass: twice the mass is pulled twice as hard, but is twice as hard to speed up. See [[Engineering - Physics Equations#Gravitation]]. |
 | Pressure | $1.01\times10^5$ Pa | Weight of the air above you: on each square meter, as much as a 10,300 kg mass weighs ($101{,}000/9.81$) |
-| Speed of sound | 340 m/s | In air at 15 °C. Molecules move faster in warmer air, so at 20 °C it is the 343 on the [[Music]] card. |
+| Speed of sound | 340 m/s | In air at 15 °C. Molecules move faster in warmer air, so at 20 °C it is 343: see [[Music - Sound and Hearing]]. |
 | Earth radius | $6.38\times10^6$ m | At the equator |
 | Distance to Sun | $1.50\times10^{11}$ m | Average. Light takes 8.3 minutes. |
 | Universe diameter | $8.80\times10^{26}$ m | 93 billion light years, for the part we can see. Light has had only 13.8 billion years to travel, but the space behind it kept stretching. See [[Astronomy - Distances and Expansion]]. |

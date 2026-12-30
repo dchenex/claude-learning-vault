@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, computing, logic]
+tags: [explained, computing, logic]
 updated: 2026-12-29
 summary: How RSA, ECC, LWE and AES lock data, with a small worked example of each public key method
 written_by: ai
 ---
 # Computation - Encryption
-
-Explains part of my [[Computation]] card (card 4, back).
 
 ## Encryption
 

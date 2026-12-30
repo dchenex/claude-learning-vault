@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, computing, logic]
+tags: [explained, computing, logic]
 updated: 2026-12-29
 summary: The five parts of a QR code, how it repairs damage, and what the 30% means
 written_by: ai
 ---
 # Computation - QR Codes
-
-Explains part of my [[Computation]] card (card 4, back).
 
 ## QR code anatomy
 
@@ -36,7 +34,7 @@ Each error takes two extra points. With one extra, you would see that something 
 
 Higher levels leave less room for the message. Finders have no backup, so covering one can stop the scan.
 
-**Your card's code** says "DC CARD 4" at level H. It holds 44 blocks: 16 for the message (padded to fill them) and 28 for repair. At two per error, 28 can fix 14 wrong blocks, just over 30% of 44.
+**The code in the picture** is at level H. It holds 44 blocks: 16 for the message (padded to fill them) and 28 for repair. At two per error, 28 can fix 14 wrong blocks, just over 30% of 44.
 
 ## Sources
 

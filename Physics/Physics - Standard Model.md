@@ -1,12 +1,10 @@
 ---
-tags: [reference-card, explained, physics]
+tags: [explained, physics]
 updated: 2026-12-29
 summary: The particles that make up matter and carry forces, the symmetry behind the forces, and what the model leaves open
 written_by: ai
 ---
 # Physics - Standard Model
-
-Explains part of my [[Physics and Math]] card (card 1, front).
 
 **Matter is 12 particles. Forces act by swapping bosons between them, and the Higgs field gives most particles their mass.**
 
@@ -14,7 +12,7 @@ Explains part of my [[Physics and Math]] card (card 1, front).
 
 ![[sm-particles.png|800]]
 
-The card draws bosons as circles and leaves out neutrinos (ν). [[Physics - Constants#Atomic|GeV]] is energy used as mass.
+[[Physics - Constants#Atomic|GeV]] is energy used as mass.
 
 ### Matter
 
@@ -76,7 +74,7 @@ $\mathcal{L}$ is the Lagrangian, which the equations of motion follow from. [[Ph
 ### What it leaves open
 
 - **Gravity, dark matter and dark energy** are not in it.
-- **19 numbers have to be measured:** the 9 matter masses on the card, 4 for how the W mixes the generations of quarks, 3 force strengths, 2 for the Higgs, and 1 for how differently the strong force treats matter and antimatter. That last one is zero, or very close, and nobody knows why.
+- **19 numbers have to be measured:** the 9 matter masses other than the neutrinos', 4 for how the W mixes the generations of quarks, 3 force strengths, 2 for the Higgs, and 1 for how differently the strong force treats matter and antimatter. That last one is zero, or very close, and nobody knows why.
 - **Neutrino mass:** the original model says zero, but they have some.
 - **More matter than antimatter:** the model's difference between them is far too small to explain it.
 - **The Higgs boson's mass** is $10^{17}$ times below the [[Physics - Constants#Planck|Planck mass]] ($1.2\times10^{19}$ GeV). Any new physics in between should pull it up.

@@ -1,14 +1,12 @@
 ---
-tags: [reference-card, explained, philosophy]
-updated: 2026-12-28
-summary: The card's 24 schools of thought, each with its main idea and its card quote explained
+tags: [explained, philosophy]
+updated: 2026-12-29
+summary: 24 schools of thought, each with its main idea and a quote explained
 written_by: ai
 ---
 # Philosophy - Schools of Thought
 
-Explains part of my [[Philosophy]] card (card 3, back).
-
-Entries follow the card's order. Quotation marks are real quotes and ~ marks a paraphrase.
+Quotation marks are real quotes and ~ marks a paraphrase.
 
 ## Schools of thought: early
 

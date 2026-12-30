@@ -1,12 +1,12 @@
 ---
-tags: [reference-card, explained, biology, evolution]
+tags: [explained, biology, evolution]
 updated: 2026-12-29
-summary: The eight levels from domain to species, with a dog as the example, and how to read the card's family tree
+summary: The eight levels from domain to species, with a dog as the example, and how to read a family tree
 written_by: ai
 ---
 # Biology - Classification
 
-Explains part of my [[Biology]] card (card 2, back). See also [[Biology - Timeline of Life]].
+See also [[Biology - Timeline of Life]].
 
 ## Classification: a dog and its relatives
 

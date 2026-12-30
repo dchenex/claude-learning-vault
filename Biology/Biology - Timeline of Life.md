@@ -1,12 +1,12 @@
 ---
-tags: [reference-card, explained, biology, evolution]
+tags: [explained, biology, evolution]
 updated: 2026-12-29
-summary: When each thing on the card arrived and what it is, from Earth to farming, plus how to read the log scale and how firm the dates are
+summary: When each milestone arrived and what it is, from Earth to farming, plus how to read the log scale and how firm the dates are
 written_by: ai
 ---
 # Biology - Timeline of Life
 
-Explains part of my [[Biology]] card (card 2, back). See also [[Biology - Geologic Periods and Mass Extinctions]] for the five crosses on the scale.
+See also [[Biology - Geologic Periods and Mass Extinctions]] for the five crosses on the scale.
 
 ## What arrived when
 
@@ -34,7 +34,7 @@ Almost everything familiar came late. Animals appear only in the last sixth of E
 | Hominins | 7 million | Our side of the split from chimpanzees |
 | Stone tools | 3.3 million | Older than our genus, *Homo* |
 | Ice ages | 2.6 million | Ice sheets come and go. We live in a warm gap. |
-| Fire | 1.8 million | Using it, not making it. Evidence spans 1.07 to 1.79 million, and the card uses the old end. |
+| Fire | 1.8 million | Using it, not making it. Evidence spans 1.07 to 1.79 million, and this uses the old end. |
 | Woolly mammoths | 700,000 | Elephant relatives built for cold |
 | Humans | 300,000 | Oldest *Homo sapiens* fossils, Morocco |
 | Cave art | 68,000 | Hand stencil, Indonesia |

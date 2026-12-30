@@ -1,12 +1,12 @@
 ---
-tags: [reference-card, explained, engineering, physics]
+tags: [explained, engineering, physics]
 updated: 2026-12-29
 summary: How to check a part for bending, buckling, pressure and combined stress, with worked examples
 written_by: ai
 ---
 # Engineering - Structures
 
-Explains part of my [[Engineering]] card (card 1, back). See also [[Engineering - Materials]].
+See also [[Engineering - Materials]].
 
 ## Structures
 
