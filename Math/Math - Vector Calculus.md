@@ -84,7 +84,7 @@ $t$ is time. This is $\nabla f$ dotted with your velocity.
 
 **For longer chains, multiply along each path from input to output, then add up the paths.** Neural networks get their gradients this way: working back from the error, layer by layer, gives its slope for every weight in one pass (**backpropagation**).
 
-**Vanishing gradient:** in a deep network, those multiplied slopes can shrink to almost nothing. If each layer's slope is $\frac12$, 20 layers leave $\left(\frac12\right)^{20}$, about a millionth, so the early layers barely learn. **Skip connections** help by adding a layer's input $x$ to its output $g(x)$. The slope of $x + g(x)$ is $1 + g'(x)$, and that 1 is a path straight back that doesn't shrink. More in [[Computation - Machine Learning]].
+**Vanishing gradient:** in a deep network, those multiplied slopes can shrink to almost nothing. If each layer's slope is $\frac12$, 20 layers leave $\left(\frac12\right)^{20}$, about a millionth, so the early layers barely learn. More in [[Computation - Machine Learning#Vanishing gradient|Machine Learning]].
 
 ### Peaks, dips and saddles
 
@@ -166,7 +166,6 @@ The single theorem behind all five is called the **generalized Stokes theorem**.
 - [Peaks, dips and saddles](https://openstax.org/books/calculus-volume-3/pages/4-7-maxima-minima-problems), OpenStax
 - [Backpropagation calculus](https://3blue1brown.com/lessons/backpropagation-calculus), 3Blue1Brown
 - [The vanishing gradient problem](https://eng.libretexts.org/Bookshelves/Computer_Science/Applied_Programming/Neural_Networks_and_Deep_Learning_\(Nielsen\)/05%3A_Why_are_deep_neural_networks_hard_to_train/5.01%3A_The_vanishing_gradient_problem), Nielsen
-- [How skip connections carry the gradient](https://ar5iv.labs.arxiv.org/html/1603.05027), He and others, 2016
 - [Divergence and curl](https://openstax.org/books/calculus-volume-3/pages/6-5-divergence-and-curl) and [the theorems](https://openstax.org/books/calculus-volume-3/pages/6-key-equations), OpenStax
 - [Curl as twice the turning rate](https://math.mit.edu/~jorloff/suppnotes/suppnotes02/v4.pdf), MIT
 - [Generalized Stokes theorem](https://en.wikipedia.org/wiki/Generalized_Stokes_theorem), Wikipedia
