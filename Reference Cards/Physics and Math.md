@@ -7,7 +7,7 @@ updated: 2026-12-29
 
 # Physics and Math
 
-Card 1, front. Back: [[Engineering]]. All cards: [[Reference Cards]].
+Card 1, front. Back: [[Engineering]].
 
 ![[Card 1 front - Physics and Math.png]]
 

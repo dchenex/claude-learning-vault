@@ -7,7 +7,7 @@ updated: 2026-12-29
 
 # Philosophy
 
-Card 3, back. Front: [[Astronomy]]. All cards: [[Reference Cards]].
+Card 3, back. Front: [[Astronomy]].
 
 ![[Card 3 back - Philosophy.png]]
 

@@ -7,7 +7,7 @@ updated: 2026-12-29
 
 # Computation
 
-Card 4, back. Front: [[Music]]. All cards: [[Reference Cards]].
+Card 4, back. Front: [[Music]].
 
 ![[Card 4 back - Computation.png]]
 

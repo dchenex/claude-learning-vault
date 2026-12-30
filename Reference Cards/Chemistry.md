@@ -7,7 +7,7 @@ updated: 2026-12-29
 
 # Chemistry
 
-Card 2, front. Back: [[Biology]]. All cards: [[Reference Cards]].
+Card 2, front. Back: [[Biology]].
 
 ![[Card 2 front - Chemistry.png]]
 
