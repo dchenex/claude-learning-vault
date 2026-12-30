@@ -1,7 +1,7 @@
 ---
 tags: [explained, chemistry, nuclear]
 updated: 2026-12-30
-summary: What binding energy is, why joining light nuclei releases it, what a fusion plasma needs to keep itself hot, and the main reactor designs
+summary: What binding energy is, why joining light nuclei releases it, the main fusion reactions, what a plasma needs to keep itself hot (compared with the Sun), and the main reactor designs
 written_by: ai
 ---
 # Chemistry - Fusion
@@ -33,9 +33,30 @@ $$0.0304\times931.5 \approx 28.3\ \text{MeV} \qquad \frac{28.3}{4} \approx 7.1\ 
 
 **Iron-56 sits practically at the peak,** at almost 9 MeV, so fusing it costs energy. When a heavy star's core has turned to iron, no fusion heat is left to hold it up, and it collapses: see [[Astronomy - Stars#Stellar evolution]].
 
-## Lawson criterion
+## Fusion reactions
 
-This is what a deuterium-tritium (D-T) plasma, a gas so hot that its electrons have come loose, needs to keep itself hot. At that point, called ignition, the helium made by fusion replaces the heat that leaks out:
+**Deuterium-tritium (D-T) is the one nearly every reactor plans to use,** because it fuses fastest at the lowest temperature. Both are hydrogen, with 1 and 2 neutrons:
+
+![[fusion-deuterium-tritium.png|650]]
+
+$$^{2}\text{H} + {}^{3}\text{H} \to {}^{4}\text{He}\ (3.5\ \text{MeV}) + n\ (14.1\ \text{MeV})$$
+
+The light neutron flies off fastest, so it takes 80% of the 17.6 MeV.
+
+| Fuel | Makes | Energy | Best temperature | For and against |
+|---|---|---|---|---|
+| Deuterium + tritium | Helium-4 + neutron | 17.6 MeV | 160 million °C | Easiest. Tritium must be made, and the neutrons damage the walls and make them radioactive. |
+| Deuterium + deuterium | Helium-3 + neutron, or tritium + proton, about equally often | 3.3 or 4.0 MeV | Similar | Deuterium comes from seawater, but it fuses far more slowly |
+| Deuterium + helium-3 | Helium-4 + proton | 18.3 MeV | 670 million °C | Few neutrons, but helium-3 is very rare on Earth |
+| Proton + boron-11 | 3 helium-4 | 8.7 MeV | 1,400 million °C | Common fuel and almost no neutrons, but the plasma tends to lose heat faster than it makes it |
+
+## What fusion needs
+
+Nuclei are all positive, so they repel each other. They must hit hard enough to get close, where the strong force takes over and pulls them together. That takes heat, and enough collisions before the heat leaks away.
+
+### Lawson criterion
+
+This is what a D-T plasma, a gas so hot that its electrons have come loose, needs to keep itself hot. At that point, called ignition, the helium made by fusion replaces the heat that leaks out:
 
 $$n\,T\,\tau \ge 3\times10^{21}\ \text{keV·s/m}^3$$
 
@@ -48,6 +69,21 @@ The $3\times10^{21}$ is the lowest value, reached near 14 keV, about 160 million
 *Example:* at $n = 10^{20}\ \text{m}^{-3}$ and $T = 15\ \text{keV}$, close to the best temperature:
 
 $$\tau = \frac{3\times10^{21}}{10^{20}\times15} = 2\ \text{s}$$
+
+### Compared with the Sun
+
+**A reactor can't copy the Sun, so it has to run about ten times hotter.** The Sun's weight does the holding, and its size keeps the heat in:
+
+| | The Sun's core | A reactor (ITER's plan) |
+|---|---|---|
+| Held by | Gravity | Magnets |
+| Temperature | 15 million °C | 150 million °C |
+| Density | 150 times that of water | Hundreds of thousands of times thinner than air |
+| Heat stays in for | More than 100,000 years | A few seconds |
+| Fuel | Ordinary hydrogen | Deuterium and tritium |
+| Heat made per cubic meter | 280 W, about like a compost heap | 600,000 W |
+
+**The Sun burns slowly.** It turns 4 protons into one helium-4, releasing 26.7 MeV. The first step needs a proton to turn into a neutron just as two protons meet, which is so unlikely that an average proton waits billions of years. That is why the Sun lasts, and why a reactor needs a faster fuel. The Sun is bright only because it is huge.
 
 ## Reactor designs
 
@@ -77,7 +113,7 @@ Charged particles spiral along magnetic field lines, so a ring-shaped field give
 
 ### Getting power out
 
-Deuterium-tritium fusion makes helium and a fast neutron. The charged helium stays in the magnetic field and keeps the plasma hot. The neutron has no charge, so it flies out with 80% of the energy into a thick **blanket** around the plasma. The blanket has two jobs:
+The helium from D-T fusion is charged, so it stays in the magnetic field and keeps the plasma hot. The neutron has no charge, so it flies out into a thick **blanket** around the plasma. The blanket has two jobs:
 
 - **Heat:** stopping the neutrons heats it, and that heat makes steam for a turbine.
 - **Fuel:** tritium is rare because half of it decays in 12 years. Lithium in the blanket makes more: $^{6}\text{Li} + n \to {}^{4}\text{He} + {}^{3}\text{H}$. Nobody has done this at large scale yet.
@@ -92,6 +128,7 @@ Old stars fuse three helium-4 nuclei into one carbon-12, which is 0.0989 atomic 
 
 - [Lawson criterion](https://en.wikipedia.org/wiki/Lawson_criterion), Wikipedia
 - [Progress toward fusion breakeven](https://arxiv.org/pdf/2505.03834)
+- [Nuclear fusion](https://en.wikipedia.org/wiki/Nuclear_fusion), [solar core](https://en.wikipedia.org/wiki/Solar_core), [proton–proton chain](https://en.wikipedia.org/wiki/Proton%E2%80%93proton_chain) and [ITER](https://en.wikipedia.org/wiki/ITER), Wikipedia
 - [Nuclear fusion power](https://world-nuclear.org/information-library/current-and-future-generation/nuclear-fusion-power), World Nuclear Association
 - [Magnetic confinement](https://en.wikipedia.org/wiki/Magnetic_confinement_fusion), [tokamak](https://en.wikipedia.org/wiki/Tokamak), [magnetized target fusion](https://en.wikipedia.org/wiki/Magnetized_target_fusion), [breeding blanket](https://en.wikipedia.org/wiki/Breeding_blanket) and [SPARC](https://en.wikipedia.org/wiki/SPARC_\(tokamak\)), Wikipedia
 - [Nuclear fusion, explained](https://www.nuclearnewsnetwork.com/news/nuclear-fusion-explained), Nuclear News Network (laser results)

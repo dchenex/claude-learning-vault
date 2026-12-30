@@ -1,7 +1,7 @@
 ---
 tags: [explained, chemistry, nuclear]
 updated: 2026-12-30
-summary: Why splitting a heavy nucleus releases energy, what keeps a chain reaction going, which materials can be used, how reactors are built and controlled, and their safety systems
+summary: Why splitting a heavy nucleus releases energy, what keeps a chain reaction going, which materials can be used, how uranium is enriched, how reactors are built and kept safe, and what happens to the waste
 written_by: ai
 ---
 # Chemistry - Fission
@@ -69,6 +69,25 @@ $$^{232}\text{Th} + n \to {}^{233}\text{Th} \xrightarrow{\beta^-} {}^{233}\text{
 
 This happens in every uranium reactor. Plutonium made in the fuel ends up giving about a third of the energy.
 
+## Uranium enrichment
+
+**Enriching raises the share of uranium-235.** Natural uranium has only 0.7%, too little to keep a chain going in ordinary water, which absorbs some of the neutrons.
+
+**It is hard because the two kinds are chemically the same.** Only weight tells them apart, and it barely does. The uranium is made into a gas, uranium hexafluoride, whose molecules are about 1% lighter when they hold uranium-235. Two ways to use that:
+
+- **Centrifuge,** used by all commercial plants today: the gas spins very fast, and the heavier molecules drift toward the wall. Gas from near the middle is slightly enriched, so it passes through many machines in a row.
+- **Gaseous diffusion,** the older way: the gas is pushed through a porous wall, and the lighter molecules get through slightly more often. It takes about 50 times the energy.
+
+| Uranium-235 | Name | Used for |
+|---|---|---|
+| About 0.2% | Depleted | What is left over. Dense, so used as weights and shielding. |
+| 0.7% | Natural | Heavy water reactors |
+| 3 to 5% | Low-enriched | Most power reactors |
+| 5 to 20% | High-assay low-enriched (HALEU) | Some new, smaller reactor designs |
+| Above 20% | Highly enriched | Some research and naval reactors. Weapons use about 90%. |
+
+The same machines can make reactor fuel or weapons material, so enrichment plants are inspected under international agreements.
+
 ## Reactor design
 
 **A reactor is a way to boil water.** Fission heats the core, a coolant carries the heat away, and steam turns a turbine. This is a pressurized water reactor, the most common kind, with its safety systems in orange:
@@ -117,6 +136,28 @@ Three jobs must always get done: stop the reaction, cool the core, and keep radi
 
 **Radioactive material has three walls to get through:** the metal tubes around the fuel, the steel vessel and pipes, and the containment building.
 
+## Nuclear waste
+
+**Used fuel is small in amount, but extremely radioactive.** The uranium itself is only weakly radioactive. The danger comes from what the reactor adds:
+
+| In used fuel | Share | How long it matters |
+|---|---|---|
+| Uranium, nearly all uranium-238 | About 96% | Weakly radioactive for billions of years |
+| Split pieces, such as cesium-137 and strontium-90 | About 3% | Most of the radiation and heat at first. Those two halve every 30 years, so they are nearly gone after 300. |
+| Plutonium and other heavy elements | About 1% | Most of the radiation later on. Plutonium-239 halves every 24,000 years. |
+
+**How long it stays dangerous.** Over 99% of the radioactivity is gone within 40 to 50 years, but the rest fades slowly. Used fuel takes about 300,000 years to fall to the level of the ore it came from.
+
+**What happens to it**
+
+1. **Pool:** at least 5 years under several meters of water, which cools it and blocks the radiation
+2. **Dry cask:** sealed in steel and concrete, cooled only by air. This is storage, not a final answer.
+3. **Deep burial:** sealed in metal, packed in clay and put hundreds of meters down in stable rock. Finland's Onkalo, about 400 m deep, is the first built for used fuel. It got its operating license in October 2026 and awaits final inspections. The US plan for Yucca Mountain is stalled, so its used fuel stays mostly at the power plants.
+
+**Reprocessing** separates the uranium and plutonium to use as fuel again, as France does. What is left is melted into glass. It takes up about a fifth of the space and falls to ore level in about 9,000 years. The drawback is that separated plutonium could be used in weapons.
+
+**Most nuclear waste isn't used fuel.** About 90% by volume is low-level, such as gloves and tools, with 1% of the radioactivity. High-level waste is 3% of the volume and 95% of the radioactivity.
+
 ## Sources
 
 - [Fission](https://openstax.org/books/college-physics-ap-courses-2e/pages/32-6-fission), OpenStax College Physics
@@ -124,4 +165,5 @@ Three jobs must always get done: stop the reaction, cool the core, and keep radi
 - [Physics of nuclear energy](https://world-nuclear.org/information-library/nuclear-fuel-cycle/introduction/physics-of-nuclear-energy) and [nuclear power reactors](https://world-nuclear.org/information-library/nuclear-power-reactors/overview/nuclear-power-reactors), World Nuclear Association
 - [Uranium-233](https://en.wikipedia.org/wiki/Uranium-233), [plutonium-239](https://en.wikipedia.org/wiki/Plutonium-239) and [decay heat](https://en.wikipedia.org/wiki/Decay_heat), Wikipedia
 - [Pressurized water reactor systems](https://www.nrc.gov/docs/ML1122/ML11221A150.pdf), US Nuclear Regulatory Commission, and [reactor safety systems](https://en.wikipedia.org/wiki/Nuclear_reactor_safety_system), Wikipedia
+- World Nuclear Association: [uranium enrichment](https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment), [waste management](https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-waste/radioactive-waste-management), [storage and disposal](https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-waste/storage-and-disposal-of-radioactive-waste), [reprocessing](https://world-nuclear.org/information-library/nuclear-fuel-cycle/fuel-recycling/processing-of-used-nuclear-fuel)
 - Still without a source: the example reactions for plutonium-239 and uranium-233 (their numbers balance), and uranium-233's 2.5 neutrons
