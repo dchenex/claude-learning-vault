@@ -6,11 +6,21 @@ written_by: ai
 ---
 # Math - Vector Calculus
 
-**Vector calculus is derivatives and integrals for fields, which are things spread through space.** A **scalar field** has a number at every point, like temperature. A **vector field** has an arrow at every point, like wind or flowing water:
+**Vector calculus is derivatives and integrals for fields, which are things spread through space.** A **scalar field** has a number at every point, like temperature. A **vector field** has an arrow at every point, like wind.
+
+| Tool | Symbol | What it tells you | Takes → gives |
+|---|---|---|---|
+| [[#Del\|Partial derivative]] | $\dfrac{\partial f}{\partial x}$ | Rate of change when only $x$ moves | scalar field → scalar field |
+| [[#Divergence]] | $\nabla\cdot\mathbf{F}$ | How much flows out of a point | vector field → scalar field |
+| [[#Curl]] | $\nabla\times\mathbf{F}$ | How much it swirls around a point | vector field → vector field |
+| [[#Gradient]] | $\nabla f$ | Which way is steepest uphill, and how steep | scalar field → vector field |
+| [[#Laplacian]] | $\nabla^2 f$ | How a point compares with its surroundings | scalar field → scalar field |
+
+Here are three vector fields, drawn as flowing water:
 
 ![[calculus-divergence-and-curl.png|800]]
 
-[[#Divergence]] measures how much a flow spreads out, and [[#Curl]] how much it turns. The yellow cross is a tiny paddle wheel dropped into the water, and the yellow arrow is the way it spins.
+The yellow cross is a tiny paddle wheel dropped into the water, and the yellow arrow is the way it spins.
 
 ## Del
 
@@ -20,13 +30,7 @@ $$\nabla = \left(\frac{\partial}{\partial x},\ \frac{\partial}{\partial y},\ \fr
 
 $\frac{\partial}{\partial x}$ is a **partial derivative**: the rate of change when only $x$ moves and everything else stays constant. For $f = x^2y$, $\frac{\partial f}{\partial x} = 2xy$ and $\frac{\partial f}{\partial y} = x^2$.
 
-**The trick is to treat del like an ordinary arrow.** You can multiply an arrow in three ways:
-
-| Do this with del | Get |
-|---|---|
-| Dot product with a vector field, $\nabla\cdot\mathbf{F}$ | Divergence, a number at each point |
-| Cross product with a vector field, $\nabla\times\mathbf{F}$ | Curl, an arrow at each point |
-| Multiply a scalar field, $\nabla f$ | Gradient, an arrow at each point |
+**The trick is to treat del like an ordinary arrow.** Its dot product with a vector field is the divergence, and its cross product is the curl. Multiply a scalar field by it, and you get the gradient.
 
 ## Divergence
 
@@ -109,14 +113,7 @@ $$\nabla^2 f = \nabla\cdot\nabla f = \frac{\partial^2f}{\partial x^2} + \frac{\p
 
 Heat follows it: a spot cooler than its surroundings warms up.
 
-## Del's four tools together
-
-| Tool | Write | Takes → gives | What it tells you |
-|---|---|---|---|
-| Divergence | $\nabla\cdot\mathbf{F}$ | vector field → scalar field | How much flows out of a point |
-| Curl | $\nabla\times\mathbf{F}$ | vector field → vector field | How much it swirls around a point |
-| Gradient | $\nabla f$ | scalar field → vector field | Which way is steepest uphill, and how steep |
-| Laplacian | $\nabla^2 f$ | scalar field → scalar field | How a point compares with its surroundings |
+## Rules for combining del
 
 **Unlike in an ordinary dot product, order matters.** $\nabla\cdot\mathbf{F}$ is a number at each point, but $\mathbf{F}\cdot\nabla$ is still waiting for something to act on.
 
