@@ -54,6 +54,10 @@ Notes and topics to add to the vault later.
 - [ ] Game theory
 - [ ] Fourier analysis
 
+## Music
+
+- [ ] Music history and genres (how styles grew out of each other, such as blues leading into rock and jazz)
+
 ## Physics
 
 - [ ] Waves and optics
