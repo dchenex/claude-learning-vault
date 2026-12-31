@@ -1,0 +1,61 @@
+/* Table style: orange headers, blue first column, thin lines between rows. */
+
+.theme-dark  { --tbl-head: #f08a4b; --tbl-name: #7fb2d9; }
+.theme-light { --tbl-head: #b4501a; --tbl-name: #2a6592; }
+
+:is(.markdown-rendered, .cm-table-widget) table {
+  border-collapse: collapse;
+  font-size: 0.9em;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+
+:is(.markdown-rendered, .cm-table-widget) table :is(th, td) {
+  padding: 7px 8px;
+  border: none;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+:is(.markdown-rendered, .cm-table-widget) table thead tr > th {
+  background: none;
+  color: var(--tbl-head);
+  font-weight: 700;
+  border-bottom: 2px solid var(--tbl-head);
+  vertical-align: bottom;
+}
+
+:is(.markdown-rendered, .cm-table-widget) table tbody td:first-child {
+  color: var(--tbl-name);
+  font-weight: 700;
+}
+
+/* No shading from the theme */
+:is(.markdown-rendered, .cm-table-widget) table tbody tr:nth-child(n) {
+  background: none;
+}
+
+/* Number columns (right-aligned): even widths, never broken across lines */
+:is(.markdown-rendered, .cm-table-widget) table :is(th, td):is([style*="right"], [align="right"]) {
+  min-width: 3.6em;
+  white-space: nowrap;
+}
+
+/* Tables with number columns also keep each name on one line */
+:is(.markdown-rendered, .cm-table-widget) table:has(th:is([style*="right"], [align="right"])) :is(th, td):first-child {
+  white-space: nowrap;
+}
+
+/* ...and leave room for a last column of words */
+:is(.markdown-rendered, .cm-table-widget) table:has(th:is([style*="right"], [align="right"])) :is(th, td):last-child:not([style*="right"], [align="right"]) {
+  min-width: 10em;
+}
+
+/* Group heading rows: bold first cell, the rest empty (reading view) */
+.markdown-rendered table tbody tr:has(> td:first-child > strong:only-child):has(> td:nth-child(2):empty) > td {
+  color: var(--text-normal);
+  padding-top: 16px;
+}
+
+/* Wide tables scroll sideways instead of squeezing */
+.markdown-rendered .el-table { overflow-x: auto; }
+.is-phone .markdown-rendered table { font-size: 0.82em; }

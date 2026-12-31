@@ -35,19 +35,19 @@ The slopes show specific heat, the flat parts show latent heat, and their height
 
 **Time to warm through** is roughly $t \approx \ell^2/\alpha$ for a thickness $\ell$. For 10 cm of copper that is about 90 seconds, and for 10 cm of glass about 8 hours. Twice as thick takes four times as long.
 
-| Material | $k$, W/(m·K) | $c$, kJ/(kg·°C) | $\alpha$, mm²/s | $\alpha_L$, millionths per °C | $\varepsilon$ | Melts at, °C | $L$ to melt, kJ/kg |
-|---|---|---|---|---|---|---|---|
-| Copper | 401 | 0.39 | 111 | 17 | 0.04 polished, 0.87 oxidized | 1,085 | 209 |
-| Aluminum | 237 | 0.90 | 97 | 23 | 0.04 polished, 0.2 oxidized | 660 | 397 |
-| Carbon steel | 43 | 0.47 | 12 | 11 | 0.06 polished (iron) | 1,538 (iron) | 247 (iron) |
+| Material | Conducts $k$<br>W/(m·K) | Stores $c$<br>kJ/(kg·°C) | Warms $\alpha$<br>mm²/s | Expands $\alpha_L$<br>10⁻⁶/°C | Radiates $\varepsilon$<br>0 to 1 | Melts<br>°C | To melt $L$<br>kJ/kg |
+|:--|--:|--:|--:|--:|--:|--:|--:|
+| Copper | 401 | 0.39 | 111 | 17 | 0.04 | 1,085 | 209 |
+| Aluminum | 237 | 0.90 | 97 | 23 | 0.04 | 660 | 397 |
+| Carbon steel | 43 | 0.47 | 12 | 11 | 0.06 | 1,538 | 247 |
 | Stainless steel | 16 | – | 4.2 | 17 | – | – | – |
 | Concrete | 1.3 | 0.88 | 0.6 | 12 | 0.91 | – | – |
-| Glass | 0.8 | 0.84 | 0.34 | 8.5 | 0.95 | Softens gradually | – |
+| Glass | 0.8 | 0.84 | 0.34 | 8.5 | 0.95 | – | – |
 | Water | 0.6 | 4.18 | 0.14 | – | 0.96 | 0 | 334 |
-| Pine | 0.1 | – | 0.08 | 3.5 along the grain (fir) | – | Burns | – |
+| Pine | 0.1 | – | 0.08 | 3.5 | – | – | – |
 | Air | 0.026 | 1.01 | 19 | – | – | – | – |
 
-These are typical values near room temperature. Alloys, concrete and wood vary a lot.
+These are typical values near room temperature, with $\varepsilon$ for polished metal. Oxidized copper reaches 0.87 and aluminum 0.2. The last three steel values are for iron, and pine's $\alpha_L$ is for fir along the grain. Glass softens gradually and pine burns, so neither melts. Alloys, concrete and wood vary a lot.
 
 ### Heat transfer
 

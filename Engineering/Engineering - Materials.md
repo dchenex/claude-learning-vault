@@ -26,31 +26,31 @@ Stress is force divided by the area it acts on, in ksi (1,000 lbf per square inc
 
 Typical values, pulled unless the note says otherwise. A dash means no useful yield point.
 
-| Material | Density<br>lb/in³ | Stiffness<br>Msi | Yield<br>ksi | Ultimate<br>ksi | Stiffness<br>for weight | Strength<br>for weight | Note |
-|:--|--:|--:|--:|--:|--:|--:|:--|
-| **High-performance** | | | | | | | |
-| Al 6061-T6 | 0.098 | 9.9 | 35 | 38 | 101 | 357 | |
-| Al 7075-T6 | 0.101 | 10.3 | 68 | 78 | 102 | 673 | |
-| Ti-6Al-4V | 0.160 | 16.0 | 120 | 130 | 100 | 750 | |
-| 304L, half hard | 0.289 | 28.0 | 110 | 150 | 97 | 381 | |
-| 17-4 PH, H1025 | 0.282 | 28.5 | 145 | 155 | 101 | 514 | |
-| Inconel 718, aged | 0.297 | 29.4 | 150 | 180 | 99 | 505 | |
-| CFRP quasi | 0.057 | 8.4 | – | 105 | 147 | 1,842 | Snaps, no yield |
-| **Everyday** | | | | | | | |
-| Mild steel, A36 | 0.283 | 29.0 | 36 | 58 | 102 | 127 | |
-| Gray cast iron | 0.264 | 13–16 | – | 30 | 49–61 | 114 | 109 ksi squashed |
-| ABS plastic | 0.038 | 0.3 | 4–5 | 4–5 | 8 | 105–130 | Softens with heat |
-| Alumina, 99.5% | 0.141 | 54.0 | – | 44 | 381 | 310 | In bending. 377 ksi squashed |
-| Douglas fir | 0.020 | 2.0 | – | 12 | 99 | 630 | In bending, along the grain |
-| Concrete | 0.084 | 2–6 | – | 0.3–0.7 | 24–71 | 4–8 | 3–6 ksi squashed |
+| Material | Density<br>lb/in³ | Stiffness<br>Msi | Yield<br>ksi | Ultimate<br>ksi | Note |
+|:--|--:|--:|--:|--:|:--|
+| **High-performance** | | | | | |
+| Al 6061-T6 | 0.098 | 9.9 | 35 | 38 | |
+| Al 7075-T6 | 0.101 | 10.3 | 68 | 78 | |
+| Ti-6Al-4V | 0.160 | 16.0 | 120 | 130 | |
+| 304L, half hard | 0.289 | 28.0 | 110 | 150 | |
+| 17-4 PH, H1025 | 0.282 | 28.5 | 145 | 155 | |
+| Inconel 718, aged | 0.297 | 29.4 | 150 | 180 | |
+| CFRP quasi | 0.057 | 8.4 | – | 105 | Snaps, no yield |
+| **Everyday** | | | | | |
+| Mild steel, A36 | 0.283 | 29.0 | 36 | 58 | |
+| Gray cast iron | 0.264 | 13–16 | – | 30 | 109 ksi squashed |
+| ABS plastic | 0.038 | 0.3 | 4–5 | 4–5 | Softens with heat |
+| Alumina, 99.5% | 0.141 | 54.0 | – | 44 | In bending. 377 ksi squashed |
+| Douglas fir | 0.020 | 2.0 | – | 12 | In bending, along the grain |
+| Concrete | 0.084 | 2–6 | – | 0.3–0.7 | 3–6 ksi squashed |
 
 ## Choosing for low weight
 
-The two "for weight" columns are stiffness and strength divided by density. Strength is yield, or ultimate where there is no yield. Only the comparison matters, not the units.
+Divide stiffness or strength by density. Only the comparison matters, not the units.
 
-- **Stiffness:** every high-performance metal and mild steel land near 100, so changing metal doesn't make a rod in tension stiffer for its weight. Carbon fiber, at 147, does. Alumina is far ahead at 381, but brittle.
+- **Stiffness:** every high-performance metal and mild steel land near 100, like $9.9/0.098 = 101$ for 6061. So changing metal doesn't make a rod in tension stiffer for its weight. Carbon fiber, at 147, does. Alumina is far ahead at 381, but brittle.
 - **Stiffness in bending:** a lighter material wins, because for the same weight it can be thicker, and bending stiffness grows with thickness cubed. That is why wood makes good beams and floors.
-- **Strength:** titanium is the best metal here, and carbon fiber beats it easily. Comparing both by ultimate strength, it is 1,842 against 813.
+- **Strength:** by yield, titanium is the best metal here at 750, against 673 for 7075 and 357 for 6061. By ultimate strength, carbon fiber beats it easily, 1,842 to 813.
 
 ## Sources
 
