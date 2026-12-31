@@ -14,13 +14,13 @@ Stress is force divided by the area it acts on, in ksi (1,000 lbf per square inc
 
 ![[stress-strain.png]]
 
-| On the curve | Property | Meaning |
-|---|---|---|
-| Slope at the start | Stiffness, or modulus $E$ | How hard it is to stretch while it still springs back |
-| Where it bends over | Yield strength | Where it starts to deform for good. With no sharp bend, it is taken at 0.2% permanent strain |
-| Highest point | Ultimate strength | The most stress it can take. For steel, about half the Brinell hardness, in ksi |
-| How far it runs | Ductility | How much it stretches before breaking. Brittle materials like cast iron barely do, so they give no warning |
-| Area underneath | Toughness | Energy it absorbs before breaking, per unit volume. Mild steel takes over 3 times as much as 6061, at almost the same yield |
+| On the curve        | Property                  | Meaning                                                                                                                       |
+| ------------------- | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Slope at the start  | Stiffness, or modulus $E$ | How hard it is to stretch while it still springs back                                                                         |
+| Where it bends over | Yield strength            | Where it starts to deform for good. With no sharp bend, it is taken at 0.2% permanent strain                                  |
+| Highest point       | Ultimate strength         | The most stress it can take. For steel, about half the Brinell hardness, in ksi                                               |
+| How far it runs     | Ductility                 | How much it stretches before breaking. Brittle materials like cast iron barely do, so they give no warning                    |
+| Area underneath     | Toughness                 | Energy it absorbs before breaking, per unit volume. Mild steel takes over 3 times as much as 6061, at almost the same yield   |
 
 ## Materials
 
