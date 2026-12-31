@@ -31,15 +31,15 @@ Stress is force divided by the area it acts on, in ksi (1,000 lbf per square inc
 
 Typical values:
 
-| Material | Density $\rho$, lb/in³ | $E$, Msi | Yield, ksi | Ultimate, ksi |
-|---|---|---|---|---|
-| Al 6061-T6 | 0.098 | 9.9 | 35 | 38 |
-| Al 7075-T6 | 0.101 | 10.3 | 68 | 78 |
-| CFRP quasi | 0.057 | 8.4 | – | 105 |
-| Ti-6Al-4V | 0.160 | 16.0 | 120 | 130 |
-| 304L, half hard | 0.289 | 28.0 | 110 | 150 |
-| 17-4 PH, H1025 | 0.282 | 28.5 | 145 | 155 |
-| Inconel 718, aged | 0.297 | 29.4 | 150 | 180 |
+| Material | Density $\rho$, lb/in³ | $E$, Msi | Yield, ksi | Ultimate, ksi | Stiffness for weight, $E/\rho$ | Strength for weight, yield$/\rho$ |
+|---|---|---|---|---|---|---|
+| Al 6061-T6 | 0.098 | 9.9 | 35 | 38 | 101 | 357 |
+| Al 7075-T6 | 0.101 | 10.3 | 68 | 78 | 102 | 673 |
+| CFRP quasi | 0.057 | 8.4 | – | 105 | 147 | 1,842 (ultimate) |
+| Ti-6Al-4V | 0.160 | 16.0 | 120 | 130 | 100 | 750 |
+| 304L, half hard | 0.289 | 28.0 | 110 | 150 | 97 | 381 |
+| 17-4 PH, H1025 | 0.282 | 28.5 | 145 | 155 | 101 | 514 |
+| Inconel 718, aged | 0.297 | 29.4 | 150 | 180 | 99 | 505 |
 
 - **$E$:** 1 Msi is 1,000 ksi, so at 9.9 ksi, 6061 stretches $9.9/9{,}900 = 0.1\%$.
 - **Yield:** carbon fiber has none, because it snaps first
@@ -60,14 +60,14 @@ Typical values:
 
 Brittle ones and wood have no useful yield point, so this table compares pulling with squashing instead:
 
-| Material | Density $\rho$, lb/in³ | $E$, Msi | Strength pulled, ksi | Strength squashed, ksi |
-|---|---|---|---|---|
-| Mild steel, A36 | 0.283 | 29 | 36 yield, 58 ultimate | 36 yield |
-| Gray cast iron, class 30 | 0.264 | 13–16 | 30 | 109 |
-| ABS plastic | 0.038 | 0.3 | 4–5 | – |
-| Alumina, 99.5% | 0.141 | 54 | 44 (in bending) | 377 |
-| Douglas fir, dry, along the grain | 0.020 | 1.95 | 12 (in bending) | 7 |
-| Concrete | 0.084 | 2–6 | 0.3–0.7 | 3–6 |
+| Material | Density $\rho$, lb/in³ | $E$, Msi | Strength pulled, ksi | Strength squashed, ksi | Stiffness for weight | Strength for weight, pulled |
+|---|---|---|---|---|---|---|
+| Mild steel, A36 | 0.283 | 29 | 36 yield, 58 ultimate | 36 yield | 102 | 127 (yield) |
+| Gray cast iron, class 30 | 0.264 | 13–16 | 30 | 109 | 49–61 | 114 |
+| ABS plastic | 0.038 | 0.3 | 4–5 | – | 8 | 105–130 |
+| Alumina, 99.5% | 0.141 | 54 | 44 (in bending) | 377 | 381 | 310 (in bending) |
+| Douglas fir, dry, along the grain | 0.020 | 1.95 | 12 (in bending) | 7 | 99 | 630 (in bending) |
+| Concrete | 0.084 | 2–6 | 0.3–0.7 | 3–6 | 24–71 | 4–8 |
 
 - **Brittle materials are far stronger squashed than pulled,** because pulling opens tiny cracks and squashing closes them. Cast iron takes over 3 times as much, alumina and concrete around 9 times. So concrete gets steel bars wherever it is pulled.
 - **Wood depends on direction.** Pulled across the grain, Douglas fir splits at about 0.34 ksi. Along the grain it is as stiff for its weight as steel.
@@ -76,11 +76,11 @@ Brittle ones and wood have no useful yield point, so this table compares pulling
 
 ## Choosing for low weight
 
-Divide by density. The units don't matter, only the comparison.
+The two right-hand columns in the tables are stiffness and strength divided by density. Only the comparison matters, not the units.
 
-**Stiffness, $E/\rho$.** For 6061, $9.9/0.098 = 101$. Every metal in the first table lands near 100, so only carbon fiber, at 147, makes a rod in tension stiffer for its weight. In bending, a lighter metal wins: for the same weight it can be thicker, and bending stiffness grows with thickness cubed.
-
-**Strength, yield$/\rho$.** Titanium is the best metal in the table at $120/0.160 = 750$, against 673 for 7075 and 357 for 6061. Carbon fiber has no yield, but by ultimate it wins easily: $105/0.057 = 1{,}842$, against titanium's 813.
+- **Stiffness:** every high-performance metal and mild steel land near 100, so changing metal doesn't make a rod in tension stiffer for its weight. Carbon fiber, at 147, does. Alumina is far ahead at 381, but brittle.
+- **Stiffness in bending:** a lighter material wins, because for the same weight it can be thicker, and bending stiffness grows with thickness cubed. That is why wood makes good beams and floors.
+- **Strength:** titanium is the best metal here, and carbon fiber beats it easily. Comparing both by ultimate strength, it is 1,842 against 813.
 
 ## Sources
 
