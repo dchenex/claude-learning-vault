@@ -6,7 +6,7 @@ written_by: ai
 ---
 # CRITERIA
 
-- **Concision:** written for a sharp engineer who's new to this field. Everything in it is needed, and said in as few words as it takes. It's okay to cut the rest, even whole sections.
+- **Concision:** written for a sharp engineer who's new to this field. Everything in it is needed, and said in as few words as it takes. It's okay to cut, just ask first.
 - **Accuracy:** facts and math are correct and current, with nothing important missing. Pass or fail, checked first. No source means unchecked, not wrong.
 - **Clarity:** every number, symbol and step is explained once, in the note or in one it links to.
 - **Findability:** the main point comes first, and any fact can be found again in seconds.
