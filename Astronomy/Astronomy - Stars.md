@@ -1,6 +1,6 @@
 ---
 tags: [explained, astronomy, physics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Reading the H-R diagram, how stars live and die, and the equations for their size, color and end state
 written_by: ai
 ---
@@ -26,6 +26,8 @@ written_by: ai
 ## Stellar evolution
 
 **Starting mass picks the path.** All start in a nebula, a gas cloud that gravity pulls together until fusion starts.
+
+![[star-life-paths.png|650]]
 
 | Starting mass | After the main sequence |
 |---|---|

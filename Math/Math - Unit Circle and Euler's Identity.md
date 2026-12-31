@@ -1,6 +1,6 @@
 ---
 tags: [explained, math]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Finding sine and cosine for any angle on the unit circle, why e^(iπ) + 1 = 0, and what π, e and the golden ratio φ are
 written_by: ai
 ---
@@ -26,6 +26,8 @@ written_by: ai
 
 **Where the values come from:** at 45°, across equals up, and $\cos^2\theta + \sin^2\theta = 1$ (Pythagoras), so each is $\sqrt{1/2} = \sqrt2/2$. The points at $+30°$ and $-30°$ make an equilateral triangle with the center. Its sides are 1, so each point is $1/2$ from the axis: that is $\sin30°$. Pythagoras gives the cosine, and 60° swaps the two.
 
+![[sine-of-30.png|420]]
+
 **For any other angle on the circle:**
 
 1. Look up its distance from the nearest of 0, $\pi$ and $2\pi$ in the table.
@@ -44,6 +46,8 @@ $$e^{i\theta} = \cos\theta + i\sin\theta$$
 That is the same point on the unit circle, with real numbers across and imaginary numbers up. At $\theta = \pi$ it is $-1 + 0i$.
 
 **Why rotation?** Multiplying by $i = \sqrt{-1}$ is a quarter turn: $1 \to i \to -1 \to -i \to 1$. Just as $e^{2x}$ grows at 2 times its size, $e^{i\theta}$ changes at $i$ times itself. That is always at a right angle to where it is, so it moves in a circle.
+
+![[multiply-by-i.png|400]]
 
 ### The three numbers
 

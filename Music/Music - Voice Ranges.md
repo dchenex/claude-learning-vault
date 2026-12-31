@@ -10,6 +10,8 @@ written_by: ai
 
 Each type covers two octaves. Real voices vary by several notes at each end.
 
+![[voice-ranges.png|620]]
+
 | Voice | Range | Hz |
 |---|---|---|
 | Bass | E2 to E4 | 82 to 330 |

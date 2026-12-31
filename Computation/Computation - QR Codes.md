@@ -1,6 +1,6 @@
 ---
 tags: [explained, computing, logic]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: The five parts of a QR code, how it repairs damage, and what the 30% means
 written_by: ai
 ---
@@ -23,6 +23,8 @@ A grid of dots, dark for 1 and light for 0, holding a message plus repair data.
 **The mask** flips some data dots, to avoid blank areas and fake finders. The scanner flips them back.
 
 **How repair works.** To send 3 and 5, use them as heights at $x = 1$ and $x = 2$. That fixes a line through $(1, 3)$ and $(2, 5)$. Also send two more points on it, $(3, 7)$ and $(4, 9)$. If $(3, 7)$ arrives as $(3, 2)$, the other three still line up, so you know which point is wrong and what it should be.
+
+![[qr-error-repair.png|480]]
 
 Each error takes two extra points. With one extra, you would see that something is wrong, but not which point. QR codes send longer messages, so they use a curve that needs more points than a line. This is the Reed-Solomon method.
 

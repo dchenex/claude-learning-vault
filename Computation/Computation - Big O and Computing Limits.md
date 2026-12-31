@@ -1,6 +1,6 @@
 ---
 tags: [explained, computing, logic]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: How the work a method needs grows with input size, plus two limits, the halting problem and P vs NP
 written_by: ai
 ---
@@ -9,6 +9,8 @@ written_by: ai
 ## Big O
 
 Big O says how work grows with input size $n$. It ignores constant factors.
+
+![[card-big-o.png|560]]
 
 | Growth | Example | Time for a million items | Why |
 |---|---|---|---|

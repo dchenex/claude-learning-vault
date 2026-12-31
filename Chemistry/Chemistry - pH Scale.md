@@ -1,6 +1,6 @@
 ---
 tags: [explained, chemistry, nuclear]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: What pH measures, how to turn a difference in pH into "how many times more acidic", and ten common substances
 written_by: ai
 ---
@@ -9,6 +9,8 @@ written_by: ai
 ## pH scale
 
 pH tells how acidic a liquid is. Each step down means 10 times more hydrogen ions ($\text{H}^+$, hydrogen atoms without their electron).
+
+![[ph-scale.png|650]]
 
 | Substance | pH, approx. | $\text{H}^+$ compared with pure water |
 |---|---|---|

@@ -1,6 +1,6 @@
 ---
 tags: [explained, computing, logic]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Key machines, ideas and programming languages from 1936 to 2022, plus Moore's law
 written_by: ai
 ---
@@ -59,6 +59,8 @@ written_by: ai
 $$N = N_0\,2^{t/2\,\text{yr}}$$
 
 The number of transistors on a chip doubles about every two years. It is a trend, not a law of nature, and it is slowing.
+
+![[moores-law.png|560]]
 
 - $N_0$ is the starting count, and $N$ the count after time $t$.
 - The exponent is $t$ divided by 2 years: the number of doublings.

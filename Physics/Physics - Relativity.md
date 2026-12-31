@@ -1,6 +1,6 @@
 ---
 tags: [explained, physics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: How mass, energy, speed and gravity change time and space
 written_by: ai
 ---
@@ -25,9 +25,13 @@ $$\Delta t = \gamma\,\Delta t_0 \qquad L = \frac{L_0}{\gamma} \qquad \gamma = \f
 
 $\Delta t_0$ and $L_0$ are the time and length measured by someone moving with the object. $\Delta t$ and $L$ are what you measure as it passes at speed $v$. $\gamma$ is never below 1, so you measure more time, and a shorter length along the motion.
 
+![[gamma-vs-speed.png|480]]
+
 *Example:* a ship passes at $0.6c$, so $\gamma = 1/\sqrt{1 - 0.36} = 1.25$. One hour on its clock is 1.25 on yours, and its 10 m length measures $10/1.25 = 8$ m to you.
 
 **Why time slows:** everyone measures the same speed of light. Picture a clock on the ship that ticks as light bounces up and down between two mirrors. You see the light take a slanted, longer path, so each tick takes longer. The crew sees your clock run slow in the same way, because to them you are the one moving. [[Philosophy - Thought Experiments]] (Twins) shows who ends up older.
+
+![[light-clock.png|620]]
 
 **Why length shrinks:** both sides agree on the speed. The crew's clock counts less time for a trip, so they must measure a shorter distance.
 

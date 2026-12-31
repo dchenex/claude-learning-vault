@@ -34,6 +34,8 @@ An element behaves the way its outer electrons do, and the table is laid out to 
 
 An orbital is a region where an electron is likely to be, not a path. Electrons behave like waves, and the two shades in drawings of orbitals are the wave's opposite signs, like crest and trough.
 
+![[card-orbitals.png|500]]
+
 Each orbital holds 2 electrons. The more complex shapes can point in more directions, so they come in larger sets: 1 orbital for s, 3 for p, 5 for d and 7 for f. Doubled, that gives **2, 6, 10 and 14** electrons, which are also the widths of the blocks. The f label skips the last box of its rows (Lu, Lr), usually counted as d.
 
 **Reading a configuration.** Carbon has 6 electrons, $1s^2\ 2s^2\ 2p^2$. The big number is the shell, the letter is the type, and the small number counts electrons. Shell 2 can hold $2 + 6 = 8$. Carbon has 4 there, and each shared pair adds one, so it makes 4 bonds.

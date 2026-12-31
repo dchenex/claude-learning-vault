@@ -30,6 +30,8 @@ $$P = \frac{\pi^2EI}{(KL)^2}$$
 
 The load at which a slender column suddenly bows sideways, in its weakest direction, so use the smallest $I$. Yield isn't in the formula, so a stronger alloy doesn't help.
 
+![[column-ends.png|620]]
+
 $KL$ is the length of the pinned column it acts like:
 
 | Ends | $K$ | Load, compared with pinned |
@@ -49,6 +51,8 @@ $p$ is the pressure inside, $r$ the radius, $t$ the wall thickness. Hoop stress 
 
 **Why hoop is double:** imagine cutting the pipe, and divide the pressure force by the wall that holds it.
 
+![[pipe-hoop-axial.png|650]]
+
 - **Lengthwise,** per inch of pipe: pressure on a width $2r$, held by two walls. $2rp/2t = pr/t$.
 - **Across:** pressure on a circle, held by a ring. $\pi r^2p/2\pi rt = pr/2t$.
 
@@ -67,6 +71,8 @@ A beam fixed at one end, with the load at the tip, which moves by $\delta$. Doub
 $$\sigma_v = \sqrt{\sigma_1^2 - \sigma_1\sigma_2 + \sigma_2^2}$$
 
 Turns stresses in two directions into one to compare with yield. $\sigma_1$ and $\sigma_2$ are the principal stresses: the largest and smallest pulls along the surface. In a plain pipe they are hoop and axial. A push is negative.
+
+![[von-mises-ellipse.png|440]]
 
 **Why the minus term:** metal yields when its layers slide, and differences in stress drive sliding. With 200 MPa one way, a 100 MPa pull at right angles gives 173 MPa, a little safer than 200 alone. A 100 MPa push gives 265 MPa.
 

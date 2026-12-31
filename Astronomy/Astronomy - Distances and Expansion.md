@@ -1,6 +1,6 @@
 ---
 tags: [explained, astronomy, physics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: How far things are in light travel time, and how fast space is stretching
 written_by: ai
 ---
@@ -29,6 +29,8 @@ written_by: ai
 $$v = H_0d$$
 
 $v$ is a galaxy's speed, $d$ its distance and $H_0$ the expansion rate, 70 km/s/Mpc. A megaparsec (Mpc) is 3.26 million ly. So a galaxy 100 Mpc away recedes at $70\times100 = 7{,}000$ km/s.
+
+![[hubble-law.png|560]]
 
 $H_0$ is the slope of a [[Statistics - Linear Regression|line fitted]] to many galaxies. The 70 is a compromise: nearby galaxies give 73.5, the oldest light (the cosmic microwave background) about 67. Nobody knows why they differ.
 

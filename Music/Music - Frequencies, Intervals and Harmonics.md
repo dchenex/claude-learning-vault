@@ -14,6 +14,8 @@ $$f = 440 \times 2^{n/12}$$
 
 $f$ is the note's frequency in hertz (Hz), vibrations per second. $n$ is its distance in semitones from A4, which is set at 440 Hz. A semitone is one piano key, black keys included, or one guitar fret. ♯ (sharp) raises a note one semitone and ♭ (flat) lowers it one.
 
+![[card-notes-in-hertz.png|500]]
+
 *Example:* C4 is 9 semitones below A4, so $n = -9$ and $f = 440 \times 2^{-9/12} = 262$ Hz.
 
 **Why 12 and 2.** An octave doubles the frequency, split into 12 equal ratios. Each semitone multiplies by $2^{1/12} \approx 1.06$.
@@ -44,6 +46,8 @@ Names count scale notes, not semitones, with both ends included: C to G is a 5th
 **A piano only comes close,** because its semitones are all equal. A major 3rd above A4 is $440 \times 5/4 = 550$ Hz by ratio, but $440 \times 2^{4/12} = 554$ Hz on a piano.
 
 ## Harmonics of a string
+
+![[string-harmonics.png|580]]
 
 A string's ends can't move, so it vibrates in a whole number of humps. With $k$ humps, each is $1/k$ as long and vibrates $k$ times as fast:
 

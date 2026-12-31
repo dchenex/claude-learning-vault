@@ -30,6 +30,8 @@ A **beat** is the steady pulse you tap your foot to. A **bar** is one repeating 
 | 3/4 | waltz | ONE two three |
 | 6/8 | jig | ONE two three FOUR five six |
 
+![[rhythm-3-4-vs-6-8.png|560]]
+
 A 6/8 bar is as long as a 3/4 bar, but its six 8ths fall into two groups of three, not three of two. You count 8ths and tap once per group, so the beat is a dotted quarter, not the quarter used in the table above.
 
 **Tempo** is beats per minute (bpm). Each word covers a range, and these are typical values. Seconds per beat is $60/\text{bpm}$:

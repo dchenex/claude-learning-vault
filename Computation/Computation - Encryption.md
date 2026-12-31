@@ -1,6 +1,6 @@
 ---
 tags: [explained, computing, logic]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: How RSA, ECC, LWE and AES lock data, with a small worked example of each public key method
 written_by: ai
 ---
@@ -74,6 +74,8 @@ $$b = As + e \bmod q$$
 Advanced Encryption Standard. It scrambles blocks of 16 bytes over 10 to 14 rounds. One round turns block $x$ into $x'$:
 
 $$x' = M \cdot S(x) \oplus k$$
+
+![[aes-round.png|650]]
 
 - $S$ swaps each byte for another, using a fixed table.
 - $M$ moves and mixes the bytes, so one changed byte spreads. (The last round only moves them.)

@@ -20,6 +20,8 @@ $$F(\omega) = \int f(t)\,e^{-i\omega t}\,dt$$
 
 Finds how much of each pure wave a signal $f(t)$ contains. A peak at 30 Hz in a shaking machine points to the part that turns 30 times a second.
 
+![[fourier-spectrum.png|620]]
+
 - $\omega$ is the frequency being tested, in radians per second ($2\pi$ times Hz).
 - $e^{-i\omega t}$ is a wave of that frequency, with $i = \sqrt{-1}$. See [[Math - Unit Circle and Euler's Identity]].
 - $F(\omega)$ is a complex number. Its size is the strength of that frequency, its angle the timing.
@@ -40,6 +42,8 @@ $$\Delta v = v_e \ln\frac{m_0}{m_1}$$
 
 $\Delta v$ is the speed gained, $v_e$ the exhaust speed, $m_0$ the mass with fuel and $m_1$ the mass without. Early fuel must also push the remaining fuel, so each doubling of $m_0/m_1$ adds only the same speed again. Hence the natural log, $\ln$, which undoes powers of $e = 2.718$.
 
+![[rocket-mass-left.png|560]]
+
 *Example:* orbit takes about 9.4 km/s, including losses to gravity and air. With 3.5 km/s exhaust, $m_0/m_1 = e^{9.4/3.5} = 14.7$. Only $1/14.7 = 7\%$ is left for rocket and cargo, so real rockets drop empty stages.
 
 ### Uncertainty
@@ -49,6 +53,8 @@ $$\Delta x\,\Delta p \ge \frac{\hbar}{2}$$
 The more sharply a particle's position is defined, the less sharply its momentum can be. $\Delta x$ and $\Delta p$ are the spreads in each. $\hbar = 1.055\times10^{-34}$ J s: see [[Physics - Constants#Planck]].
 
 **Why:** particles behave as waves, and a shorter wavelength means more momentum. A wave squeezed into a small space is a mix of many wavelengths, so of many momentums.
+
+![[uncertainty-trade.png|600]]
 
 *Example:* hold an electron ($m = 9.11\times10^{-31}$ kg) within an atom's width, $10^{-10}$ m. Since $p = mv$, its speed is spread by at least
 

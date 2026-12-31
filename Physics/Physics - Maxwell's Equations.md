@@ -1,6 +1,6 @@
 ---
 tags: [explained, physics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: The four laws of electricity and magnetism, and why they predict light
 written_by: ai
 ---
@@ -9,6 +9,8 @@ written_by: ai
 ## Maxwell's equations
 
 **Four laws say what makes electric and magnetic fields.** Together they predict light.
+
+![[maxwell-four-laws.png|650]]
 
 | Law | Equation | In words |
 |---|---|---|
@@ -39,6 +41,8 @@ That is about as strong as Earth's field.
 **Light.** A changing $\mathbf{E}$ makes $\mathbf{B}$, and a changing $\mathbf{B}$ makes $\mathbf{E}$, so the pair keeps itself going through empty space. Combining the two curl laws gives a wave whose speed matched the measured speed of light:
 
 $$c = \frac{1}{\sqrt{\mu_0\varepsilon_0}} = 3.00\times10^8\ \text{m/s}$$
+
+![[light-wave.png|600]]
 
 ## Test yourself
 

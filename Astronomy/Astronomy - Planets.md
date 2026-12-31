@@ -1,6 +1,6 @@
 ---
 tags: [explained, astronomy, physics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Size, gravity and year of the eight planets, what sets a planet's gravity and year, and how close a moon can orbit before it breaks up
 written_by: ai
 ---
@@ -9,6 +9,8 @@ written_by: ai
 ## Planets
 
 **Every number in the table is a multiple of Earth's:** diameter 12,756 km, gravity 9.8 m/s², year 365 days. Jupiter to Neptune have no solid surface, so their gravity is at the cloud tops.
+
+![[planets-to-scale.png|650]]
 
 | Planet | Diameter | Gravity | Year |
 |---|---|---|---|
@@ -40,6 +42,8 @@ $T$ is the time for one orbit, $a$ the average distance, $G$ the gravitational c
 **Roche limit.** The planet pulls harder on a moon's near side than on its far side. Closer to the planet's center than $d$, that difference beats the moon's own gravity and the moon breaks up:
 
 $$d = 2.4R\left(\frac{\rho_M}{\rho_m}\right)^{1/3}$$
+
+![[roche-limit.png|600]]
 
 $R$ is the planet's radius, $\rho_M$ its density and $\rho_m$ the moon's density. The 2.4 is worked out for a moon held together only by its gravity and stretched by the planet.
 

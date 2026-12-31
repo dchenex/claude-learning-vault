@@ -45,6 +45,8 @@ Repeat over small batches of examples:
 - **Backward:** $\dfrac{\partial L}{\partial w} = 2(\hat y - y)\,x = 2(-4)(2) = -16$.
 - **Step:** with $\eta = 0.1$, $w = 3 + 1.6 = 4.6$. Now $\hat y = 9.2$ and $L = 0.64$.
 
+![[ml-learning-rate.png|620]]
+
 With $\eta = 0.3$, $w$ jumps to 7.8 and the loss rises to 31, then keeps growing. Too small a rate is merely slow.
 
 **Low loss on the training examples isn't the goal.** A flexible model can memorize them, so choose settings such as the learning rate on a second set, and report the score on a third set used for nothing else. See [[Statistics - Linear Regression#Overfitting|overfitting]].

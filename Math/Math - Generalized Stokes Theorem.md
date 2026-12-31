@@ -20,6 +20,8 @@ The derivatives are the [[Math - Vector Calculus#Gradient|gradient]] ($\nabla f$
 
 **Why it works:** cut the region into tiny pieces, and everything inside cancels. Along a line, the end of each step is the start of the next, so only the first and last points are left. In a volume, flow out of one cell is flow into its neighbor. Swirl cancels along the sides that cells share.
 
+![[stokes-cancellation.png|600]]
+
 **Reading the symbols:** $\int$ adds up along a line, $\iint$ over an area and $\iiint$ over a volume.
 
 - **$\int_C \mathbf{F}\cdot d\mathbf{r}$ (line integral):** step along path $C$, adding up how much of $\mathbf{F}$ points along each step $d\mathbf{r}$. If $\mathbf{F}$ is a force, this is the work it does. $\oint$ means the path is a closed loop.

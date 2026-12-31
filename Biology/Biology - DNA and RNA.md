@@ -19,6 +19,8 @@ DNA stores the recipes for proteins. RNA carries a copy of one recipe (a gene) t
 1. **Transcription:** RNA is built against one DNA strand, the template, by the same pairing, with U for T.
 2. **Translation:** a molecular machine, the ribosome, reads the RNA three letters at a time. Each triplet, a codon, adds one amino acid (a protein's building block) or means "stop".
 
+![[dna-to-protein.png|620]]
+
 | Stage | Sequence |
 |---|---|
 | Template DNA | TAC AAA ATT |
