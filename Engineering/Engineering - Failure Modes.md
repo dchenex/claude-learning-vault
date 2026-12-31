@@ -99,7 +99,7 @@ $\alpha_L$ is how much the material expands per degree, listed in [[Engineering 
 
 ## Sources
 
-The "What helps" columns are mostly general engineering practice, without a source. The pictures and the shapes of the fatigue curves are my own.
+The "What helps" columns, and some of the alloys listed as most at risk, are general engineering practice, without a source. The pictures and the shapes of the fatigue curves are my own.
 
 - Joints: bolts from [Wikipedia](https://en.wikipedia.org/wiki/Bolted_joint), [MechaniCalc](https://mechanicalc.com/reference/bolted-joint-analysis), [TU Delft](https://ocw.tudelft.nl/course-readings/7-2-6-main-takeaways-on-failure-of-mechanically-fastened-joints/) and [Machine Design](https://www.machinedesign.com/fasteners/what-s-difference-between-bearing-shear-and-tear-out-stress); [lugs](https://mechanicalc.com/reference/lug-analysis), MechaniCalc; [welds](https://blog.projectmaterials.com/quick-answers/materials/fillet-weld-strength-calculation/), Project Materials; [adhesives](https://3m.com/3M/en_US/bonding-and-assembly-us/resources/science-of-adhesion/common-stress-types-adhesive-joints), 3M
 - Cracks: [fracture](https://vtechworks.lib.vt.edu/bitstream/handle/10919/102306/Ch13_Fracture_Cracked_Members.pdf), Virginia Tech; [stress concentration](https://www.polyu.edu.hk/aae/AAEVirtualLab/modules/fatigue-crack-growth/stress-concentration.html), Hong Kong PolyU
