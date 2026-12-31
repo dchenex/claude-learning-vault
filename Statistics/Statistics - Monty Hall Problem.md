@@ -1,6 +1,6 @@
 ---
 tags: [statistics, probability, puzzles]
-updated: 2026-12-29
+updated: 2026-12-31
 summary: Why switching doors wins 2 times in 3, explained three ways
 ---
 # Statistics - Monty Hall Problem
@@ -8,6 +8,8 @@ summary: Why switching doors wins 2 times in 3, explained three ways
 Three doors hide one car and two goats. You pick a door. The host, who knows where the car is, always opens a different door with a goat (at random if he has two), then offers a switch. Should you switch?
 
 **Yes. Switching wins 2/3 of the time, and staying wins 1/3.**
+
+![[monty-hall-cases.png|600]]
 
 ## The short reason
 
