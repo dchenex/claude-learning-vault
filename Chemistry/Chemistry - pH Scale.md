@@ -42,3 +42,5 @@ So $[\text{H}^+] = 0.001 = 10^{-3}$ gives pH 3. The minus sign is why more $\tex
 
 - [The pH scale](https://courses.lumenlearning.com/suny-wmopen-biology1/chapter/the-ph-scale/), Lumen Learning. Its values are typical and differ a little from the table above.
 - [What is pH?](https://www.epa.gov/goldkingmine/what-ph), US EPA
+- [pH](https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/p/pH.htm), Wikipedia for Schools: lemon, coffee, soap, ammonia and bleach
+- [Acidity and pH](https://www.awri.com.au/industry_support/winemaking_resources/frequently_asked_questions/acidity_and_ph/), Australian Wine Research Institute: wine

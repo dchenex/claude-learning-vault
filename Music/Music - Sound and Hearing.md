@@ -15,7 +15,7 @@ written_by: ai
 | Quietest most people can hear | 0 |
 | Whisper | 30 |
 | Talk | 60 |
-| Concert | 100 |
+| Concert | 110 |
 | Pain | 130 |
 
 To compare two sounds at levels $L_1$ and $L_2$ in dB:
@@ -33,3 +33,4 @@ $$\text{power ratio} = 10^{(L_2 - L_1)/10}$$
 ## Sources
 
 - [Noise exposure](https://www.cdc.gov/niosh/noise/prevent/understand.html), NIOSH (85 dB for 8 hours, 3 dB steps)
+- [How loud is too loud?](https://rnid.org.uk/information-and-support/protect-your-hearing/how-loud-is-too-loud/), RNID: a nightclub at 100 dB, a concert at 110 dB

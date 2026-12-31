@@ -35,3 +35,7 @@ Odds compare what you win with what you pay: pot plus bet, to call.
 - **Expecting it to happen.** A die averages 3.5 and never rolls it.
 - **Ignoring the spread.** A good average doesn't help if one bad result takes you out of the game.
 - **Averaging averages.** Weight each group's average by its size.
+
+## Sources
+
+- [Pot odds](https://en.wikipedia.org/wiki/Pot_odds)

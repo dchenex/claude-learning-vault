@@ -40,3 +40,8 @@ The opposite is **underfitting**: a model too simple for the pattern does badly 
 - **Extending the line past the data.** The pattern may not continue there.
 - **Skipping the plot.** One outlier can set the slope. Plot the residuals too: a pattern there means a line is the wrong shape.
 - **Swapping $x$ and $y$.** That gives a different line, because only vertical misses are counted.
+
+## Sources
+
+- NIST handbook: [least squares](https://itl.nist.gov/div898/handbook/pmd/section4/pmd431.htm), and [why a high $R^2$ isn't enough](https://itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm)
+- [scikit-learn, underfitting and overfitting](https://scikit-learn.org/stable/auto_examples/model_selection/plot_underfitting_overfitting.html)

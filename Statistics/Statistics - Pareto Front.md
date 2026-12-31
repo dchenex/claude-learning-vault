@@ -21,8 +21,9 @@ Change a goal and the front can change. Add enough goals and it stops ruling any
 
 - **Calling every point on the front equally good.** One may still suit you better.
 - **Forgetting the options you didn't list.** The front is only the best of what you compared.
-- **Mixing it up with the 80-20 rule.** That is a separate idea from the same economist, Vilfredo Pareto: roughly 80% of the effect often comes from 20% of the causes.
+- **Mixing it up with the 80-20 rule.** That is a separate idea, based on work by the same economist, Vilfredo Pareto: roughly 80% of the effect often comes from 20% of the causes.
 
 ## Sources
 
 - [Pareto front](https://en.wikipedia.org/wiki/Pareto_front)
+- [Pareto principle](https://en.wikipedia.org/wiki/Pareto_principle), the 80-20 rule

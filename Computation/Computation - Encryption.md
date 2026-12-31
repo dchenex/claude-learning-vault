@@ -87,3 +87,4 @@ $$x' = M \cdot S(x) \oplus k$$
 
 - [ML-KEM standard](https://csrc.nist.gov/pubs/fips/203/final), NIST
 - [Matching key sizes for RSA and ECC](https://www.keylength.com/en/4/), from NIST's recommendations
+- [Advanced Encryption Standard](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard), Wikipedia: the steps of a round

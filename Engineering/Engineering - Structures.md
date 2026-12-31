@@ -87,3 +87,4 @@ Use it for metals that bend before they break, in plane stress: none through the
 
 - [Thin-walled pressure vessels](https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Strength_of_Materials/13%3A_Thin-Walled_Pressure_Vessels) and [columns](https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Strength_of_Materials/15%3A_Columns), LibreTexts
 - [Von Mises yield criterion](https://en.wikipedia.org/wiki/Von_Mises_yield_criterion), Wikipedia
+- [Euler's column formula](https://www.engineeringtoolbox.com/euler-column-formula-d_1813.html), Engineering ToolBox: $K$ for each pair of ends
