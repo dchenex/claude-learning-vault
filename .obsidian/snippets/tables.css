@@ -28,6 +28,11 @@
   color: var(--tbl-name);
 }
 
+/* Bold group headings stay in the normal text color, in both views */
+:is(.markdown-rendered, .cm-table-widget) table tbody td:first-child strong {
+  color: var(--text-normal);
+}
+
 /* No shading from the theme */
 :is(.markdown-rendered, .cm-table-widget) table tbody tr:nth-child(n) {
   background: none;
@@ -58,3 +63,71 @@
 /* Wide tables scroll sideways instead of squeezing */
 .markdown-rendered .el-table { overflow-x: auto; }
 .is-phone .markdown-rendered table { font-size: 0.82em; }
+
+/* ---- Folded phone only (narrow screen): fit the width, long text on its own line ---- */
+@media (max-width: 600px) {
+
+  .is-phone :is(.markdown-rendered, .cm-table-widget) table:has(th:nth-child(3)) { font-size: 0.85em; }
+
+  /* The editing view gives rows and cells a fixed 1px height, which only works for normal table rows */
+  .is-phone :is(.markdown-rendered, .cm-table-widget) table:has(th:nth-child(3)) :is(tr, th, td) { height: auto !important; }
+  .is-phone .cm-table-widget table:has(th:nth-child(3)) .table-cell-wrapper { height: auto; min-width: 0; padding: 0; }
+
+  /* Tables of words, 3 to 5 columns: short cells sit side by side, long ones drop to a full-width line */
+  .is-phone :is(.markdown-rendered, .cm-table-widget) table:has(th:nth-child(3)):not(:has(th:nth-child(6), th[style*="right"], th[align="right"])) {
+    &, & :is(thead, tbody) { display: block; }
+    & tr { display: flex; flex-wrap: wrap; padding: 6px 0; border-bottom: 1px solid var(--background-modifier-border); }
+    & thead tr { border-bottom: 2px solid var(--tbl-head); }
+    & tr > :is(th, td) { flex: 0 1 auto; max-width: 100%; min-width: var(--w); padding: 2px 8px 2px 0; border: none; box-sizing: border-box; text-align: left; }
+    & tr > :is(th, td):first-child { flex-basis: 40%; --w: 40%; }
+    & tr > :is(th, td) { --w: 30%; }
+    &:has(th:nth-child(4)) tr > :is(th, td):not(:first-child) { --w: 22%; }
+    &:has(th:nth-child(4)) tr > :is(th, td):first-child { --w: 34%; flex-basis: 34%; }
+    &:has(th:nth-child(5)) tr > :is(th, td):not(:first-child) { --w: 18%; }
+    &:has(th:nth-child(5)) tr > :is(th, td):first-child { --w: 28%; flex-basis: 28%; }
+    &:not(:has(th:nth-child(5))) thead tr > th { flex: 0 0 var(--w); max-width: var(--w); overflow-wrap: normal; padding-right: 4px; }
+    & thead tr > th { font-size: 0.86em; }
+    &:has(th:nth-child(5)) thead tr > th:first-child { flex-basis: auto; }
+  }
+
+  /* Tables of numbers: columns only as wide as their numbers, a last column of words goes underneath */
+  .is-phone :is(.markdown-rendered, .cm-table-widget) table:has(th:nth-child(3)):not(:has(th:nth-child(7))):has(th:nth-child(2):is([style*="right"], [align="right"])) {
+    display: grid;
+    grid-template-columns: minmax(5.3em, 1fr) repeat(calc(var(--n) - 1), max-content);
+    & :is(thead, tbody) { display: contents; }
+    & tr { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; padding: 6px 0; border-bottom: 1px solid var(--background-modifier-border); }
+    & thead tr { border-bottom: 2px solid var(--tbl-head); align-items: end; }
+    & tr > :is(th, td) { padding: 1px 0 1px 6px; border: none; min-width: 0; }
+    & tr > :is(th, td):first-child { padding-left: 0; white-space: normal; }
+    & th { font-size: 0.86em; }
+    &:has(th:nth-child(3):last-child) { --n: 3; }
+    &:has(th:nth-child(4):last-child) { --n: 4; }
+    &:has(th:nth-child(5):last-child) { --n: 5; }
+    &:has(th:nth-child(6):last-child) { --n: 6; }
+    &:has(th:last-child:not([style*="right"], [align="right"])) {
+      &:has(th:nth-child(4):last-child) { --n: 3; }
+      &:has(th:nth-child(5):last-child) { --n: 4; }
+      &:has(th:nth-child(6):last-child) { --n: 5; }
+      & tr > :is(th, td):last-child { grid-column: 1 / -1; padding-left: 0; color: var(--text-muted); }
+      & td:last-child:is(:empty, :has(> .table-cell-wrapper:empty)) { display: none; }
+    }
+  }
+
+  /* Too many columns to fit: scroll sideways, with the names staying put */
+  .is-phone :is(.markdown-rendered, .cm-table-widget) table:is(:has(th:nth-child(7)), :has(th:nth-child(6)):not(:has(th[style*="right"], th[align="right"]))) {
+    border-collapse: separate;
+    border-spacing: 0;
+    & tr > :is(th, td) { padding: 6px; }
+    & tr > :is(th, td):first-child {
+      position: sticky;
+      left: 0;
+      z-index: 1;
+      width: 1px;
+      white-space: normal;
+      padding-left: 0;
+      background: var(--background-primary);
+      border-right: 1px solid var(--background-modifier-border);
+    }
+  }
+
+}
