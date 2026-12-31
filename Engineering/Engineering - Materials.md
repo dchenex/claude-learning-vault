@@ -24,7 +24,7 @@ Stress is force divided by the area it acts on, in ksi (1,000 lbf per square inc
 
 ## Materials
 
-Typical values, pulled unless the note says otherwise. A dash means no useful yield point.
+Metal strengths are the minimums to design with, so most parts are stronger. The rest are typical values. All are pulled unless the note says otherwise. A dash means no useful yield point.
 
 | Material | Density<br>lb/in³ | Stiffness<br>Msi | Yield<br>ksi | Ultimate<br>ksi | Note |
 |:--|--:|--:|--:|--:|:--|
@@ -39,8 +39,8 @@ Typical values, pulled unless the note says otherwise. A dash means no useful yi
 | **Everyday** | | | | | |
 | Mild steel, A36 | 0.283 | 29.0 | 36 | 58 | |
 | Gray cast iron | 0.264 | 13–16 | – | 30 | 109 ksi squashed |
-| ABS plastic | 0.038 | 0.3 | 4–5 | 4–5 | Softens with heat |
-| Alumina, 99.5% | 0.141 | 54.0 | – | 44 | In bending. 377 ksi squashed |
+| ABS plastic | 0.038 | 0.3 | 6.2 | 6.2 | Softens with heat |
+| Alumina, 99.5% | 0.141 | 53.7 | – | 44 | In bending. 377 ksi squashed |
 | Douglas fir | 0.020 | 2.0 | – | 12 | In bending, along the grain |
 | Concrete | 0.084 | 2–6 | – | 0.3–0.7 | 3–6 ksi squashed |
 
@@ -54,10 +54,10 @@ Divide stiffness or strength by density. Only the comparison matters, not the un
 
 ## Sources
 
-Stress-strain chart: yield, ultimate strength and stretch at break for steel and 6061, and the strength of cast iron (grade G3000), are from MechaniCalc below. ABS strength is from [Wikipedia](https://en.wikipedia.org/wiki/Ultimate_tensile_strength). The shapes between those points, and how far cast iron and ABS stretch, are typical and drawn by hand. Hardness rule: [Brinell](https://en.wikipedia.org/wiki/Brinell_scale), Wikipedia.
+Stress-strain chart: yield, ultimate strength and stretch at break for steel and 6061, and the strength of cast iron (grade G3000), are from MechaniCalc below. ABS strength, here and in the table, is from [Wikipedia](https://en.wikipedia.org/wiki/Ultimate_tensile_strength). The shapes between those points, and how far cast iron and ABS stretch, are typical and drawn by hand. Hardness rule: [Brinell](https://en.wikipedia.org/wiki/Brinell_scale), Wikipedia.
 
 Density, stiffness and strength of the metals: [material properties](https://mechanicalc.com/reference/material-properties-tables), MechaniCalc. The carbon fiber values have no source yet.
 
-Mild steel, and the density and strength of cast iron, are from MechaniCalc. The rest are from [cast iron](https://www.tubingchina.com/Mechanical-Properties-of-Gray-Cast-Iron.htm), Guanyu Tube; ABS [strength and stiffness](https://www.curbellplastics.com/wp-content/uploads/2022/11/ABS-Data-Sheet.pdf), Curbell, and [density](https://www.onlinemetals.com/en/product-guide/alloy/abs), OnlineMetals; [alumina](https://www.coorstek.com/media/4235/advanced-alumina.pdf), CoorsTek; Douglas fir [along](https://dendro.cnre.vt.edu/DENDROLOGY/woodtech/pseudotsuga_menziesii.pdf), Virginia Tech, and [across the grain](https://engineersedge.com/civil_engineering/wood_engineering_properties_2_13744.htm), Engineers Edge; [concrete](https://engineeringtoolbox.com/concrete-properties-d_1223.html), Engineering ToolBox. Bending strength stands in where no tension value was found, and it usually reads higher than tension.
+Mild steel, and the density and strength of cast iron, are from MechaniCalc. The rest are from [cast iron](https://www.tubingchina.com/Mechanical-Properties-of-Gray-Cast-Iron.htm), Guanyu Tube; ABS [stiffness, measured in bending](https://www.curbellplastics.com/wp-content/uploads/2022/11/ABS-Data-Sheet.pdf), Curbell, and [density](https://www.onlinemetals.com/en/product-guide/alloy/abs), OnlineMetals; [alumina](https://www.coorstek.com/media/4235/advanced-alumina.pdf), CoorsTek; Douglas fir [along](https://dendro.cnre.vt.edu/DENDROLOGY/woodtech/pseudotsuga_menziesii.pdf), Virginia Tech, and [across the grain](https://engineersedge.com/civil_engineering/wood_engineering_properties_2_13744.htm), Engineers Edge; [concrete](https://engineeringtoolbox.com/concrete-properties-d_1223.html), Engineering ToolBox. Bending strength stands in where no tension value was found, and it usually reads higher than tension.
 
 Specification minimums, which the metal yields match: [6061 and 7075](https://www.aluminum.org/sites/default/files/2022-12/Table_11.1.pdf), [titanium](https://www.upmet.com/sites/default/files/products/datasheet/ti-6al-4v-datasheet.pdf), [304L](https://nks.com/coil/304-stainless-steel/), [17-4](https://www.ssa-corp.com/documents/Data%20Sheet%2017-4-Stainless-Steel-AMS-5643-UNSS17400.pdf), [718](https://www.ssa-corp.com/documents/Data%20Sheet%20718-Nickel-Inconel-718-AMS-5662-UNSN07718.pdf)
