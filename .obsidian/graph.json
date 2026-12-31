@@ -1,22 +1,128 @@
 {
-  "collapse-filter": true,
-  "search": "",
+  "collapse-filter": false,
+  "search": "-file:HOME",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": true,
-  "colorGroups": [],
-  "collapse-display": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"Astronomy/\"",
+      "color": {
+        "a": 1,
+        "rgb": 8162559
+      }
+    },
+    {
+      "query": "path:\"Physics/\"",
+      "color": {
+        "a": 1,
+        "rgb": 4171775
+      }
+    },
+    {
+      "query": "path:\"Math/\"",
+      "color": {
+        "a": 1,
+        "rgb": 3068902
+      }
+    },
+    {
+      "query": "path:\"Statistics/\"",
+      "color": {
+        "a": 1,
+        "rgb": 2080666
+      }
+    },
+    {
+      "query": "path:\"Computation/\"",
+      "color": {
+        "a": 1,
+        "rgb": 6017867
+      }
+    },
+    {
+      "query": "path:\"Biology/\"",
+      "color": {
+        "a": 1,
+        "rgb": 11919434
+      }
+    },
+    {
+      "query": "path:\"Chemistry/\"",
+      "color": {
+        "a": 1,
+        "rgb": 16767291
+      }
+    },
+    {
+      "query": "path:\"Engineering/\"",
+      "color": {
+        "a": 1,
+        "rgb": 16751164
+      }
+    },
+    {
+      "query": "path:\"Keyboards/\"",
+      "color": {
+        "a": 1,
+        "rgb": 16734802
+      }
+    },
+    {
+      "query": "path:\"Music/\"",
+      "color": {
+        "a": 1,
+        "rgb": 16740277
+      }
+    },
+    {
+      "query": "path:\"Philosophy/\"",
+      "color": {
+        "a": 1,
+        "rgb": 12024319
+      }
+    },
+    {
+      "query": "path:\"Books/\"",
+      "color": {
+        "a": 1,
+        "rgb": 12159582
+      }
+    },
+    {
+      "query": "path:\"Etymology Notes/\"",
+      "color": {
+        "a": 1,
+        "rgb": 15254696
+      }
+    },
+    {
+      "query": "path:\"General Notes/\"",
+      "color": {
+        "a": 1,
+        "rgb": 9413557
+      }
+    },
+    {
+      "query": "path:\"Reference Cards/\"",
+      "color": {
+        "a": 1,
+        "rgb": 15921906
+      }
+    }
+  ],
+  "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
+  "textFadeMultiplier": -1.5,
+  "nodeSizeMultiplier": 1.2,
+  "lineSizeMultiplier": 0.6,
+  "collapse-forces": false,
+  "centerStrength": 0.55,
+  "repelStrength": 14,
   "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 1,
+  "linkDistance": 40,
+  "scale": 0.29999999999999993,
   "close": true
 }
