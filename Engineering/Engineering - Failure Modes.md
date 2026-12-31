@@ -38,12 +38,12 @@ $V$ is the sideways force, $T$ the torque, $r$ the distance from the center and 
 | Bolt shear | $\tau A$ for each surface cut | Threads kept out of the cut, double shear |
 | Bearing | $\sigma_\text{bearing}\,d\,t$, about 1.5 times tensile strength | Thicker plate, bigger bolt |
 | Tear-out | $2\,e\,t\,\tau$ | Hole center 1.5 to 2 diameters from the edge |
-| Net section | $\sigma(W - nd)\,t$ | Wider plate, fewer holes in a row |
+| Net section | $\sigma(W - nd_h)\,t$ | Wider plate, fewer holes in a row |
 | Thread stripping | $\tau$ times the threads' shear area | Deeper engagement, steel insert |
-| Lost preload, so the bolt loosens | Clamping force $F = T/Kd$, with $K \approx 0.2$ | Tighten to about 75% of the bolt's proof load |
+| Lost preload, so the bolt loosens | Clamping force $F = T/(Kd)$, with $K \approx 0.2$ | Tighten to about 75% of the bolt's proof load |
 | Weld throat | $0.707\,h\,L\,\tau$, for leg $h$ and length $L$ | Bigger leg, longer weld |
 
-$d$ is the hole diameter, $t$ the plate thickness, $W$ its width, $n$ the holes in a row, $e$ the distance from the hole's rim to the edge, and $T$ the tightening torque.
+$\sigma$ and $\tau$ here are the material's tensile and shear strength. $d$ is the bolt's nominal diameter, $d_h$ the hole diameter, $t$ the plate thickness, $W$ its width, $n$ the holes in a row, $e$ the distance from the hole's rim to the edge, $T$ the tightening torque, and $K$ the nut factor, which covers friction.
 
 ### Adhesives
 
@@ -62,7 +62,7 @@ $d$ is the hole diameter, $t$ the plate thickness, $W$ its width, $n$ the holes 
 | Resonance | $f = \dfrac{1}{2\pi}\sqrt{\dfrac{k}{m}}$ close to the source's frequency | Stiffer, lighter or damped |
 | Creep | $T > 0.35\,T_\text{melt}$, in kelvin. Plastics creep at room temperature | Lower stress or temperature, nickel alloys |
 
-$\sigma_a$ is the stress swing, $\sigma_m$ the steady stress, $S_u$ the ultimate strength, $k$ the stiffness and $m$ the mass. $S_e$ is the fatigue strength, read from the curve for a polished sample. Real parts do worse:
+$\sigma_a$ is half the gap between the lowest and highest stress, $\sigma_m$ the steady stress, $S_u$ the ultimate strength, $k$ the stiffness and $m$ the mass. $S_e$ is the fatigue strength, read from the curve for a polished sample. Real parts do worse:
 
 ![[fatigue-curve.png]]
 
@@ -75,8 +75,10 @@ $\sigma_a$ is the stress swing, $\sigma_m$ the steady stress, $S_u$ the ultimate
 | Galling | Stainless on stainless, titanium, aluminum | Sliding surfaces weld together and seize, as in threads | Anti-seize, different or harder metals |
 | Fretting | Clamped joints that vibrate, press fits | Tiny slips wear pits that start fatigue cracks | More clamping, coating, lubricant |
 | Cold brittleness | Carbon steel, 17-4 PH | Snaps with little stretch when cold | Aluminum, 300-series stainless, nickel alloys |
-| Thermal stress | Parts held at both ends, or bonded to a different material | Can't expand, so stress is $E\alpha\,\Delta T$ | Slots, flexures, matched expansion |
+| Thermal stress | Parts held at both ends, or bonded to a different material | Can't expand, so stress is $E\alpha_L\,\Delta T$ | Slots, flexures, matched expansion |
 | Thermal shock | Glass, many ceramics | Fast heating or cooling cracks the surface | Low expansion, slower changes |
+
+$\alpha_L$ is how much the material expands per degree, listed in [[Engineering - Thermodynamics#Materials compared]].
 
 ### Carbon fiber
 

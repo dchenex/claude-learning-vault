@@ -35,13 +35,15 @@ $$0.0304\times931.5 \approx 28.3\ \text{MeV} \qquad \frac{28.3}{4} \approx 7.1\ 
 
 ## Fusion reactions
 
-**Deuterium-tritium (D-T) is the one nearly every reactor plans to use,** because it fuses fastest at the lowest temperature. Both are hydrogen, with 1 and 2 neutrons:
+**Deuterium-tritium (D-T) is the one nearly every reactor plans to use,** because it fuses fastest at the lowest temperature:
 
 ![[fusion-deuterium-tritium.png|650]]
 
 $$^{2}\text{H} + {}^{3}\text{H} \to {}^{4}\text{He}\ (3.5\ \text{MeV}) + n\ (14.1\ \text{MeV})$$
 
 The light neutron flies off fastest, so it takes 80% of the 17.6 MeV.
+
+At fusion temperatures the fuel is a **plasma**, a gas so hot that its electrons have come loose.
 
 | Fuel | Makes | Energy | Best temperature | For and against |
 |---|---|---|---|---|
@@ -60,7 +62,7 @@ Nuclei are all positive, so they repel each other. To fuse, they must almost tou
 
 ![[fusion-tunneling.png|650]]
 
-For D-T the barrier is about 400 keV high, while an average nucleus in the plasma has only about 20 keV. Most fusion comes from the faster ones, near 40 keV.
+For D-T the barrier is about 400 keV (thousand electron volts) high, while an average nucleus in the plasma has only about 20 keV. Most fusion comes from the faster ones, near 40 keV.
 
 **Where the wave comes from.** The Schrödinger equation gives the wave $\psi$ (psi) for a particle of mass $m$ and energy $E$:
 
@@ -89,12 +91,12 @@ $E_G$ is the Gamow energy. It is 1,180 keV for D-T and grows with the charge and
 
 ### Lawson criterion
 
-This is what a D-T plasma, a gas so hot that its electrons have come loose, needs to keep itself hot. At that point, called ignition, the helium made by fusion replaces the heat that leaks out:
+This is what a D-T plasma needs to keep itself hot. At that point, called ignition, the helium made by fusion replaces the heat that leaks out:
 
 $$n\,T\,\tau \ge 3\times10^{21}\ \text{keV·s/m}^3$$
 
 - **$n$, density:** nuclei per cubic meter ($\text{m}^{-3}$). More nuclei collide more often.
-- **$T$, temperature:** faster nuclei tunnel far more often. It is given as energy: 1 keV (a thousand electron volts) is about 11.6 million °C.
+- **$T$, temperature:** faster nuclei tunnel far more often. It is given as energy: 1 keV is about 11.6 million °C.
 - **$\tau$ (tau), confinement time:** the plasma's heat divided by how fast it leaks out, not how long the machine runs.
 
 The $3\times10^{21}$ is the lowest value, reached near 14 keV, about 160 million °C. Colder, too few collisions end in fusion. Much hotter, the extra heat costs more than the added fusion gives back.

@@ -59,7 +59,6 @@ Each one swaps Carnot's constant-temperature steps for something a machine can d
 | Diesel | Diesel engines | Entropy | Pressure | Entropy | Volume |
 | Brayton | Jet engines, gas turbines | Entropy | Pressure | Entropy | Pressure |
 | Rankine | Steam power plants | Entropy | Pressure | Entropy | Pressure |
-| Stirling | Small engines heated from outside | Temperature | Volume | Temperature | Volume |
 
 Each entry is what stays constant.
 
@@ -83,7 +82,7 @@ Rankine is drawn with temperature and entropy because its fluid boils and conden
 | Otto | $1 - \dfrac{1}{r^{\gamma-1}}$ | $r = 10$: 60% | 20 to 40% in most cars |
 | Diesel | $1 - \dfrac{1}{r^{\gamma-1}} \cdot \dfrac{r_c^{\gamma}-1}{\gamma(r_c-1)}$ | $r = 18$, $r_c = 2$: 63% | About 45% in trucks, 54% in the best ship engines |
 | Brayton | $1 - \dfrac{1}{r_p^{(\gamma-1)/\gamma}}$ | $r_p = 15$: 54% | Up to about 46% in power plants |
-| Rankine | $\dfrac{W_\text{turbine} - W_\text{pump}}{Q_\text{in}}$ | 480 °C steam at 80 times air pressure: 39% | 35 to 42% |
+| Rankine | $\dfrac{W_\text{turbine} - W_\text{pump}}{Q_\text{in}}$ | 480 °C steam at 80 times air pressure: 39% | 35 to 42%, the best with steam at 600 °C and 300 times air pressure |
 
 - $r$: compression ratio, the largest volume divided by the smallest
 - $r_c$: cutoff ratio, the volume when burning ends divided by the volume when it starts
@@ -93,7 +92,7 @@ All of them stay below Carnot for their hottest and coldest temperatures, becaus
 
 ### What holds each one back
 
-- **Otto:** squeezing harder is more efficient, but too much makes the fuel ignite before the flame reaches it, called knock. That limits $r$ to about 10.
+- **Otto:** squeezing harder is more efficient, but too much makes the fuel ignite before the flame reaches it, called knock. That limits $r$ to about 8 to 12 in most cars, though a few reach 14 or more.
 - **Diesel:** there is no fuel to ignite early, so $r$ can be 14 to 25. For the same $r$ it would be less efficient than Otto, and it wins by squeezing harder.
 - **Brayton:** the turbine blades must survive the hot gas, and the compressor uses up much of the turbine's work.
 - **Rankine:** pumping water takes only 1 to 3% of the turbine's work, but the steam is much cooler than burning gas, and the heat that boiled the water is mostly lost in the condenser.
@@ -126,4 +125,4 @@ $$\text{COP}_\text{heating} = \frac{T_\text{hot}}{T_\text{hot} - T_\text{cold}} 
 
 ## Sources
 
-- Wikipedia: [Carnot cycle](https://en.wikipedia.org/wiki/Carnot_cycle), [thermodynamic cycle](https://en.wikipedia.org/wiki/Thermodynamic_cycle), [polytropic process](https://en.wikipedia.org/wiki/Polytropic_process), [Otto cycle](https://en.wikipedia.org/wiki/Otto_cycle), [Diesel cycle](https://en.wikipedia.org/wiki/Diesel_cycle), [Brayton cycle](https://en.wikipedia.org/wiki/Brayton_cycle), [Rankine cycle](https://en.wikipedia.org/wiki/Rankine_cycle), [combined cycle power plant](https://en.wikipedia.org/wiki/Combined_cycle_power_plant), [engine efficiency](https://en.wikipedia.org/wiki/Engine_efficiency), [coefficient of performance](https://en.wikipedia.org/wiki/Coefficient_of_performance), [heat pump](https://en.wikipedia.org/wiki/Heat_pump), [vapor-compression refrigeration](https://en.wikipedia.org/wiki/Vapor-compression_refrigeration)
+- Wikipedia: [Carnot cycle](https://en.wikipedia.org/wiki/Carnot_cycle), [thermodynamic cycle](https://en.wikipedia.org/wiki/Thermodynamic_cycle), [polytropic process](https://en.wikipedia.org/wiki/Polytropic_process), [Otto cycle](https://en.wikipedia.org/wiki/Otto_cycle), [compression ratio](https://en.wikipedia.org/wiki/Compression_ratio), [Diesel cycle](https://en.wikipedia.org/wiki/Diesel_cycle), [Brayton cycle](https://en.wikipedia.org/wiki/Brayton_cycle), [Rankine cycle](https://en.wikipedia.org/wiki/Rankine_cycle), [combined cycle power plant](https://en.wikipedia.org/wiki/Combined_cycle_power_plant), [engine efficiency](https://en.wikipedia.org/wiki/Engine_efficiency), [coefficient of performance](https://en.wikipedia.org/wiki/Coefficient_of_performance), [heat pump](https://en.wikipedia.org/wiki/Heat_pump), [vapor-compression refrigeration](https://en.wikipedia.org/wiki/Vapor-compression_refrigeration)
