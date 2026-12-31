@@ -69,3 +69,20 @@
 .is-mobile :is(.markdown-rendered, .cm-table-widget) table:has(th:nth-child(3)) { width: max-content; max-width: 31em; }
 .is-mobile :is(.markdown-rendered, .cm-table-widget) table:has(th:nth-child(4)) { max-width: 42em; }
 .is-mobile :is(.markdown-rendered, .cm-table-widget) table:has(th:nth-child(5)) { max-width: 48em; }
+
+/* Phone: the first column stays put while the rest scrolls */
+.is-mobile :is(.markdown-rendered, .cm-table-widget) table:has(th:nth-child(3)) { border-collapse: separate; border-spacing: 0; }
+.is-mobile :is(.markdown-rendered, .cm-table-widget) table:has(th:nth-child(3)) tr > :is(th, td):first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  max-width: 7.6em;
+  white-space: normal;
+  background: var(--background-primary);
+  border-right: 1px solid var(--background-modifier-border);
+}
+
+/* Folded: no column wider than the space beside the frozen one */
+@media (max-width: 600px) {
+  .is-mobile :is(.markdown-rendered, .cm-table-widget) table:has(th:nth-child(3)) tr > :is(th, td):not(:first-child) { max-width: 12.3em; }
+}
