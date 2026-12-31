@@ -32,9 +32,8 @@ Choosing between New and Matt's is up to you.
 
 - **Calling every point on the front equally good.** One may still suit you better.
 - **Forgetting the options you didn't list.** The front is only the best of what you compared.
+- **Mixing it up with the 80-20 rule.** That is a separate idea from the same economist, Vilfredo Pareto: roughly 80% of the effect often comes from 20% of the causes.
 
 ## Sources
 
 - [Pareto front](https://en.wikipedia.org/wiki/Pareto_front)
-
-The [[Statistics - 80-20 Rule|80-20 rule]] is a different idea named after the same economist, Vilfredo Pareto.

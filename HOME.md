@@ -1,6 +1,6 @@
 ---
 tags: [index]
-updated: 2026-12-30
+updated: 2026-12-31
 summary: Starting point for the vault, with a map of every folder.
 ---
 # HOME
@@ -25,7 +25,7 @@ My reference vault. Start here, open a topic's starting notes, then follow its l
 | Music | Keys, chords, modes, rhythm and how sound works | [[Music - Circle of Fifths\|Circle of Fifths]], [[Music - Frequencies, Intervals and Harmonics\|Frequencies, Intervals and Harmonics]], [[Music - Chords\|Chords]], [[Music - Guitar Modes\|Guitar Modes]], [[Music - Rhythm\|Rhythm]], [[Music - Voice Ranges\|Voice Ranges]], [[Music - Sound and Hearing\|Sound and Hearing]] |
 | Philosophy | Schools of thought, razors, thought experiments and the Fermi paradox | [[Philosophy - Schools of Thought\|Schools of Thought]], [[Philosophy - Razors\|Razors]], [[Philosophy - Thought Experiments\|Thought Experiments]], [[Philosophy - Fermi Paradox and Drake Equation\|Fermi Paradox and Drake Equation]] |
 | Physics | Constants, particles, electromagnetism and relativity | [[Physics - Constants\|Constants]], [[Physics - Natural Units\|Natural Units]], [[Physics - Standard Model\|Standard Model]], [[Physics - Feynman Diagrams\|Feynman Diagrams]], [[Physics - Gauge Symmetry\|Gauge Symmetry]], [[Physics - Maxwell's Equations\|Maxwell's Equations]], [[Physics - Relativity\|Relativity]] |
-| Statistics | Statistics ideas with equations and worked examples | [[Statistics - Expected Value\|Expected Value]], [[Statistics - Bayes' Theorem\|Bayes' Theorem]], [[Statistics - Monty Hall Problem\|Monty Hall Problem]], [[Statistics - Entropy\|Entropy]], [[Statistics - Softmax\|Softmax]], [[Statistics - Linear Regression\|Linear Regression]], [[Statistics - Error Propagation\|Error Propagation]], [[Statistics - Empirical Bayes\|Empirical Bayes]], [[Statistics - Pareto Front\|Pareto Front]], [[Statistics - 80-20 Rule\|80-20 Rule]] |
+| Statistics | Statistics ideas with equations and worked examples | [[Statistics - Expected Value\|Expected Value]], [[Statistics - Bayes' Theorem\|Bayes' Theorem]], [[Statistics - Monty Hall Problem\|Monty Hall Problem]], [[Statistics - Entropy\|Entropy]], [[Statistics - Softmax\|Softmax]], [[Statistics - Linear Regression\|Linear Regression]], [[Statistics - Error Propagation\|Error Propagation]], [[Statistics - Empirical Bayes\|Empirical Bayes]], [[Statistics - Pareto Front\|Pareto Front]] |
 
 ## General notes
 
