@@ -63,3 +63,9 @@
 /* Wide tables scroll sideways instead of squeezing */
 .markdown-rendered .el-table { overflow-x: auto; }
 .is-phone .markdown-rendered table { font-size: 0.82em; }
+
+/* Phone, folded or unfolded: tables with 3 or more columns keep about their PC width and scroll sideways */
+.is-mobile .cm-table-widget { overflow-x: auto; }
+.is-mobile :is(.markdown-rendered, .cm-table-widget) table:has(th:nth-child(3)) { width: max-content; max-width: 31em; }
+.is-mobile :is(.markdown-rendered, .cm-table-widget) table:has(th:nth-child(4)) { max-width: 42em; }
+.is-mobile :is(.markdown-rendered, .cm-table-widget) table:has(th:nth-child(5)) { max-width: 48em; }
