@@ -69,3 +69,5 @@ For one Sun of mass it is $6\times10^{-8}$ K, far too faint to have been detecte
 ## Sources
 
 - [Rigel](https://www.star-facts.com/rigel/): power and temperature
+- [Stellar evolution handout](https://sites.astro.caltech.edu/~dperley/astro10/starevolhandout.pdf), Caltech: the 8 and 20 Sun limits
+- [Stellar evolution](https://en.wikipedia.org/wiki/Stellar_evolution), Wikipedia: the lightest stars

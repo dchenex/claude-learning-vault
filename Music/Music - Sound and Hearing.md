@@ -33,3 +33,4 @@ $$\text{power ratio} = 10^{(L_2 - L_1)/10}$$
 ## Sources
 
 - [Noise exposure](https://www.cdc.gov/niosh/noise/prevent/understand.html), NIOSH (85 dB for 8 hours, 3 dB steps)
+- [How loud is too loud?](https://rnid.org.uk/information-and-support/protect-your-hearing/how-loud-is-too-loud/), RNID: a nightclub at 100 dB
