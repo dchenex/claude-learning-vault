@@ -30,13 +30,6 @@ $$P(\text{sick} \mid \text{positive}) = \frac{0.90 \times 0.01}{0.90 \times 0.01
 
 Counting people shows why it is not 90%:
 
-| Out of 10,000 people | Test positive | Test negative | Total |
-|---|---|---|---|
-| Sick | 90 | 10 | 100 |
-| Healthy | 495 | 9,405 | 9,900 |
-
-Only 90 of the $90+495=585$ positives are sick, because the healthy group is much larger.
-
 ![[bayes-10000-people.png|600]]
 
 ## The odds version

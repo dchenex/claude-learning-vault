@@ -11,14 +11,12 @@ To use it, pick one quantity, such as sales or defects. Sort its causes from lar
 
 ## Worked example: does it hold for my data?
 
-If all were equal, the top 20% would account for 20%. The rule says 80%.
-
 ![[80-20-curves.png|600]]
 
-| Data | Top 20% | Accounts for | 80-20? |
-|---|---|---|---|
-| Artists in [Spotispy 2025](https://docs.google.com/spreadsheets/d/1XAmPCP-b8EU_WXSzMYics9-zo_10SNrzRYC5wKjSQeI/edit) | 189 of 946 | 60% of 2,300 songs | weaker |
-| Songs in Music League, [GTML Season 2](https://drive.google.com/file/d/1tHUbzanC8e5uE5P3aueYbLVccmWGkLhV/view) | 41 of 206 | 37% of points | no |
+| Data | Top 20% | Accounts for |
+|---|---|---|
+| Artists in [Spotispy 2025](https://docs.google.com/spreadsheets/d/1XAmPCP-b8EU_WXSzMYics9-zo_10SNrzRYC5wKjSQeI/edit) | 189 of 946 | 60% of 2,300 songs |
+| Songs in Music League, [GTML Season 2](https://drive.google.com/file/d/1tHUbzanC8e5uE5P3aueYbLVccmWGkLhV/view) | 41 of 206 | 37% of points |
 
 In Spotispy, 80% was out of reach. Every artist has at least one song, so the bottom 757 hold at least 757 of the 2,300 (33%), and the top 20% can't pass 67%. Of the 599 artists with just one song, you could drop 460 and keep 80% of the songs, which leaves 486, or 51% of the artists. In Music League, votes cap how many points a song can win, so points can't pile up.
 

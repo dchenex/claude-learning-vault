@@ -13,11 +13,11 @@ Option A **dominates** option B when A is at least as good on every goal and bet
 
 Scores from [[Dartboard Layout Comparison]]. Points lost should be high, because a good board punishes misses. Target turn, how much the tilt of the target changes between finishing shots, should be low.
 
-| Board | Points lost per near miss | Target turn | On the front? |
-|---|---|---|---|
-| New | **51.53** | 55° | yes, best on points |
-| Matt's | 50.72 | **49°** | yes, best on turn |
-| Standard | 49.09 | 51° | no, Matt's beats it on both |
+| Board | Points lost per near miss | Target turn |
+|---|---|---|
+| New | **51.53** | 55° |
+| Matt's | 50.72 | **49°** |
+| Standard | 49.09 | 51° |
 
 ![[pareto-front.png|600]]
 

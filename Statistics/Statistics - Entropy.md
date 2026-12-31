@@ -13,9 +13,7 @@ An outcome with probability $p$ carries $-\log_2 p$ bits of surprise. Each time 
 
 | Situation | Entropy |
 |---|---|
-| Certain outcome | 0 bits |
 | Coin that lands heads 90% of the time | $0.9(0.152)+0.1(3.322)=0.47$ bits |
-| Fair coin | 1 bit |
 | Fair die | $\log_2 6 = 2.58$ bits |
 | $n$ equally likely outcomes | $\log_2 n$ bits, the maximum, because any favorite makes guessing easier |
 

@@ -35,7 +35,7 @@ Roberto Clemente's .400 became $.265 + .212\,(.400-.265) = .294$.
 
 ![[empirical-bayes-shrinkage.png|600]]
 
-Twelve dots stand for the 18 players, because some had the same average.
+(12 dots for 18 players, because some tied.)
 
 Against the rest of the season, the improved averages had about 3.5 times less total squared error, and were closer for 16 of 18 players.
 

@@ -14,7 +14,6 @@ $$y = mx + c \qquad m = \frac{\sum (x_i-\bar{x})(y_i-\bar{y})}{\sum (x_i-\bar{x}
 - **$\bar{x}$ and $\bar{y}$:** the averages of $x$ and $y$.
 - **Slope $m$:** how much $y$ changes when $x$ goes up by 1. The fraction is how much $x$ and $y$ vary together, divided by how much $x$ varies.
 - **Intercept $c$:** the value of $y$ when $x$ is 0.
-- **Residual:** actual minus predicted $y$.
 - **Correlation $r$:** how tightly the points follow a line, from $-1$ (perfect falling line) through 0 (no trend) to $1$ (perfect rising line).
 - **$R^2$:** the share of the variation in $y$ that the line explains, from 0 to 1. For one straight line it equals $r^2$.
 
@@ -44,15 +43,15 @@ Across the 2,300 songs in [Spotispy 2025](https://docs.google.com/spreadsheets/d
 
 A model that is too flexible learns the noise as well as the pattern, so it fails on new data. Here the steel readings are fitted with increasingly complicated curves (degree 2 adds an $x^2$ term, degree 3 also adds $x^3$, and so on). For the error column, each point was hidden in turn and predicted from the other ten (**cross-validation**).
 
-| Curve | $R^2$ | Typical error on a hidden point, inches | Predicted bend at 1.2 lb, inches |
-|---|---|---|---|
-| Straight line | 0.9990 | 0.0007 | 0.065 |
-| Degree 2 | 0.9997 | **0.0004** | 0.063 |
-| Degree 3 | 0.9997 | 0.0006 | 0.063 |
-| Degree 6 | 0.9999 | 0.0012 | 0.062 |
-| Degree 9 | 0.99998 | 0.0518 | $-0.484$ |
+| Curve | $R^2$ | Typical error on a hidden point, inches |
+|---|---|---|
+| Straight line | 0.9990 | 0.0007 |
+| Degree 2 | 0.9997 | **0.0004** |
+| Degree 3 | 0.9997 | 0.0006 |
+| Degree 6 | 0.9999 | 0.0012 |
+| Degree 9 | 0.99998 | 0.0518 |
 
-Degree 9 has the best $R^2$ and says that adding weight bends the bar half an inch *upward*. With 10 coefficients for 11 points, it chases every wobble and swings wildly between and beyond them.
+Degree 9 has the best $R^2$ and the worst predictions. With 10 coefficients for 11 points, it chases every wobble.
 
 ![[regression-overfitting.png|600]]
 
