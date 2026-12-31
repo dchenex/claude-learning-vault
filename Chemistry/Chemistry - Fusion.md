@@ -60,7 +60,24 @@ Nuclei are all positive, so they repel each other. To fuse, they must almost tou
 
 ![[fusion-tunneling.png|650]]
 
-For D-T the barrier is about 400 keV high, while an average nucleus in the plasma has only about 20 keV. Most fusion comes from the faster ones, near 40 keV. The chance that a pair meeting at energy $E$ gets through is roughly
+For D-T the barrier is about 400 keV high, while an average nucleus in the plasma has only about 20 keV. Most fusion comes from the faster ones, near 40 keV.
+
+**Where the wave comes from.** The Schrödinger equation gives the wave $\psi$ (psi) for a particle of mass $m$ and energy $E$:
+
+$$-\frac{\hbar^2}{2m}\frac{d^2\psi}{dx^2} + V(x)\,\psi = E\,\psi$$
+
+The first term is the energy of motion, and $\hbar$ is the reduced [[Physics - Constants#Planck|Planck constant]]. $|\psi|^2$ gives the chance of finding the particle at $x$.
+
+**$V(x)$ is the barrier.** It is the potential energy at each point: how much energy it takes just to be there. It isn't fitted to the result. It comes from the forces, so for two nuclei it is the electric repulsion from Coulomb's law, down to where the strong force takes over:
+
+$$V(r) = \frac{Z_1Z_2\,e^2}{4\pi\varepsilon_0\,r}$$
+
+$Z_1$ and $Z_2$ are the numbers of protons, $e$ is the charge of one, $\varepsilon_0$ is the electric constant, and $r$ is the distance between them. This is the white curve in the chart. Comparing it with $E$ says what the wave does:
+
+- **Where $E > V$,** the particle has energy to spare, and the wave ripples.
+- **Where $E < V$,** inside the hill, the wave fades as $e^{-\kappa x}$, with $\kappa = \sqrt{2m(V-E)}/\hbar$. A heavier particle, a higher hill or a wider one lets less through.
+
+**For fusion,** adding up the fading across the whole curved hill gives the chance that a pair meeting at energy $E$ gets through, roughly
 
 $$P \approx e^{-\sqrt{E_G/E}}$$
 
@@ -142,6 +159,7 @@ Old stars fuse three helium-4 nuclei into one carbon-12, which is 0.0989 atomic 
 
 ## Sources
 
+- [Quantum tunneling through potential barriers](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_\(OpenStax\)/University_Physics_III_-_Optics_and_Modern_Physics_\(OpenStax\)/07%3A_Quantum_Mechanics/7.07%3A_Quantum_Tunneling_of_Particles_through_Potential_Barriers), OpenStax
 - [Gamow factor](https://en.wikipedia.org/wiki/Gamow_factor), [quantum tunnelling](https://en.wikipedia.org/wiki/Quantum_tunnelling), [inertial confinement fusion](https://en.wikipedia.org/wiki/Inertial_confinement_fusion) and [the Sun](https://en.wikipedia.org/wiki/Sun), Wikipedia. The barrier height, the 40 keV and the plasma's density are worked out, not quoted.
 - [Lawson criterion](https://en.wikipedia.org/wiki/Lawson_criterion), Wikipedia
 - [Progress toward fusion breakeven](https://arxiv.org/pdf/2505.03834)
