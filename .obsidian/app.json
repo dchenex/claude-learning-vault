@@ -1,4 +1,5 @@
 {
-  "showInlineTitle": true,
-  "defaultViewMode": "preview"
+  "showInlineTitle": false,
+  "defaultViewMode": "preview",
+  "propertiesInDocument": "hidden"
 }
