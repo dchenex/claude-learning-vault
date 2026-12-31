@@ -26,7 +26,6 @@
 
 :is(.markdown-rendered, .cm-table-widget) table tbody td:first-child {
   color: var(--tbl-name);
-  font-weight: 700;
 }
 
 /* No shading from the theme */
