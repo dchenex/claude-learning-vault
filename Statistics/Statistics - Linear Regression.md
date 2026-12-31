@@ -1,11 +1,13 @@
 ---
 tags: [statistics, modeling, engineering]
-updated: 2026-12-30
+updated: 2026-12-31
 summary: Fitting a straight line to data, judging the fit, and avoiding overfitting
 ---
 # Statistics - Linear Regression
 
 Fit the straight line that makes the squared vertical misses as small as possible. Squaring stops misses above and below from canceling, and makes big misses count most.
+
+![[regression-residuals.png|600]]
 
 $$y = mx + c \qquad m = \frac{\sum (x_i-\bar{x})(y_i-\bar{y})}{\sum (x_i-\bar{x})^2} \qquad c = \bar{y} - m\bar{x}$$
 
@@ -51,6 +53,8 @@ A model that is too flexible learns the noise as well as the pattern, so it fail
 | Degree 9 | 0.99998 | 0.0518 | $-0.484$ |
 
 Degree 9 has the best $R^2$ and says that adding weight bends the bar half an inch *upward*. With 10 coefficients for 11 points, it chases every wobble and swings wildly between and beyond them.
+
+![[regression-overfitting.png|600]]
 
 - **Judge a model on data it hasn't seen.** $R^2$ can't warn you, because extra terms never lower it: the fit could always set them to 0.
 - **Keep an extra term only if it lowers the error on hidden data.** Degree 2 does and degree 3 doesn't. This is Occam's razor: see [[Philosophy - Razors]].

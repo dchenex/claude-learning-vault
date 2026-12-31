@@ -1,6 +1,6 @@
 ---
 tags: [statistics, decisions]
-updated: 2026-12-29
+updated: 2026-12-31
 summary: When a few causes produce most of the effect, and how to check whether your data does this
 ---
 # Statistics - 80-20 Rule
@@ -12,6 +12,8 @@ To use it, pick one quantity, such as sales or defects. Sort its causes from lar
 ## Worked example: does it hold for my data?
 
 If all were equal, the top 20% would account for 20%. The rule says 80%.
+
+![[80-20-curves.png|600]]
 
 | Data | Top 20% | Accounts for | 80-20? |
 |---|---|---|---|

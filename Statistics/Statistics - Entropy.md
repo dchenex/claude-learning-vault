@@ -1,6 +1,6 @@
 ---
 tags: [statistics, information-theory]
-updated: 2026-12-29
+updated: 2026-12-31
 summary: How to measure unpredictability in bits, with an example from where darts pros aim
 ---
 # Statistics - Entropy
@@ -18,6 +18,8 @@ An outcome with probability $p$ carries $-\log_2 p$ bits of surprise. Each time 
 | Fair coin | 1 bit |
 | Fair die | $\log_2 6 = 2.58$ bits |
 | $n$ equally likely outcomes | $\log_2 n$ bits, the maximum, because any favorite makes guessing easier |
+
+![[entropy-coin.png|600]]
 
 Entropy is also the limit on lossless compression: no code can average fewer bits per outcome.
 

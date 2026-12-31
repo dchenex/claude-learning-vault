@@ -1,6 +1,6 @@
 ---
 tags: [statistics, probability]
-updated: 2026-12-29
+updated: 2026-12-31
 summary: How to update a belief when new evidence arrives, with a medical test example
 ---
 # Statistics - Bayes' Theorem
@@ -36,6 +36,8 @@ Counting people shows why it is not 90%:
 | Healthy | 495 | 9,405 | 9,900 |
 
 Only 90 of the $90+495=585$ positives are sick, because the healthy group is much larger.
+
+![[bayes-10000-people.png|600]]
 
 ## The odds version
 

@@ -1,6 +1,6 @@
 ---
 tags: [statistics, estimation]
-updated: 2026-12-29
+updated: 2026-12-31
 summary: Improving many noisy averages by pulling each one toward the group average
 ---
 # Statistics - Empirical Bayes
@@ -32,6 +32,10 @@ Efron and Morris took 18 players' first 45 at-bats of 1970. The group average wa
 4. **Trust:** $w = \frac{.00116}{.00116+.00433} \approx .212$.
 
 Roberto Clemente's .400 became $.265 + .212\,(.400-.265) = .294$.
+
+![[empirical-bayes-shrinkage.png|600]]
+
+Twelve dots stand for the 18 players, because some had the same average.
 
 Against the rest of the season, the improved averages had about 3.5 times less total squared error, and were closer for 16 of 18 players.
 

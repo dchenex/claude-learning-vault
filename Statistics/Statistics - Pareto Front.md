@@ -1,6 +1,6 @@
 ---
 tags: [statistics, optimization, decisions]
-updated: 2026-12-29
+updated: 2026-12-31
 summary: How to find the options worth considering when goals trade off
 ---
 # Statistics - Pareto Front
@@ -18,6 +18,8 @@ Scores from [[Dartboard Layout Comparison]]. Points lost should be high, because
 | New | **51.53** | 55° | yes, best on points |
 | Matt's | 50.72 | **49°** | yes, best on turn |
 | Standard | 49.09 | 51° | no, Matt's beats it on both |
+
+![[pareto-front.png|600]]
 
 Choosing between New and Matt's is up to you.
 
