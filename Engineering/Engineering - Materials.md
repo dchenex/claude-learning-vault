@@ -26,23 +26,23 @@ Stress is force divided by the area it acts on, in ksi (1,000 lbf per square inc
 
 Metal strengths are the minimums to design with, so most parts are stronger. The rest are typical values. All are pulled unless the note says otherwise. A dash means no useful yield point.
 
-| Material | Density<br>lb/in³ | Stiffness<br>Msi | Yield<br>ksi | Ultimate<br>ksi | Note |
-|:--|--:|--:|--:|--:|:--|
-| **High-performance** | | | | | |
-| Al 6061-T6 | 0.098 | 9.9 | 35 | 42 | |
-| Al 7075-T6 | 0.101 | 10.3 | 68 | 78 | |
-| Ti-6Al-4V | 0.160 | 16.0 | 120 | 130 | |
-| 304L, half hard | 0.289 | 28.0 | 110 | 150 | |
-| 17-4 PH, H1025 | 0.282 | 28.5 | 145 | 155 | |
-| Inconel 718, aged | 0.297 | 29.4 | 150 | 180 | |
-| CFRP quasi | 0.057 | 8.4 | – | 105 | Average, not a minimum. Snaps, no yield |
-| **Everyday** | | | | | |
-| Mild steel, A36 | 0.283 | 29.0 | 36 | 58 | |
-| Gray cast iron | 0.264 | 13–16 | – | 30 | 109 ksi squashed |
-| ABS plastic | 0.038 | 0.3 | 6.2 | 6.2 | Softens with heat |
-| Alumina, 99.5% | 0.141 | 53.7 | – | 44 | In bending. 377 ksi squashed |
-| Douglas fir | 0.020 | 2.0 | – | 12 | In bending, along the grain |
-| Concrete | 0.084 | 2–6 | – | 0.3–0.7 | 3–6 ksi squashed |
+| Material             | Density<br>lb/in³ | Stiffness<br>Msi | Yield<br>ksi | Ultimate<br>ksi | Note                                    |
+| :------------------- | ----------------: | ---------------: | -----------: | --------------: | :-------------------------------------- |
+| **High-performance** |                   |                  |              |                 |                                         |
+| Al 6061-T6           |             0.098 |              9.9 |           35 |              42 |                                         |
+| Al 7075-T6           |             0.101 |             10.3 |           68 |              78 |                                         |
+| Ti-6Al-4V            |             0.160 |             16.0 |          120 |             130 |                                         |
+| 304L, half hard      |             0.289 |             28.0 |          110 |             150 |                                         |
+| 17-4 PH, H1025       |             0.282 |             28.5 |          145 |             155 |                                         |
+| Inconel 718, aged    |             0.297 |             29.4 |          150 |             180 |                                         |
+| CFRP quasi           |             0.057 |              8.4 |            – |             105 | Average, not a minimum. Snaps, no yield |
+| **Everyday**         |                   |                  |              |                 |                                         |
+| Mild steel, A36      |             0.283 |             29.0 |           36 |              58 |                                         |
+| Gray cast iron       |             0.264 |            13–16 |            – |              30 | 109 ksi squashed                        |
+| ABS plastic          |             0.038 |              0.3 |          6.2 |             6.2 | Softens with heat                       |
+| Alumina, 99.5%       |             0.141 |             53.7 |            – |              44 | In bending. 377 ksi squashed            |
+| Douglas fir          |             0.020 |              2.0 |            – |              12 | In bending, along the grain             |
+| Concrete             |             0.084 |              2–6 |            – |         0.3–0.7 | 3–6 ksi squashed                        |
 
 ## Choosing for low weight
 
