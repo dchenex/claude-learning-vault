@@ -1,10 +1,10 @@
 ---
 tags: [writing, ai]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: What a good note in this vault looks like, for anyone writing or scoring one.
 written_by: ai
 ---
-# Good Note Criteria
+# CRITERIA
 
 - **Accuracy:** facts and math are correct and current, with nothing important missing. Pass or fail, checked first. No source means unchecked, not wrong.
 - **Clarity:** every number, symbol and step is explained once, in the note or in one it links to.
