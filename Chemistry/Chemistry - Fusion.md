@@ -101,10 +101,6 @@ $$n\,T\,\tau \ge 3\times10^{21}\ \text{keV·s/m}^3$$
 
 The $3\times10^{21}$ is the lowest value, reached near 14 keV, about 160 million °C. Colder, too few collisions end in fusion. Much hotter, the extra heat costs more than the added fusion gives back.
 
-*Example:* at $n = 10^{20}\ \text{m}^{-3}$ and $T = 15\ \text{keV}$, close to the best temperature:
-
-$$\tau = \frac{3\times10^{21}}{10^{20}\times15} = 2\ \text{s}$$
-
 ### Compared with the Sun
 
 **A reactor can't copy the Sun, so it has to run about ten times hotter.** The Sun's weight does the holding, and its size keeps the heat in:

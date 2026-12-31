@@ -119,7 +119,6 @@ The fluid, called a refrigerant, is chosen to boil at a low temperature. Boiling
 $$\text{COP}_\text{heating} = \frac{T_\text{hot}}{T_\text{hot} - T_\text{cold}} \qquad \text{COP}_\text{cooling} = \frac{T_\text{cold}}{T_\text{hot} - T_\text{cold}}$$
 
 - **It can be well above 1,** because the heat is moved, not made. A COP of 3 delivers 3 kWh of heat for 1 kWh of electricity. A plain electric heater has a COP of 1.
-- **Example:** heating a room to 27 °C (300 K) from −3 °C (270 K) has a limit of $300/30 = 10$.
 - **Real machines** reach about 2 to 5 in mild weather, and 1 to 4 below about −8 °C.
 - **Small temperature gaps are cheapest,** so a heat pump works hardest on the coldest days, just when it is needed most. One that takes heat from the ground, which stays warmer in winter, does better.
 

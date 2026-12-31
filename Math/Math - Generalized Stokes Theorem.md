@@ -18,7 +18,7 @@ written_by: ai
 
 The derivatives are the [[Math - Vector Calculus#Gradient|gradient]] ($\nabla f$), [[Math - Vector Calculus#Curl|curl]] ($\nabla\times\mathbf{F}$) and [[Math - Vector Calculus#Divergence|divergence]] ($\nabla\cdot\mathbf{F}$). In words: slope adds up to the height gained, swirl to the flow around the rim, and sources to the flow out through the skin. Green's theorem is Stokes' theorem on a flat surface.
 
-**Why it works:** cut the region into tiny pieces, and everything inside cancels. Along a line, the end of each step is the start of the next, so only the first and last points are left. In a volume, flow out of one cell is flow into its neighbor. Swirl cancels along the sides that cells share.
+**Why it works:** cut the region into tiny pieces, and everything inside cancels. Along a line, the end of each step is the start of the next, so only the first and last points are left. In a volume, flow out of one cell is flow into its neighbor.
 
 ![[stokes-cancellation.png|600]]
 
@@ -28,11 +28,6 @@ The derivatives are the [[Math - Vector Calculus#Gradient|gradient]] ($\nabla f$
 - **$\iint_S \mathbf{F}\cdot d\mathbf{S}$ (flux):** how much of $\mathbf{F}$ passes through surface $S$. $d\mathbf{S}$ is an arrow at a right angle to the surface, as long as a tiny patch's area.
 
 **Which way is positive:** for the divergence theorem, $d\mathbf{S}$ points outward. For Stokes, curl your right hand's fingers the way you go around the rim, and your thumb gives the direction of $d\mathbf{S}$. For Green, go counterclockwise.
-
-*Example (Green):* take the turning flow $\mathbf{F} = (-y, x)$, whose [[Math - Vector Calculus#Curl|curl]] is 2 everywhere, and a circle of radius $R$.
-
-- **Inside:** curl × area is $2\times\pi R^2 = 2\pi R^2$.
-- **Edge:** the flow runs along the circle at speed $R$, so speed × length is $R\times2\pi R = 2\pi R^2$.
 
 ## Sources
 

@@ -1,7 +1,7 @@
 ---
 tags: [explained, computing, logic]
 updated: 2026-12-30
-summary: How RSA, ECC, LWE and AES lock data, with a small worked example of each public key method
+summary: How RSA, ECC, LWE and AES lock data
 written_by: ai
 ---
 # Computation - Encryption
@@ -60,12 +60,12 @@ $$b = As + e \bmod q$$
 - **Secret:** $s$ (a list of numbers) and $e$ (small random errors, not RSA's $e$).
 - **$As$:** multiply each row of $A$ by $s$, number by number, and add up.
 
-*Toy example, sending one bit with one secret number:* $q = 17$, $s = 3$.
+*Sending one bit:*
 
-1. The receiver publishes many rows of $A$ and $b$. One has $A = 5$ and error 1, so $b = (5 \times 3 + 1) \bmod 17 = 16$.
-2. The sender adds up a few random rows. Here, just this one: 5 and 16.
-3. To send a 1, the sender adds about $q/2$ to $b$: $(16 + 8) \bmod 17 = 7$. To send a 0, nothing. Here 5 and 7 go out.
-4. The receiver takes away $A \times s$: $(7 - 5 \times 3) \bmod 17 = 9$. Only the bit and small errors are left. Near $q/2$ means 1; near 0 or just below $q$ means 0. So 9 means 1.
+1. The receiver publishes many rows of $A$ and $b$.
+2. The sender adds up a few random rows.
+3. To send a 1, the sender adds about $q/2$ to the total of $b$. To send a 0, nothing. Both totals go out, mod $q$.
+4. The receiver takes away the total of $A$ times $s$, mod $q$. Only the bit and small errors are left. Near $q/2$ means 1; near 0 or just below $q$ means 0.
 
 **Why it is safe:** without the errors, finding $s$ is school algebra. With them, and hundreds of secret numbers, it is thought hard even for a quantum computer big enough to break RSA and ECC. So it is called quantum-safe, and the 2024 US standard ML-KEM uses a version of it.
 
@@ -77,9 +77,9 @@ $$x' = M \cdot S(x) \oplus k$$
 
 ![[aes-round.png|650]]
 
-- $S$ swaps each byte for another, using a fixed table.
-- $M$ moves and mixes the bytes, so one changed byte spreads. (The last round only moves them.)
-- $\oplus\, k$ mixes in key bits, different ones each round. $\oplus$ is XOR: 1 when two bits differ, 0 when they match. Doing it twice undoes it. $S$ and $M$ can be undone too, so unlocking runs the rounds backwards with the same key.
+- $S$ uses a fixed table.
+- In the last round, $M$ moves the bytes without mixing them.
+- $\oplus\, k$ uses different key bits each round. $\oplus$ is XOR: 1 when two bits differ, 0 when they match. Doing it twice undoes it. $S$ and $M$ can be undone too, so unlocking runs the rounds backwards with the same key.
 
 **Why it is safe:** no practical shortcut beats guessing the key. Keys have 128, 192 or 256 bits, and each extra bit doubles the guesses.
 

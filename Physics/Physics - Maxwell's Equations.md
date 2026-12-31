@@ -12,12 +12,12 @@ written_by: ai
 
 ![[maxwell-four-laws.png|650]]
 
-| Law | Equation | In words |
+| Law | Equation | Example |
 |---|---|---|
-| Gauss | $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$ | Charge makes electric field spread out, as in static cling |
-| Gauss, magnetic | $\nabla\cdot\mathbf{B} = 0$ | Magnetic field only loops. Cut a magnet and you get two magnets, never a lone pole. |
-| Faraday | $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t$ | A changing magnetic field makes a swirling electric field. In a generator, a moving magnet drives current in a coil. |
-| Ampère–Maxwell | $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ | A current, or a changing electric field, makes a swirling magnetic field, as in an electromagnet |
+| Gauss | $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$ | Static cling |
+| Gauss, magnetic | $\nabla\cdot\mathbf{B} = 0$ | Cut a magnet and you get two magnets, never a lone pole. |
+| Faraday | $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t$ | In a generator, a moving magnet drives current in a coil. |
+| Ampère–Maxwell | $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ | Electromagnets |
 
 | Symbol | Meaning |
 |---|---|
@@ -31,12 +31,6 @@ written_by: ai
 | $\varepsilon_0,\ \mu_0$ | [[Physics - Constants#Universal\|Constants]] that set the strength of the fields |
 
 **Faraday's minus sign:** the current that a swirling electric field drives makes its own magnetic field, which fights the change. If it helped, you would get energy for nothing.
-
-**Example: a long wire.** Added up around a circle of radius $r$, Ampère's law says $B\times2\pi r = \mu_0I$. For 2 amperes, at $r = 1$ cm:
-
-$$B = \frac{\mu_0I}{2\pi r} = \frac{1.26\times10^{-6}\times2}{2\pi\times0.01} = 4\times10^{-5}\ \text{T}$$
-
-That is about as strong as Earth's field.
 
 **Light.** A changing $\mathbf{E}$ makes $\mathbf{B}$, and a changing $\mathbf{B}$ makes $\mathbf{E}$, so the pair keeps itself going through empty space. Combining the two curl laws gives a wave whose speed matched the measured speed of light:
 

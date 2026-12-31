@@ -24,7 +24,7 @@ written_by: ai
 | 60° | $\pi/3$ | $\sqrt3/2$ | $1/2$ |
 | 90° | $\pi/2$ | 1 | 0 |
 
-**Where the values come from:** at 45°, across equals up, and $\cos^2\theta + \sin^2\theta = 1$ (Pythagoras), so each is $\sqrt{1/2} = \sqrt2/2$. The points at $+30°$ and $-30°$ make an equilateral triangle with the center. Its sides are 1, so each point is $1/2$ from the axis: that is $\sin30°$. Pythagoras gives the cosine, and 60° swaps the two.
+**Where the values come from:** at 45°, across equals up, and $\cos^2\theta + \sin^2\theta = 1$ (Pythagoras), so each is $\sqrt{1/2} = \sqrt2/2$. The points at $+30°$ and $-30°$ make an equilateral triangle with the center. 60° swaps the sine and cosine of 30°.
 
 ![[sine-of-30.png|420]]
 
@@ -32,8 +32,6 @@ written_by: ai
 
 1. Look up its distance from the nearest of 0, $\pi$ and $2\pi$ in the table.
 2. Set the signs. Cosine is negative in the left half, sine in the bottom half.
-
-*Example:* $4\pi/3$ is $\pi/3$ past $\pi$, in the lower left. So its sine is $-\sqrt3/2$ and its cosine $-1/2$.
 
 ### Euler's identity
 
@@ -45,7 +43,7 @@ $$e^{i\theta} = \cos\theta + i\sin\theta$$
 
 That is the same point on the unit circle, with real numbers across and imaginary numbers up. At $\theta = \pi$ it is $-1 + 0i$.
 
-**Why rotation?** Multiplying by $i = \sqrt{-1}$ is a quarter turn: $1 \to i \to -1 \to -i \to 1$. Just as $e^{2x}$ grows at 2 times its size, $e^{i\theta}$ changes at $i$ times itself. That is always at a right angle to where it is, so it moves in a circle.
+**Why rotation?** Multiplying by $i = \sqrt{-1}$ is a quarter turn. $e^{i\theta}$ changes at $i$ times itself, always at a right angle to where it is, so it moves in a circle.
 
 ![[multiply-by-i.png|400]]
 

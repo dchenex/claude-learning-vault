@@ -28,7 +28,7 @@ written_by: ai
 
 $$v = H_0d$$
 
-$v$ is a galaxy's speed, $d$ its distance and $H_0$ the expansion rate, 70 km/s/Mpc. A megaparsec (Mpc) is 3.26 million ly. So a galaxy 100 Mpc away recedes at $70\times100 = 7{,}000$ km/s.
+$v$ is a galaxy's speed, $d$ its distance and $H_0$ the expansion rate, 70 km/s/Mpc. A megaparsec (Mpc) is 3.26 million ly.
 
 ![[hubble-law.png|560]]
 

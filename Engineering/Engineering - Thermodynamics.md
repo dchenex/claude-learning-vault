@@ -78,7 +78,7 @@ A moving piston hits molecules and they bounce off faster, like a ball off a swu
 
 $$pV^\gamma = \text{constant} \qquad \frac{T_2}{T_1} = \left(\frac{V_1}{V_2}\right)^{\gamma-1}$$
 
-**Example:** squeeze air at 27 °C (300 K) to a tenth of its volume, as a gasoline engine does. It reaches $300 \times 10^{0.4} = 754$ K, or about 480 °C, and 25 times the pressure instead of 10. Letting it expand again cools it the same way.
+Letting the gas expand cools it the same way.
 
 **What $\gamma$ is:** the specific heat at constant pressure divided by the specific heat at constant volume, $c_p/c_v$. Heating a gas at constant pressure takes more, because it also expands and does work.
 

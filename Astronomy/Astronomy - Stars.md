@@ -17,7 +17,7 @@ written_by: ai
 | Main sequence | Fusing hydrogen in the core, as most stars are. Heavy stars are top left, light ones bottom right. In order: Sirius, the Sun, Proxima. |
 | Giants | Core hydrogen used up. The outside swells and cools. |
 | Supergiants | Heavy stars after the main sequence, hot (Rigel) to cool (Betelgeuse), with Polaris between |
-| White dwarfs | The bare core left when the outer layers drift off (Sirius B). Hot, but dim because it is only Earth-sized. |
+| White dwarfs | The bare core left when the outer layers drift off (Sirius B). Hot, but no longer fusing, so it slowly cools. Dim because it is only Earth-sized. |
 
 **O B A F G K M** runs from hot to cool: O is above 30,000 K, the Sun is a G near 5,800 K, and M is below about 3,900 K.
 
@@ -29,12 +29,7 @@ written_by: ai
 
 ![[star-life-paths.png|650]]
 
-| Starting mass | After the main sequence |
-|---|---|
-| Below about 0.5 Suns | Should end as a white dwarf too. None has yet, because they burn for longer than the universe's age. |
-| About 0.5 to 8 Suns | Red giant → white dwarf, which no longer fuses and slowly cools |
-| About 8 to 20 Suns | Supergiant → supernova → neutron star |
-| Heavier (the 20 is uncertain) | Supergiant → supernova → black hole |
+The 20 is uncertain. The lightest stars should end as white dwarfs too, but they burn for longer than the universe's age.
 
 - **Supernova:** energy from fusion holds a star up, but fusing iron uses energy. So an iron core collapses, and the outer star is blasted away.
 - **Neutron star:** the collapsed core, more than a Sun's mass in a ball about 20 km across
@@ -51,13 +46,9 @@ $$L = 4\pi R^2\sigma T^4$$
 
 With $L$, $R$ and $T$ as multiples of the Sun's, the constants drop out: $L = R^2T^4$. So brightness and temperature give size, $R = \sqrt{L}/T^2$.
 
-*Example:* Rigel gives off 120,000 Suns of power at 12,100 K, 2.1 times the Sun's temperature. Its radius is $\sqrt{120{,}000}/2.1^2 = 79$ Suns.
-
 **Wien's law, star color.** The hotter a star, the shorter its brightest wavelength $\lambda$, so the bluer it looks:
 
 $$\lambda T = 2.9\ \text{mm·K}$$
-
-*Example:* for the Sun, $2.9/5{,}772 = 0.00050$ mm, or 500 nm, in the middle of visible light.
 
 **Chandrasekhar limit.** The heaviest a white dwarf can be. No two of its electrons can be in the same state, so they resist being squeezed together, but past 1.4 Suns gravity wins:
 

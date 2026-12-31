@@ -12,20 +12,20 @@ A chord is three or more notes played together, named after its **root**. The nu
 
 ![[chord-shapes.png|650]]
 
-| Chord | Formula | Semitones above root | On C | Sound |
-|---|---|---|---|---|
-| C, major | 1 3 5 | 0 4 7 | C E G | Bright |
-| Cm, minor | 1 ♭3 5 | 0 3 7 | C E♭ G | Darker |
-| C°, diminished | 1 ♭3 ♭5 | 0 3 6 | C E♭ G♭ | Tense |
-| C+, augmented | 1 3 ♯5 | 0 4 8 | C E G♯ | Unsettled |
-| Csus4, suspended | 1 4 5 | 0 5 7 | C F G | Open, 4 wants to fall to 3 |
-| Cmaj7, major 7th | 1 3 5 7 | 0 4 7 11 | C E G B | Soft, jazzy |
-| C7, dominant 7th | 1 3 5 ♭7 | 0 4 7 10 | C E G B♭ | Pulls to another chord |
-| Cm7, minor 7th | 1 ♭3 5 ♭7 | 0 3 7 10 | C E♭ G B♭ | Mellow |
+| Chord | Formula | Semitones above root | Sound |
+|---|---|---|---|
+| C, major | 1 3 5 | 0 4 7 | Bright |
+| Cm, minor | 1 ♭3 5 | 0 3 7 | Darker |
+| C°, diminished | 1 ♭3 ♭5 | 0 3 6 | Tense |
+| C+, augmented | 1 3 ♯5 | 0 4 8 | Unsettled |
+| Csus4, suspended | 1 4 5 | 0 5 7 | Open, 4 wants to fall to 3 |
+| Cmaj7, major 7th | 1 3 5 7 | 0 4 7 11 | Soft, jazzy |
+| C7, dominant 7th | 1 3 5 ♭7 | 0 4 7 10 | Pulls to another chord |
+| Cm7, minor 7th | 1 ♭3 5 ♭7 | 0 3 7 10 | Mellow |
 
 A plain 7 means ♭7. Only maj7 uses the scale's own 7th.
 
-**On any root,** count semitones up this loop: C C♯ D D♯ E F F♯ G G♯ A A♯ B. Fm7 is F, G♯ (3), C (7), D♯ (10). Except in sus4, letters skip one each time (F A C E), so rename G♯ as A♭ and D♯ as E♭, the same piano keys.
+**On any root,** count semitones up this loop: C C♯ D D♯ E F F♯ G G♯ A A♯ B. Except in sus4, letters skip one each time (F A C E), so rename a sharp as the flat above it where needed. It is the same piano key.
 
 **Why the dominant 7th pulls.** The dominant is the 5th note of a key, the scale a song is built on. In C that is G, so G7 (G B D F) leads to C. Its B and F are 6 semitones apart, a tense [[Music - Frequencies, Intervals and Harmonics#Intervals|tritone]], and each resolves by one semitone: B to C, F to E.
 

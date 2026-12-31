@@ -14,7 +14,7 @@ written_by: ai
 
 **Particles carry dials.** A dial is an inner setting of the particle's wave, not a direction in space. Its zero can be chosen differently at every point, so a moving particle needs a conversion rule too. That rule is a field that fills space, and its ripples are the force's carriers.
 
-**How can bookkeeping push on anything?** Convert from town to town around a loop. With heights, you always return to the number you started with. With a force field, you can come back with a different one, like a survey that doesn't close. No choice of zeros removes that mismatch, so it is real, and it is the force.
+**How can bookkeeping push on anything?** Convert from town to town around a loop. With a force field, you can come back with a different number than you started with. No choice of zeros removes that mismatch, so it is real, and it is the force.
 
 ## SU(3): the strong force
 
@@ -45,8 +45,6 @@ $$\Delta\theta = \frac{q\Phi}{\hbar}$$
 ![[gauge-loop.png|600]]
 
 $\Delta\theta$ is in radians, $\hbar$ is the reduced [[Physics - Constants#Planck|Planck constant]], and $\Phi$, the magnetic flux, is the strength of the field straight through the loop times its area.
-
-*Example:* Earth's field, $4\times10^{-5}$ T, through 1 square micrometer ($10^{-12}$ m²) turns an electron's hand by $\frac{1.6\times10^{-19}\times4\times10^{-17}}{1.05\times10^{-34}} = 0.06$ radians, about 3.5° (ignoring the sign of its charge).
 
 ## The Higgs field and hypercharge
 

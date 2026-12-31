@@ -50,12 +50,6 @@ Uranium-238 is too heavy and becomes lead-206 in 14 steps:
 
 $$^{238}_{92}\text{U} \to {}^{206}_{82}\text{Pb} + 8\alpha + 6\beta^-$$
 
-**Checking the count**
-
-1. Only alphas change the mass number, by 4 each. It falls by $238 - 206 = 32$, so $32/4 = 8$ alphas.
-2. Those alphas remove $8\times2 = 16$ protons.
-3. The real drop is $92 - 82 = 10$, so betas must add back $16 - 10 = 6$, one each.
-
 **Why it zigzags.** Alphas (long steps down-left) remove protons and neutrons equally, but lighter nuclei need a smaller share of neutrons. Betas (short steps up-left) correct the excess.
 
 **Why it dates rocks.** Half the uranium decays in 4.5 billion years, its half-life. The later steps are far faster, so the first sets the clock. The more lead-206 the decay has added per uranium, the older the rock.

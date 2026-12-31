@@ -22,7 +22,7 @@ $$f_s > 2f_{max}$$
 
 To record a wave, the sample rate $f_s$ must be more than twice its highest frequency $f_{max}$. Hearing stops at about 20 kHz, so CDs sample at 44.1 kHz.
 
-**Why twice:** you need to catch the up and the down of each cycle. Sample slower, and the samples also fit a lower wave, which gets recorded instead. A 7 kHz tone sampled at 10 kHz shows up as $10 - 7 = 3$ kHz.
+**Why twice:** you need to catch the up and the down of each cycle. Sample slower, and the samples also fit a lower wave, which gets recorded instead.
 
 ![[nyquist-aliasing.png|600]]
 
@@ -48,7 +48,7 @@ The steps:
 
 1. **Score.** $QK^T$ multiplies each query with each key, number by number, and adds up. A good match scores high. ($T$ means transpose: it swaps the rows and columns of $K$, so every query meets every key.)
 2. **Shrink.** Divide by $\sqrt{d_k}$, where $d_k$ is how many numbers are in each key. Longer keys give bigger scores, which would push nearly all the weight onto one word. Small changes would then barely move the output, so training would have little to learn from. It is a square root because pluses and minuses partly cancel.
-3. **Weigh.** [[Statistics - Softmax|Softmax]] raises $e$ to each score, then divides by the total, giving weights that add to 1. Scores of 2 and 0 become $e^2/(e^2 + e^0) = 0.88$ and 0.12.
+3. **Weigh.** [[Statistics - Softmax|Softmax]] raises $e$ to each score, then divides by the total, giving weights that add to 1.
 4. **Blend.** Multiply each word's $V$ by its weight and add up.
 
 ![[attention-steps.png|650]]

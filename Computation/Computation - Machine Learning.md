@@ -39,15 +39,9 @@ Repeat over small batches of examples:
 2. **Backward:** get the loss's slope for every weight in one pass, using the chain rule from the output back (**backpropagation**).
 3. **Step downhill (gradient descent):** $w \leftarrow w - \eta\,\dfrac{\partial L}{\partial w}$, where $\eta$ is the learning rate.
 
-*Example:* the model is $\hat y = wx$, with $w = 3$, and one example says $x = 2$ should give $y = 10$.
-
-- **Forward:** $\hat y = 6$, so $L = (6 - 10)^2 = 16$.
-- **Backward:** $\dfrac{\partial L}{\partial w} = 2(\hat y - y)\,x = 2(-4)(2) = -16$.
-- **Step:** with $\eta = 0.1$, $w = 3 + 1.6 = 4.6$. Now $\hat y = 9.2$ and $L = 0.64$.
-
 ![[ml-learning-rate.png|620]]
 
-With $\eta = 0.3$, $w$ jumps to 7.8 and the loss rises to 31, then keeps growing. Too small a rate is merely slow.
+Too small a rate is merely slow.
 
 **Low loss on the training examples isn't the goal.** A flexible model can memorize them, so choose settings such as the learning rate on a second set, and report the score on a third set used for nothing else. See [[Statistics - Linear Regression#Overfitting|overfitting]].
 

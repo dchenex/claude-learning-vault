@@ -32,7 +32,7 @@ Finds how much of each pure wave a signal $f(t)$ contains. A peak at 30 Hz in a 
 
 $$f = \frac{1}{2\pi}\sqrt{\frac{k}{m}}$$
 
-How many times a second (Hz) a mass $m$ on a spring wobbles after a push. $k$ is the spring's stiffness in N/m. Stiffer is faster, heavier is slower. With $k = 1{,}000$ N/m and $m = 10$ kg, $f = \sqrt{100}/2\pi = 1.6$ Hz.
+How many times a second (Hz) a mass $m$ on a spring wobbles after a push. $k$ is the spring's stiffness in N/m. Stiffer is faster, heavier is slower.
 
 Push at this rate and each push adds to the last. That is resonance.
 
@@ -44,7 +44,7 @@ $\Delta v$ is the speed gained, $v_e$ the exhaust speed, $m_0$ the mass with fue
 
 ![[rocket-mass-left.png|560]]
 
-*Example:* orbit takes about 9.4 km/s, including losses to gravity and air. With 3.5 km/s exhaust, $m_0/m_1 = e^{9.4/3.5} = 14.7$. Only $1/14.7 = 7\%$ is left for rocket and cargo, so real rockets drop empty stages.
+The 9.4 km/s includes losses to gravity and air. With so little mass left, real rockets drop empty stages.
 
 ### Uncertainty
 
@@ -52,13 +52,9 @@ $$\Delta x\,\Delta p \ge \frac{\hbar}{2}$$
 
 The more sharply a particle's position is defined, the less sharply its momentum can be. $\Delta x$ and $\Delta p$ are the spreads in each. $\hbar = 1.055\times10^{-34}$ J s: see [[Physics - Constants#Planck]].
 
-**Why:** particles behave as waves, and a shorter wavelength means more momentum. A wave squeezed into a small space is a mix of many wavelengths, so of many momentums.
+**Why:** particles behave as waves, and a shorter wavelength means more momentum. A squeezed wave is a mix of many wavelengths.
 
 ![[uncertainty-trade.png|600]]
-
-*Example:* hold an electron ($m = 9.11\times10^{-31}$ kg) within an atom's width, $10^{-10}$ m. Since $p = mv$, its speed is spread by at least
-
-$$\frac{\hbar}{2m\,\Delta x} = \frac{1.055\times10^{-34}}{2\times9.11\times10^{-31}\times10^{-10}} = 580{,}000\ \text{m/s}$$
 
 ### Navier–Stokes
 

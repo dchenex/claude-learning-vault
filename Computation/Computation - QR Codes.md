@@ -22,7 +22,7 @@ A grid of dots, dark for 1 and light for 0, holding a message plus repair data.
 
 **The mask** flips some data dots, to avoid blank areas and fake finders. The scanner flips them back.
 
-**How repair works.** To send 3 and 5, use them as heights at $x = 1$ and $x = 2$. That fixes a line through $(1, 3)$ and $(2, 5)$. Also send two more points on it, $(3, 7)$ and $(4, 9)$. If $(3, 7)$ arrives as $(3, 2)$, the other three still line up, so you know which point is wrong and what it should be.
+**How repair works.** The message sets points on a line, and extra points on the same line are sent with it. If one arrives wrong, the others still line up, so you know which it is and what it should be.
 
 ![[qr-error-repair.png|480]]
 

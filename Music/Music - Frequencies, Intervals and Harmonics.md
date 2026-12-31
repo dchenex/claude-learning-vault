@@ -12,11 +12,9 @@ The ear compares pitches by the ratio of their frequencies. Doubling is always a
 
 $$f = 440 \times 2^{n/12}$$
 
-$f$ is the note's frequency in hertz (Hz), vibrations per second. $n$ is its distance in semitones from A4, which is set at 440 Hz. A semitone is one piano key, black keys included, or one guitar fret. ♯ (sharp) raises a note one semitone and ♭ (flat) lowers it one.
+$f$ is the note's frequency in hertz (Hz), vibrations per second. $n$ is its distance in semitones from A4 (negative if below), which is set at 440 Hz. A semitone is one piano key, black keys included, or one guitar fret. ♯ (sharp) raises a note one semitone and ♭ (flat) lowers it one.
 
 ![[card-notes-in-hertz.png|500]]
-
-*Example:* C4 is 9 semitones below A4, so $n = -9$ and $f = 440 \times 2^{-9/12} = 262$ Hz.
 
 **Why 12 and 2.** An octave doubles the frequency, split into 12 equal ratios. Each semitone multiplies by $2^{1/12} \approx 1.06$.
 
@@ -53,14 +51,7 @@ A string's ends can't move, so it vibrates in a whole number of humps. With $k$ 
 
 $$f_k = k f_1$$
 
-$f_1$ is the lowest frequency, the root, and $f_k$ is the $k$th harmonic. On an A string at 110 Hz:
-
-| Harmonic | Hz | Above the root |
-|---|---|---|
-| 1 | 110 | root |
-| 2 | 220 | octave |
-| 3 | 330 | octave + fifth |
-| 4 | 440 | 2 octaves |
+$f_1$ is the lowest frequency, the root, and $f_k$ is the $k$th harmonic.
 
 **The simple ratios appear here.** Harmonics 2 and 1 are an octave (2:1), 3 and 2 a 5th (3:2), 4 and 3 a 4th (4:3). A plucked string plays many harmonics at once, and their mix is why a guitar and a flute sound different on the same note. Touch the string lightly at its midpoint (the 12th fret) and only the even harmonics are left, so you hear the octave.
 

@@ -28,10 +28,6 @@ written_by: ai
 
 **To convert back,** multiply by the last column, which restores the units. The one to remember is $\hbar c = 0.197$ GeV fm. A femtometer (fm) is $10^{-15}$ m, about the size of a proton.
 
-*Example:* how far does the [[Physics - Standard Model#Bosons|weak force]] reach? In natural units it is 1 over the W's mass, $1/80.4$ GeV. Multiply by $\hbar c$:
-
-$$\frac{0.197\ \text{GeV fm}}{80.4\ \text{GeV}} = 0.00245\ \text{fm} = 2.5\times10^{-18}\ \text{m}$$
-
 ## Planck units go one step further
 
 **Set the gravitational constant $G$ to 1 too, and no choice of unit is left.** Length, time and mass are then counted in [[Physics - Constants#Planck|Planck lengths, times and masses]]. That suits quantum gravity, and little else: a person is about $10^{35}$ Planck lengths tall.

@@ -65,8 +65,6 @@ The number of transistors on a chip doubles about every two years. It is a trend
 - $N_0$ is the starting count, and $N$ the count after time $t$.
 - The exponent is $t$ divided by 2 years: the number of doublings.
 
-*Example:* Intel's first microprocessor (1971) had about 2,300. By 2021, 25 doublings give $2{,}300 \times 2^{25} \approx 77$ billion. Apple's M1 Max (2021) came close, with 57 billion.
-
 ## Sources
 
 - [Timeline of programming languages](https://en.wikipedia.org/wiki/Timeline_of_programming_languages), Wikipedia (it lists SQL under 1972; 1974 is when it was first published)

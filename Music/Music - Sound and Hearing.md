@@ -22,9 +22,7 @@ To compare two sounds at levels $L_1$ and $L_2$ in dB:
 
 $$\text{power ratio} = 10^{(L_2 - L_1)/10}$$
 
-*Example:* talk to a concert is 40 dB, so $10^{40/10} = 10{,}000$ times the power. That is four steps of 10 dB, so about $2^4 = 16$ times as loud.
-
-**Safe listening time.** Damage starts well below pain. NIOSH, the US workplace safety research agency, recommends at most 8 hours at 85 dB, halved for every 3 dB more, because 3 dB doubles the power ($10^{3/10} \approx 2$). A 100 dB concert is 15 dB over, five halvings, so the limit without earplugs is $8\ \text{h} / 2^5 = 15$ minutes.
+**Safe listening time.** Damage starts well below pain. NIOSH, the US workplace safety research agency, recommends at most 8 hours at 85 dB, halved for every 3 dB more, because 3 dB doubles the power ($10^{3/10} \approx 2$).
 
 ![[safe-listening-time.png|560]]
 

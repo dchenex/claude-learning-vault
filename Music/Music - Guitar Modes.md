@@ -10,9 +10,9 @@ written_by: ai
 
 A **mode** is a major scale with a different note treated as home. Same seven notes, different mood.
 
-![[Card 4 front - Music.png]]
+![[card-guitar-modes.png|750]]
 
-**Reading the drawing** (the fretboard under "Guitar modes"). Each horizontal line is a string, with the thickest (low E) at the bottom and the headstock to the left. Each box is one fret, one [[Music - Frequencies, Intervals and Harmonics#Notes in hertz|semitone]]. The numbers are notes of the major scale, which starts on 1.
+**Reading the drawing**. Each horizontal line is a string, with the thickest (low E) at the bottom and the headstock to the left. Each box is one fret, one [[Music - Frequencies, Intervals and Harmonics#Notes in hertz|semitone]]. The numbers are notes of the major scale, which starts on 1.
 
 - **Solid dots (1 2 3 5 6)** are the major pentatonic, a safe scale to improvise with. It skips 4 and 7, the notes most likely to clash.
 - **Open circles (4, 7)** complete the major scale.
@@ -35,8 +35,6 @@ A **mode** is a major scale with a different note treated as home. Same seven no
 | Mixolydian | 5 | 7 | Major, 7th lowered. Blues and rock. |
 | Aeolian | 6 | 9 | The natural minor scale |
 | Locrian | 7 | 11 | Minor, 2nd and 5th lowered. Rare. |
-
-*Example:* with 1 on G (fret 3), Dorian starts on fret 5, an A. A Dorian is A B C D E F♯ G. A natural minor has F, so the 6th is raised one semitone.
 
 For a mode on a chosen note, slide the pattern until the mode's name is under that note.
 

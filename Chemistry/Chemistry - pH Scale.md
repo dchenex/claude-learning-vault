@@ -12,20 +12,20 @@ pH tells how acidic a liquid is. Each step down means 10 times more hydrogen ion
 
 ![[ph-scale.png|650]]
 
-| Substance | pH, approx. | $\text{H}^+$ compared with pure water |
-|---|---|---|
-| Stomach acid | 1.5 | 300,000 times |
-| Lemon | 2.4 | 40,000 times |
-| Wine | 3.4 | 4,000 times |
-| Coffee | 5 | 100 times |
-| Water | 7 | Same |
-| Blood | 7.4 | 1/2.5 |
-| Sea | 8.1 | 1/13 |
-| Soap | 10 | 1/1,000 |
-| Ammonia | 11.5 | 1/30,000 |
-| Bleach | 12.5 | 1/300,000 |
+| Substance | pH, approx. |
+|---|---|
+| Stomach acid | 1.5 |
+| Lemon | 2.4 |
+| Wine | 3.4 |
+| Coffee | 5 |
+| Water | 7 |
+| Blood | 7.4 |
+| Sea | 8.1 |
+| Soap | 10 |
+| Ammonia | 11.5 |
+| Bleach | 12.5 |
 
-**Comparing two liquids.** Raise 10 to the difference in pH. Stomach acid against water: $10^{7 - 1.5} = 10^{5.5} \approx 300{,}000$ times more $\text{H}^+$.
+**Comparing two liquids.** Raise 10 to the difference in pH to get how many times more $\text{H}^+$ the lower one has.
 
 **The formula.** $[\text{H}^+]$ is the concentration in moles per liter (a [[Physics - Constants#Atomic|mole]] is $6\times10^{23}$ particles):
 

@@ -1,7 +1,7 @@
 ---
 tags: [explained, biology, evolution]
 updated: 2026-12-30
-summary: How DNA is copied into RNA and read three letters at a time to build a protein, with a worked example
+summary: How DNA is copied into RNA and read three letters at a time to build a protein
 written_by: ai
 ---
 # Biology - DNA and RNA
@@ -20,12 +20,6 @@ DNA stores the recipes for proteins. RNA carries a copy of one recipe (a gene) t
 2. **Translation:** a molecular machine, the ribosome, reads the RNA three letters at a time. Each triplet, a codon, adds one amino acid (a protein's building block) or means "stop".
 
 ![[dna-to-protein.png|620]]
-
-| Stage | Sequence |
-|---|---|
-| Template DNA | TAC AAA ATT |
-| RNA | AUG UUU UAA |
-| Protein | methionine (also the start signal), phenylalanine, stop |
 
 **Why three letters?** Proteins use 20 amino acids. Two letters give only $4^2 = 16$ codons. Three give $4^3 = 64$, so several codons can mean the same amino acid. That is why changing one letter of a gene can leave the protein the same.
 

@@ -21,9 +21,9 @@ Big O says how work grows with input size $n$. It ignores constant factors.
 | $\log n$ | Binary search | 0.00000002 s | Each step halves what is left of a sorted list |
 | $1$ | Hash lookup | 0.000000001 s | A formula turns the item's name into its storage place |
 
-**Times** are for typical input at a billion steps a second. So $n^2$ is $(10^6)^2 = 10^{12}$ steps, or 1,000 s (17 min). For 60 items, $2^{60} \approx 1.153 \times 10^{18}$ steps, or $1.153 \times 10^9$ s. A year is $3.156 \times 10^7$ s, so that is about 37 years.
+**Times** are for typical input at a billion steps a second.
 
-**$\log n$** is how many times you can halve $n$ before reaching 1. For a million it is about 20, since $2^{20} \approx 1$ million. So $n\log n$ is 20 million steps.
+**$\log n$** is how many times you can halve $n$ before reaching 1. For a million it is about 20, since $2^{20} \approx 1$ million.
 
 ### Halting problem
 

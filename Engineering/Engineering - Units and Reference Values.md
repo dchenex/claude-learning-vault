@@ -1,6 +1,6 @@
 ---
 tags: [explained, engineering, physics]
-updated: 2026-12-29
+updated: 2026-12-30
 summary: Unit conversions, the difference between lb, lbf and slug, and reference values for Earth and space
 written_by: ai
 ---
@@ -36,8 +36,6 @@ $F = ma$ works in feet and seconds only if mass is in slugs:
 $$1\ \text{lbf} = 1\ \text{slug}\times 1\ \text{ft/s}^2 \qquad 1\ \text{slug} = 32.2\ \text{lb}$$
 
 The 32.2 is Earth's gravity in ft/s². In free fall, 1 lbf accelerates 1 lb at 32.2 ft/s², so it accelerates 32.2 lb (1 slug) at 1 ft/s².
-
-*Example:* to accelerate 64.4 lb at 10 ft/s², the mass is $64.4/32.2 = 2$ slugs, so the force is $2 \times 10 = 20$ lbf.
 
 ## Earth and space
 
