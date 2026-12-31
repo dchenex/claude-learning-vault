@@ -8,7 +8,7 @@ written_by: ai
 
 ## Structures
 
-A part can fail by stress (it breaks or bends for good), deflection (it bends too far) or buckling (it bows sideways).
+A part can fail by stress (it breaks or bends for good), deflection (it bends too far) or buckling (it bows sideways). [[Engineering - Failure Modes]] covers the rest, including joints and fatigue.
 
 ![[card-structures.png|600]]
 
