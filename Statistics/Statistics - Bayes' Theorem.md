@@ -67,5 +67,5 @@ Efron and Morris tried it on 18 baseball players from 1970, where $w = 0.21$. Ag
 ## Sources
 
 - [Efron and Morris, Stein's Paradox in Statistics (1977)](https://www.gwern.net/doc/statistics/bayes/1977-efron.pdf)
-- [Efron and Morris, Data Analysis Using Stein's Estimator (1975)](https://www.medicine.mcgill.ca/epidemiology/hanley/bios602/MultilevelData/EfronMorrisJASA1975.pdf), Table 1, for the batting averages
+- [Efron and Morris, Data Analysis Using Stein's Estimator (1975)](https://www.medicine.mcgill.ca/epidemiology/hanley/bios602/MultilevelData/EfronMorrisJASA1975.pdf), for the batting averages
 - [Haugh and Wang, skill models for professional darts players](https://arxiv.org/abs/2302.10750v3), used in [[Dartboard Layout Comparison]]
