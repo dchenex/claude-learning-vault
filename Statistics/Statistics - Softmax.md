@@ -1,6 +1,6 @@
 ---
 tags: [statistics, probability, machine-learning]
-updated: 2026-12-29
+updated: 2026-12-31
 summary: How to turn a list of scores into probabilities, and what temperature does
 ---
 # Statistics - Softmax
@@ -11,20 +11,11 @@ $$\text{softmax}(z)_i = \frac{e^{z_i}}{\sum_j e^{z_j}}$$
 
 Raising $e \approx 2.718$ to each score $z_i$ makes it positive, and dividing by the total makes them add up to 1.
 
-## Worked example
-
-| Score $z$ | $e^z$ | Probability |
-|---|---|---|
-| 2.0 | 7.39 | $7.39/11.21 = 65.9\%$ |
-| 1.0 | 2.72 | $2.72/11.21 = 24.2\%$ |
-| 0.1 | 1.11 | $1.11/11.21 = 9.9\%$ |
-| **Total** | **11.21** (unrounded sum) | **100%** |
-
 **Only the gaps between scores matter**, because the ratio of two probabilities is $e^{z_i}/e^{z_j} = e^{z_i - z_j}$. A gap of 1 always means a ratio of $e$, and adding 5 to every score changes nothing.
 
 ## Temperature
 
-Dividing the scores by a temperature $T$ first makes the result sharper or flatter. At $T = 2$, the scores above become 1, 0.5, 0.05:
+Dividing the scores by a temperature $T$ first makes the result sharper or flatter. For scores of 2, 1 and 0.1:
 
 | $T$ | Probabilities | Effect |
 |---|---|---|

@@ -1,6 +1,6 @@
 ---
 tags: [explained, engineering, physics]
-updated: 2026-12-30
+updated: 2026-12-31
 summary: How to check a part for bending, buckling, pressure and combined stress, with worked examples
 written_by: ai
 ---
@@ -61,8 +61,6 @@ $$\delta = \frac{PL^3}{3EI}$$
 A beam fixed at one end, with the load at the tip, which moves by $\delta$. Double the length and it moves 8 times as far.
 
 *Example:* the bar, 24 in long with 50 lbf at the tip, moves $50\times24^3/(3\times9.9\times10^6\times0.0833) = 0.28$ in. Stress is highest at the wall, where $M = PL = 1{,}200$ lbf in. So $\sigma = 1{,}200\times0.5/0.0833 = 7{,}200$ psi, about a fifth of yield.
-
-See [[Statistics - Error Propagation]] for a measured cantilever.
 
 ### Von Mises stress
 

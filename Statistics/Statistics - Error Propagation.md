@@ -1,6 +1,6 @@
 ---
 tags: [statistics, measurement, engineering]
-updated: 2026-12-30
+updated: 2026-12-31
 summary: How uncertainty in measurements carries into a result calculated from them
 ---
 # Statistics - Error Propagation
@@ -21,57 +21,22 @@ $$u_y^2 = \sum\left(\frac{\partial y}{\partial x_i}\right)^2 u_i^2$$
 
 $\partial y/\partial x_i$ is how much $y$ moves when only $x_i$ moves by 1. Both formulas need small, independent errors.
 
-## Worked example: stiffness of a steel bar
-
-In ME 435L Lab 1 we loaded a cantilever and worked out its modulus $E$ (the metal's stiffness) from the force $F$ and deflection $\delta$:
-
-$$E = \frac{F L^3}{3\,\delta\,I} \qquad I = \frac{b h^3}{12}$$
-
-$I$ is how much the cross-section resists bending.
-
-| Measurement | Reported uncertainty | Power | Contribution | Share of the total |
-|---|---|---|---|---|
-| Length $L$ | 0.267% | $3$ | 0.801% | 43% |
-| Thickness $h$ | 0.258% | $-3$ | 0.774% | 40% |
-| Force $F$ | 0.500% | $1$ | 0.500% | 17% |
-| Deflection $\delta$ | 0.094% | $-1$ | 0.094% | under 1% |
-| Width $b$ | 0.050% | $-1$ | 0.050% | under 1% |
-| **Modulus $E$** | | | **1.2%** | |
-
-- **Contribution:** uncertainty times power. Dividing gives a negative power, but squaring removes the sign.
-- **Total:** the squared contributions add to 1.502, and $\sqrt{1.502} = 1.2\%$.
-- **Share:** each square divided by 1.502. For length, $0.801^2/1.502 = 43\%$.
-
-Force has the largest uncertainty, but length and thickness matter more because they're cubed.
-
-(The report's length percentage uses 11.72 in, but its $E$ uses 14.16 in. The same 0.031 in uncertainty is only 0.221% of 14.16 in, which brings the total down to 1.1%.)
-
 ## Uncertainty is not the same as error
 
 Uncertainty is how far off you expect to be, and error is how far off you are. A problem you didn't know about isn't in the uncertainty.
 
-| Bar | Uncertainty | Actual error against the book value |
-|---|---|---|
-| Steel | 1.2% | 0.34% |
-| Aluminum | 1.3% | 19% |
-| Brass | 1.2% | 33.8% |
+If a result misses by many times its uncertainty, something systematic is wrong, and repeating the measurement won't fix it.
 
-Aluminum missed by about 15 times its uncertainty ($19/1.3$) and brass by about 28 ($33.8/1.2$). Something systematic was wrong, which repeating wouldn't fix. We suspected bent bars and a bent test rod.
+## Large uncertainties
 
-## Worked example: the Drake equation
+When each uncertainty is a factor, such as "within 3 times", take logs. The product becomes a sum, where squares add at any size. For factors $f_i$, the total factor is:
 
-The number of civilizations we could detect, $N = R_* \times f_p \times n_e \times f_l \times f_i \times f_c \times L$, multiplies seven guesses (each explained in [[Philosophy - Fermi Paradox and Drake Equation]]). Suppose the standard uncertainty of each is a factor of 3.
-
-That is too large for the formulas above, so take logs. The product becomes a sum, where squares add at any size. Each guess contributes $\log_{10}3 = 0.477$:
-
-$$\sqrt{7 \times 0.477^2} = 1.26 \quad\Rightarrow\quad \text{a factor of } 10^{1.26} \approx 18$$
-
-So $N$ could easily be 18 times larger or smaller. For 95% confidence, the factor is $10^{1.96 \times 1.26} \approx 300$. Real uncertainties are far bigger, and [Sandberg, Drexler and Ord](https://arxiv.org/abs/1806.02404) argue that they leave a substantial chance that we are alone.
+$$10^{\sqrt{\sum (\log_{10} f_i)^2}}$$
 
 ## Common mistakes
 
 - **Using it when errors are linked.** Two lengths from the same bad ruler are wrong together, so their errors don't partly cancel. The formula then needs an extra term.
-- **Using it for large uncertainties.** Take logs as above, or simulate.
+- **Using the first two formulas for large uncertainties.** Take logs, or simulate.
 
 ## Sources
 

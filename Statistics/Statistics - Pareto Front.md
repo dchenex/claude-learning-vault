@@ -9,24 +9,13 @@ The Pareto front is the set of options worth considering when you have two or mo
 
 Option A **dominates** option B when A is at least as good on every goal and better on at least one. Remove every dominated option to get the front. On the front, improving one goal always costs you another.
 
-## Worked example: three dartboards
-
-Scores from [[Dartboard Layout Comparison]]. Points lost should be high, because a good board punishes misses. Target turn, how much the tilt of the target changes between finishing shots, should be low.
-
-| Board | Points lost per near miss | Target turn |
-|---|---|---|
-| New | **51.53** | 55° |
-| Matt's | 50.72 | **49°** |
-| Standard | 49.09 | 51° |
+Three boards from [[Dartboard Layout Comparison]], scored on two goals. New and Matt's are on the front, and choosing between them is up to you:
 
 ![[pareto-front.png|600]]
 
-Choosing between New and Matt's is up to you.
-
 ## The goals decide the answer
 
-- **Swap target turn for balance**, how much of the total miss penalty falls in the board's toughest half (50% is perfectly even, lower is better). New (55.5%) beats Standard (59.6%) and Matt's (60.5%). It also wins on points, so it is the whole front.
-- **Use all nine scores in that note.** Each board is the outright best at something, so all three stay. With enough goals, the front stops ruling anything out.
+Change a goal and the front can change. Add enough goals and it stops ruling anything out, because nearly every option is best at something.
 
 ## Common mistakes
 

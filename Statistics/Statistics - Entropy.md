@@ -1,7 +1,7 @@
 ---
 tags: [statistics, information-theory]
 updated: 2026-12-31
-summary: How to measure unpredictability in bits, with an example from where darts pros aim
+summary: How to measure unpredictability in bits, and how it links to entropy in physics
 ---
 # Statistics - Entropy
 
@@ -21,24 +21,7 @@ An outcome with probability $p$ carries $-\log_2 p$ bits of surprise. Each time 
 
 Entropy is also the limit on lossless compression: no code can average fewer bits per outcome.
 
-## Worked example: where pros aim
-
-From [[Dartboard Layout Comparison]], with all doubles and the bullseye as one target. Multiply each share by its surprise, then add:
-
-| Target | Share of aims, $p$ | Surprise, $-\log_2 p$ | $p \times$ surprise |
-|---|---|---|---|
-| Triple 20 | 0.683 | 0.550 | 0.376 |
-| Triple 19 | 0.161 | 2.635 | 0.424 |
-| Doubles | 0.097 | 3.366 | 0.326 |
-| Triple 18 | 0.045 | 4.474 | 0.201 |
-| Triple 17 | 0.014 | 6.158 | 0.086 |
-| **Total** | **1.000** | | **1.41 bits** |
-
-To read 1.41 bits, undo the log: a pro's aim is as unpredictable as an even choice among $2^{1.41} \approx 2.7$ targets. Five equally popular targets would give $\log_2 5 = 2.32$ bits.
-
-## Worked example: my music
-
-In [Spotispy 2025](https://docs.google.com/spreadsheets/d/1XAmPCP-b8EU_WXSzMYics9-zo_10SNrzRYC5wKjSQeI/edit) the 100 songs I entered have 90 parent-genre tags between them: Pop 29, Rock 19, Electronic 17, R&B 14, Hip Hop 6, Easy Listening 2, Jazz 2, Classical 1. Pop has $p=\tfrac{29}{90}=0.322$, so it adds $0.322\times1.634=0.526$ bits. All eight add up to 2.45 bits, as varied as $2^{2.45} \approx 5.5$ evenly used genres. The 54 songs with no parent genre are left out.
+To read an entropy, undo the log: $H$ bits is as unpredictable as an even choice among $2^H$ options.
 
 ## Link to thermodynamics
 
