@@ -1,6 +1,6 @@
 ---
 tags: [darts, math, optimization, frozen]
-updated: 2026-12-29
+updated: 2026-12-31
 summary: A new dartboard layout beats the standard one and Matt Parker's on most scores, but barely changes finishing
 ---
 # Dartboard Layout Comparison
@@ -73,5 +73,5 @@ It has the most points lost per near miss of any layout that meets all of these 
 
 ## Sources
 
-- [Skill models for professional darts players](https://www.researchgate.net/publication/368687944_An_Empirical_Bayes_Approach_for_Estimating_Skill_Models_for_Professional_Darts_Players): how often pros attempt each target (method explained in [[Statistics - Empirical Bayes]])
+- [Skill models for professional darts players](https://www.researchgate.net/publication/368687944_An_Empirical_Bayes_Approach_for_Estimating_Skill_Models_for_Professional_Darts_Players): how often pros attempt each target (method explained in [[Statistics - Bayes' Theorem#Empirical Bayes]])
 - [Darts Nightly checkout chart](https://dartsnightly.com/checkout-chart): finish counts from 664,688 pro legs since January 2023
