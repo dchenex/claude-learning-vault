@@ -1,12 +1,31 @@
 ---
 tags: [explained, engineering, physics]
 updated: 2026-12-30
-summary: Density, stiffness and strength of seven common materials, what their names mean, and how to choose between them
+summary: What a stress-strain curve shows, the density, stiffness and strength of seven common materials, what their names mean, and how to choose between them
 written_by: ai
 ---
 # Engineering - Materials
 
 **Stiffness is how little a part deforms. Strength is how much load it takes before damage.** Between alloys of the same metal, strength changes a lot and stiffness hardly at all. Stiffness comes from the bonds between atoms, which alloying usually changes little. Strength depends on how easily layers of atoms slide, which alloying and heat treatment do change. So a part that bends too far but springs back needs to be thicker, while one that stays bent needs a stronger alloy.
+
+## Stress-strain curve
+
+Stress is force divided by the area it acts on, in ksi (1,000 lbf per square inch). Strain is how much a part stretches as a share of its length. Pull a sample until it breaks and plot one against the other:
+
+![[stress-strain.png]]
+
+| On the curve | Property | Meaning |
+|---|---|---|
+| Slope at the start | Stiffness, or modulus $E$ | How hard it is to stretch while it still springs back |
+| Where it bends over | Yield strength | Where it starts to deform for good |
+| Highest point | Ultimate strength | The most stress it can take |
+| How far it runs | Ductility | How much it stretches before breaking |
+| Area underneath | Toughness | Energy it absorbs before breaking, per unit volume |
+
+- **Strong isn't tough.** 6061 yields at almost the same stress as mild steel, but steel stretches much further and absorbs nearly 4 times the energy.
+- **Brittle means no warning.** Cast iron breaks before it visibly bends. Ductile metals stretch first, then thin at one spot, called necking.
+- **0.2% yield:** most metals curve over with no sharp bend, so yield is set where a line with the same slope, starting at 0.2% strain, meets the curve.
+- **Hardness** is resistance to being dented. It is quick to test and hardly marks the part, so it often stands in for strength. For steel, half the Brinell number is roughly the ultimate strength in ksi.
 
 ## Materials (typical)
 
@@ -20,9 +39,8 @@ written_by: ai
 | 17-4 PH, H1025 | 0.282 | 28.5 | 145 | 155 |
 | Inconel 718, aged | 0.297 | 29.4 | 150 | 180 |
 
-- **$E$, modulus:** stiffness, which is stress divided by stretch (as a fraction of length). 1 Msi is 1,000 ksi, so at 9.9 ksi, 6061 stretches $9.9/9{,}900 = 0.1\%$.
-- **Yield:** the stress where it starts to bend permanently, in ksi (1,000 lbf per square inch). Carbon fiber snaps first.
-- **Ultimate:** the most stress it can take
+- **$E$:** 1 Msi is 1,000 ksi, so at 9.9 ksi, 6061 stretches $9.9/9{,}900 = 0.1\%$.
+- **Yield:** carbon fiber has none, because it snaps first
 
 ### What the names mean
 
@@ -45,6 +63,8 @@ Divide by density. The units don't matter, only the comparison.
 **Strength, yield$/\rho$.** Titanium is the best metal here at $120/0.160 = 750$, against 673 for 7075 and 357 for 6061. Carbon fiber has no yield, but by ultimate it wins easily: $105/0.057 = 1{,}842$, against titanium's 813.
 
 ## Sources
+
+Stress-strain chart: yield, ultimate strength and stretch at break for steel and 6061, and the strength of cast iron (grade G3000), are from MechaniCalc below. ABS strength is from [Wikipedia](https://en.wikipedia.org/wiki/Ultimate_tensile_strength). The shapes between those points, and how far cast iron and ABS stretch, are typical and drawn by hand. Hardness rule: [Brinell](https://en.wikipedia.org/wiki/Brinell_scale), Wikipedia.
 
 Density, stiffness and strength of the metals: [material properties](https://mechanicalc.com/reference/material-properties-tables), MechaniCalc. The carbon fiber values have no source yet.
 
