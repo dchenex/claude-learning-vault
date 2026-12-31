@@ -17,15 +17,10 @@ Stress is force divided by the area it acts on, in ksi (1,000 lbf per square inc
 | On the curve | Property | Meaning |
 |---|---|---|
 | Slope at the start | Stiffness, or modulus $E$ | How hard it is to stretch while it still springs back |
-| Where it bends over | Yield strength | Where it starts to deform for good |
-| Highest point | Ultimate strength | The most stress it can take |
-| How far it runs | Ductility | How much it stretches before breaking |
-| Area underneath | Toughness | Energy it absorbs before breaking, per unit volume |
-
-- **Strong isn't tough.** 6061 yields at almost the same stress as mild steel, but steel stretches much further and absorbs nearly 4 times the energy.
-- **Brittle means no warning.** Cast iron breaks before it visibly bends. Ductile metals stretch first, then thin at one spot, called necking. [[Engineering - Failure Modes]] covers the other ways parts break.
-- **0.2% yield:** most metals curve over with no sharp bend, so yield is set where a line with the same slope, starting at 0.2% strain, meets the curve.
-- **Hardness** is resistance to being dented. It is quick to test and hardly marks the part, so it often stands in for strength. For steel, half the Brinell number is roughly the ultimate strength in ksi.
+| Where it bends over | Yield strength | Where it starts to deform for good. With no sharp bend, it is taken at 0.2% permanent strain |
+| Highest point | Ultimate strength | The most stress it can take. For steel, about half the Brinell hardness, in ksi |
+| How far it runs | Ductility | How much it stretches before breaking. Brittle materials like cast iron barely do, so they give no warning |
+| Area underneath | Toughness | Energy it absorbs before breaking, per unit volume. Mild steel takes nearly 4 times as much as 6061, at almost the same yield |
 
 ## Materials
 
