@@ -24,29 +24,29 @@ Stress is force divided by the area it acts on, in ksi (1,000 lbf per square inc
 
 ## Materials
 
-Typical values. 1 Msi is 1,000 ksi, and a dash means no useful yield point.
+Typical values, pulled unless the note says otherwise. A dash means no useful yield point.
 
-| Material | Density $\rho$, lb/in³ | $E$, Msi | Yield, ksi | Ultimate, ksi | Stiffness for weight, $E/\rho$ | Strength for weight, yield$/\rho$ or ultimate$/\rho$ | Note |
-|---|---|---|---|---|---|---|---|
+| Material | Density<br>lb/in³ | Stiffness<br>Msi | Yield<br>ksi | Ultimate<br>ksi | Stiffness<br>for weight | Strength<br>for weight | Note |
+|:--|--:|--:|--:|--:|--:|--:|:--|
 | **High-performance** | | | | | | | |
 | Al 6061-T6 | 0.098 | 9.9 | 35 | 38 | 101 | 357 | |
 | Al 7075-T6 | 0.101 | 10.3 | 68 | 78 | 102 | 673 | |
-| CFRP quasi | 0.057 | 8.4 | – | 105 | 147 | 1,842 | Snaps without yielding |
 | Ti-6Al-4V | 0.160 | 16.0 | 120 | 130 | 100 | 750 | |
 | 304L, half hard | 0.289 | 28.0 | 110 | 150 | 97 | 381 | |
 | 17-4 PH, H1025 | 0.282 | 28.5 | 145 | 155 | 101 | 514 | |
 | Inconel 718, aged | 0.297 | 29.4 | 150 | 180 | 99 | 505 | |
+| CFRP quasi | 0.057 | 8.4 | – | 105 | 147 | 1,842 | Snaps, no yield |
 | **Everyday** | | | | | | | |
-| Mild steel, A36 | 0.283 | 29 | 36 | 58 | 102 | 127 | |
-| Gray cast iron, class 30 | 0.264 | 13–16 | – | 30 | 49–61 | 114 | 109 ksi squashed |
+| Mild steel, A36 | 0.283 | 29.0 | 36 | 58 | 102 | 127 | |
+| Gray cast iron | 0.264 | 13–16 | – | 30 | 49–61 | 114 | 109 ksi squashed |
 | ABS plastic | 0.038 | 0.3 | 4–5 | 4–5 | 8 | 105–130 | Softens with heat |
-| Alumina, 99.5% | 0.141 | 54 | – | 44 (bending) | 381 | 310 | 377 ksi squashed |
-| Douglas fir, dry | 0.020 | 1.95 | – | 12 (bending) | 99 | 630 | Along the grain. Splits across it at 0.34 ksi |
-| Concrete | 0.084 | 2–6 | – | 0.3–0.7 | 24–71 | 4–8 | 3–6 ksi squashed, so steel bars take the pull |
+| Alumina, 99.5% | 0.141 | 54.0 | – | 44 | 381 | 310 | In bending. 377 ksi squashed |
+| Douglas fir | 0.020 | 2.0 | – | 12 | 99 | 630 | In bending, along the grain |
+| Concrete | 0.084 | 2–6 | – | 0.3–0.7 | 24–71 | 4–8 | 3–6 ksi squashed |
 
 ## Choosing for low weight
 
-In the two "for weight" columns, only the comparison matters, not the units.
+The two "for weight" columns are stiffness and strength divided by density. Strength is yield, or ultimate where there is no yield. Only the comparison matters, not the units.
 
 - **Stiffness:** every high-performance metal and mild steel land near 100, so changing metal doesn't make a rod in tension stiffer for its weight. Carbon fiber, at 147, does. Alumina is far ahead at 381, but brittle.
 - **Stiffness in bending:** a lighter material wins, because for the same weight it can be thicker, and bending stiffness grows with thickness cubed. That is why wood makes good beams and floors.
