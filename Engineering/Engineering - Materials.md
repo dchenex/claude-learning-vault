@@ -1,7 +1,7 @@
 ---
 tags: [explained, engineering, physics]
 updated: 2026-12-30
-summary: What a stress-strain curve shows, the density, stiffness and strength of seven high-performance and six everyday materials, what their names mean, and how to choose between them
+summary: What a stress-strain curve shows, the density, stiffness and strength of seven high-performance and six everyday materials, and how to choose between them
 written_by: ai
 ---
 # Engineering - Materials
@@ -54,21 +54,6 @@ Typical values:
 - **Strength for weight** is yield divided by density, or ultimate where there is no yield.
 - **Brittle materials are far stronger squashed than pulled,** because pulling opens tiny cracks and squashing closes them. Cast iron takes 109 ksi squashed, alumina 377, and concrete 3–6. So concrete gets steel bars wherever it is pulled.
 - **Wood depends on direction.** The values are along the grain. Pulled across it, Douglas fir splits at about 0.34 ksi.
-
-### What the names mean
-
-**Aged**, or **precipitation hardened**, means held hot so tiny particles form in the metal. They block the sliding that lets it bend, so it gets stronger.
-
-- **Al 6061-T6:** aluminum with magnesium and silicon. T6 means heated to dissolve those elements, cooled fast, then aged. Cheap, easy to machine and weld.
-- **Al 7075-T6:** aluminum with zinc. Twice the yield of 6061, but hard to weld.
-- **CFRP quasi:** carbon fiber reinforced polymer. Quasi-isotropic means layers at 0°, ±45° and 90°, so it is about equally stiff in every direction along the sheet.
-- **Ti-6Al-4V:** titanium, 6% aluminum, 4% vanadium. Resists corrosion.
-- **304L, half hard:** stainless steel. L is low carbon, so welds resist corrosion. Half hard means strengthened by cold rolling.
-- **17-4 PH, H1025:** strong stainless steel, about 17% chromium and 4% nickel, precipitation hardened at 1025 °F.
-- **Inconel 718, aged:** nickel alloy that stays strong when very hot.
-- **Mild steel, A36:** iron with a little carbon. Weak for its weight, but cheap, tough and easy to weld.
-- **ABS:** a common molded and 3D printed plastic. It is about 100 times less stiff than steel, so parts get ribs. It softens with heat and slowly stretches under steady load.
-- **Alumina:** aluminum oxide, a hard, stiff, brittle ceramic.
 
 ## Choosing for low weight
 
