@@ -24,7 +24,7 @@ Stress is force divided by the area it acts on, in ksi (1,000 lbf per square inc
 
 ## Materials
 
-Typical values:
+Typical values. 1 Msi is 1,000 ksi, and a dash means no useful yield point.
 
 | Material | Density $\rho$, lb/in³ | $E$, Msi | Yield, ksi | Ultimate, ksi | Stiffness for weight, $E/\rho$ | Strength for weight, yield$/\rho$ or ultimate$/\rho$ | Note |
 |---|---|---|---|---|---|---|---|
@@ -46,7 +46,7 @@ Typical values:
 
 ## Choosing for low weight
 
-In the two right-hand columns only the comparison matters, not the units.
+In the two "for weight" columns, only the comparison matters, not the units.
 
 - **Stiffness:** every high-performance metal and mild steel land near 100, so changing metal doesn't make a rod in tension stiffer for its weight. Carbon fiber, at 147, does. Alumina is far ahead at 381, but brittle.
 - **Stiffness in bending:** a lighter material wins, because for the same weight it can be thicker, and bending stiffness grows with thickness cubed. That is why wood makes good beams and floors.
