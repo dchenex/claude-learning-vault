@@ -1,7 +1,7 @@
 ---
 tags: [explained, engineering, physics]
 updated: 2026-12-30
-summary: What a stress-strain curve shows, the density, stiffness and strength of seven common materials, what their names mean, and how to choose between them
+summary: What a stress-strain curve shows, the density, stiffness and strength of seven high-performance and six everyday materials, what their names mean, and how to choose between them
 written_by: ai
 ---
 # Engineering - Materials
@@ -27,7 +27,9 @@ Stress is force divided by the area it acts on, in ksi (1,000 lbf per square inc
 - **0.2% yield:** most metals curve over with no sharp bend, so yield is set where a line with the same slope, starting at 0.2% strain, meets the curve.
 - **Hardness** is resistance to being dented. It is quick to test and hardly marks the part, so it often stands in for strength. For steel, half the Brinell number is roughly the ultimate strength in ksi.
 
-## Materials (typical)
+## High-performance materials
+
+Typical values:
 
 | Material | Density $\rho$, lb/in³ | $E$, Msi | Yield, ksi | Ultimate, ksi |
 |---|---|---|---|---|
@@ -54,18 +56,38 @@ Stress is force divided by the area it acts on, in ksi (1,000 lbf per square inc
 - **17-4 PH, H1025:** strong stainless steel, about 17% chromium and 4% nickel, precipitation hardened at 1025 °F.
 - **Inconel 718, aged:** nickel alloy that stays strong when very hot.
 
-### Choosing for low weight
+## Everyday materials
+
+Brittle ones and wood have no useful yield point, so this table compares pulling with squashing instead:
+
+| Material | Density $\rho$, lb/in³ | $E$, Msi | Strength pulled, ksi | Strength squashed, ksi |
+|---|---|---|---|---|
+| Mild steel, A36 | 0.283 | 29 | 36 yield, 58 ultimate | 36 yield |
+| Gray cast iron, class 30 | 0.264 | 13–16 | 30 | 109 |
+| ABS plastic | 0.038 | 0.3 | 4–5 | – |
+| Alumina, 99.5% | 0.141 | 54 | 44 (in bending) | 377 |
+| Douglas fir, dry, along the grain | 0.020 | 1.95 | 12 (in bending) | 7 |
+| Concrete | 0.084 | 2–6 | 0.3–0.7 | 3–6 |
+
+- **Brittle materials are far stronger squashed than pulled,** because pulling opens tiny cracks and squashing closes them. Cast iron takes over 3 times as much, alumina and concrete around 9 times. So concrete gets steel bars wherever it is pulled.
+- **Wood depends on direction.** Pulled across the grain, Douglas fir splits at about 0.34 ksi. Along the grain it is as stiff for its weight as steel.
+- **Plastic is limited by stiffness.** ABS is about 100 times less stiff than steel, so plastic parts get ribs. It also softens with heat and slowly stretches under steady load.
+- **Mild steel** is weak for its weight, but cheap, tough and easy to weld.
+
+## Choosing for low weight
 
 Divide by density. The units don't matter, only the comparison.
 
-**Stiffness, $E/\rho$.** For 6061, $9.9/0.098 = 101$. Every metal here lands near 100, so only carbon fiber, at 147, makes a rod in tension stiffer for its weight. In bending, a lighter metal wins: for the same weight it can be thicker, and bending stiffness grows with thickness cubed.
+**Stiffness, $E/\rho$.** For 6061, $9.9/0.098 = 101$. Every metal in the first table lands near 100, so only carbon fiber, at 147, makes a rod in tension stiffer for its weight. In bending, a lighter metal wins: for the same weight it can be thicker, and bending stiffness grows with thickness cubed.
 
-**Strength, yield$/\rho$.** Titanium is the best metal here at $120/0.160 = 750$, against 673 for 7075 and 357 for 6061. Carbon fiber has no yield, but by ultimate it wins easily: $105/0.057 = 1{,}842$, against titanium's 813.
+**Strength, yield$/\rho$.** Titanium is the best metal in the table at $120/0.160 = 750$, against 673 for 7075 and 357 for 6061. Carbon fiber has no yield, but by ultimate it wins easily: $105/0.057 = 1{,}842$, against titanium's 813.
 
 ## Sources
 
 Stress-strain chart: yield, ultimate strength and stretch at break for steel and 6061, and the strength of cast iron (grade G3000), are from MechaniCalc below. ABS strength is from [Wikipedia](https://en.wikipedia.org/wiki/Ultimate_tensile_strength). The shapes between those points, and how far cast iron and ABS stretch, are typical and drawn by hand. Hardness rule: [Brinell](https://en.wikipedia.org/wiki/Brinell_scale), Wikipedia.
 
 Density, stiffness and strength of the metals: [material properties](https://mechanicalc.com/reference/material-properties-tables), MechaniCalc. The carbon fiber values have no source yet.
+
+Everyday materials: steel, and the density and strength of cast iron, are from MechaniCalc. The rest are from [cast iron](https://www.tubingchina.com/Mechanical-Properties-of-Gray-Cast-Iron.htm), Guanyu Tube; ABS [strength and stiffness](https://www.curbellplastics.com/wp-content/uploads/2022/11/ABS-Data-Sheet.pdf), Curbell, and [density](https://www.onlinemetals.com/en/product-guide/alloy/abs), OnlineMetals; [alumina](https://www.coorstek.com/media/4235/advanced-alumina.pdf), CoorsTek; Douglas fir [along](https://dendro.cnre.vt.edu/DENDROLOGY/woodtech/pseudotsuga_menziesii.pdf), Virginia Tech, and [across the grain](https://engineersedge.com/civil_engineering/wood_engineering_properties_2_13744.htm), Engineers Edge; [concrete](https://engineeringtoolbox.com/concrete-properties-d_1223.html), Engineering ToolBox. Bending strength stands in where no tension value was found, and it usually reads higher than tension.
 
 Specification minimums, which the metal yields match: [6061 and 7075](https://www.aluminum.org/sites/default/files/2022-12/Table_11.1.pdf), [titanium](https://www.upmet.com/sites/default/files/products/datasheet/ti-6al-4v-datasheet.pdf), [304L](https://nks.com/coil/304-stainless-steel/), [17-4](https://www.ssa-corp.com/documents/Data%20Sheet%2017-4-Stainless-Steel-AMS-5643-UNSS17400.pdf), [718](https://www.ssa-corp.com/documents/Data%20Sheet%20718-Nickel-Inconel-718-AMS-5662-UNSN07718.pdf)
