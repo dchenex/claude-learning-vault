@@ -1,7 +1,7 @@
 ---
 tags: [explained, chemistry, nuclear]
 updated: 2026-12-30
-summary: What binding energy is, why joining light nuclei releases it, the main fusion reactions, what a plasma needs to keep itself hot (compared with the Sun), and the main reactor designs
+summary: What binding energy is, why joining light nuclei releases it, the main fusion reactions, how nuclei tunnel through their repulsion, what a plasma needs to keep itself hot (compared with the Sun), and the main reactor designs
 written_by: ai
 ---
 # Chemistry - Fusion
@@ -52,7 +52,23 @@ The light neutron flies off fastest, so it takes 80% of the 17.6 MeV.
 
 ## What fusion needs
 
-Nuclei are all positive, so they repel each other. They must hit hard enough to get close, where the strong force takes over and pulls them together. That takes heat, and enough collisions before the heat leaks away.
+Nuclei are all positive, so they repel each other. To fuse, they must almost touch, where the strong force takes over and pulls them together. That takes speed, luck, and enough collisions before the heat leaks away.
+
+### Quantum tunneling
+
+**Nuclei don't have enough energy to push past their repulsion. They leak through it.** In quantum mechanics a particle is spread out like a wave. The wave fades inside the barrier but doesn't stop at once, so there is a small chance of the particle turning up on the other side.
+
+![[fusion-tunneling.png|650]]
+
+For D-T the barrier is about 400 keV high, while an average nucleus in the plasma has only about 20 keV. Most fusion comes from the faster ones, near 40 keV. The chance that a pair meeting at energy $E$ gets through is roughly
+
+$$P \approx e^{-\sqrt{E_G/E}}$$
+
+$E_G$ is the Gamow energy. It is 1,180 keV for D-T and grows with the charge and mass of the nuclei.
+
+- **Why heat matters so much:** going from 10 to 40 keV makes tunneling about 200 times more likely.
+- **Why hydrogen is the best fuel:** it has the smallest charge. Boron has 5 protons, so proton-boron fusion has to run far hotter.
+- **Why the Sun shines:** its core is far too cold for protons to get over the barrier. Without tunneling, it would make almost no fusion.
 
 ### Lawson criterion
 
@@ -61,7 +77,7 @@ This is what a D-T plasma, a gas so hot that its electrons have come loose, need
 $$n\,T\,\tau \ge 3\times10^{21}\ \text{keV·s/m}^3$$
 
 - **$n$, density:** nuclei per cubic meter ($\text{m}^{-3}$). More nuclei collide more often.
-- **$T$, temperature:** nuclei repel each other, so they must hit hard to fuse. It is given as energy: 1 keV (a thousand electron volts) is about 11.6 million °C.
+- **$T$, temperature:** faster nuclei tunnel far more often. It is given as energy: 1 keV (a thousand electron volts) is about 11.6 million °C.
 - **$\tau$ (tau), confinement time:** the plasma's heat divided by how fast it leaks out, not how long the machine runs.
 
 The $3\times10^{21}$ is the lowest value, reached near 14 keV, about 160 million °C. Colder, too few collisions end in fusion. Much hotter, the extra heat costs more than the added fusion gives back.
@@ -78,8 +94,8 @@ $$\tau = \frac{3\times10^{21}}{10^{20}\times15} = 2\ \text{s}$$
 |---|---|---|
 | Held by | Gravity | Magnets |
 | Temperature | 15 million °C | 150 million °C |
-| Density | 150 times that of water | Hundreds of thousands of times thinner than air |
-| Heat stays in for | More than 100,000 years | A few seconds |
+| Density | 150 times that of water | About 3 million times less than air |
+| Heat stays in for | About 30 million years | A few seconds |
 | Fuel | Ordinary hydrogen | Deuterium and tritium |
 | Heat made per cubic meter | 280 W, about like a compost heap | 600,000 W |
 
@@ -89,11 +105,11 @@ $$\tau = \frac{3\times10^{21}}{10^{20}\times15} = 2\ \text{s}$$
 
 No material can touch a plasma this hot without cooling it, so designs differ in how they hold it. Magnets hold thin plasma, so it must keep its heat for seconds. Lasers crush fuel to extreme density for under a billionth of a second. Others sit in between.
 
+![[fusion-reactor-designs.png]]
+
 ### Tokamak and stellarator
 
 Charged particles spiral along magnetic field lines, so a ring-shaped field gives them no end to leak from. But in a plain ring the field is stronger on the inside, and particles drift out. The field lines must also twist around the ring, which cancels the drift. The two designs make that twist differently:
-
-![[fusion-tokamak-stellarator.png|700]]
 
 | | Tokamak | Stellarator |
 |---|---|---|
@@ -106,7 +122,7 @@ Charged particles spiral along magnetic field lines, so a ring-shaped field give
 
 ### Other designs
 
-- **Laser (inertial):** lasers crush a tiny fuel capsule, which fuses before it can fly apart. The National Ignition Facility in California was the first to get more fusion energy out than the laser put in, in 2022. Its 2025 record is 8.6 MJ from 2.08 MJ, but the whole facility draws about 300 MJ per shot.
+- **Laser (inertial):** lasers heat a small gold can until it gives off X-rays, which crush the fuel capsule inside. It fuses before it can fly apart. The National Ignition Facility in California was the first to get more fusion energy out than the laser put in, in 2022. Its 2025 record is 8.6 MJ from 2.08 MJ, but the whole facility draws about 300 MJ per shot.
 - **Field-reversed configuration:** a smoke ring of plasma held mostly by its own current, so it needs no magnets through the middle
 - **Magnetized target:** a magnetic field holds the plasma while something, such as liquid metal, squeezes it
 - **Z-pinch:** a strong current through a column of plasma makes a field that squeezes the column
@@ -126,6 +142,7 @@ Old stars fuse three helium-4 nuclei into one carbon-12, which is 0.0989 atomic 
 
 ## Sources
 
+- [Gamow factor](https://en.wikipedia.org/wiki/Gamow_factor), [quantum tunnelling](https://en.wikipedia.org/wiki/Quantum_tunnelling), [inertial confinement fusion](https://en.wikipedia.org/wiki/Inertial_confinement_fusion) and [the Sun](https://en.wikipedia.org/wiki/Sun), Wikipedia. The barrier height, the 40 keV and the plasma's density are worked out, not quoted.
 - [Lawson criterion](https://en.wikipedia.org/wiki/Lawson_criterion), Wikipedia
 - [Progress toward fusion breakeven](https://arxiv.org/pdf/2505.03834)
 - [Nuclear fusion](https://en.wikipedia.org/wiki/Nuclear_fusion), [solar core](https://en.wikipedia.org/wiki/Solar_core), [proton–proton chain](https://en.wikipedia.org/wiki/Proton%E2%80%93proton_chain) and [ITER](https://en.wikipedia.org/wiki/ITER), Wikipedia
