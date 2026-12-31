@@ -45,12 +45,12 @@ The light neutron flies off fastest, so it takes 80% of the 17.6 MeV.
 
 At fusion temperatures the fuel is a **plasma**, a gas so hot that its electrons have come loose.
 
-| Fuel | Makes | Energy | Best temperature | For and against |
-|---|---|---|---|---|
-| Deuterium + tritium | Helium-4 + neutron | 17.6 MeV | 160 million °C | Easiest. Tritium must be made, and the neutrons damage the walls and make them radioactive. |
-| Deuterium + deuterium | Helium-3 + neutron, or tritium + proton, about equally often | 3.3 or 4.0 MeV | Similar | Deuterium comes from seawater, but it fuses far more slowly |
-| Deuterium + helium-3 | Helium-4 + proton | 18.3 MeV | 670 million °C | Few neutrons, but helium-3 is very rare on Earth |
-| Proton + boron-11 | 3 helium-4 | 8.7 MeV | 1,400 million °C | Common fuel and almost no neutrons, but the plasma tends to lose heat faster than it makes it |
+| Fuel                  | Makes                                                        | Energy         | Best temperature | For and against                                                                               |
+| --------------------- | ------------------------------------------------------------ | -------------- | ---------------- | --------------------------------------------------------------------------------------------- |
+| Deuterium + tritium   | Helium-4 + neutron                                           | 17.6 MeV       | 160 million °C   | Easiest. Tritium must be made, and the neutrons damage the walls and make them radioactive.   |
+| Deuterium + deuterium | Helium-3 + neutron, or tritium + proton, about equally often | 3.3 or 4.0 MeV | Similar          | Deuterium comes from seawater, but it fuses far more slowly                                   |
+| Deuterium + helium-3  | Helium-4 + proton                                            | 18.3 MeV       | 670 million °C   | Few neutrons, but helium-3 is very rare on Earth                                              |
+| Proton + boron-11     | 3 helium-4                                                   | 8.7 MeV        | 1,400 million °C | Common fuel and almost no neutrons, but the plasma tends to lose heat faster than it makes it |
 
 ## What fusion needs
 
