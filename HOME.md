@@ -1,6 +1,6 @@
 ---
 tags: [index]
-updated: 2026-12-31
+updated: 2027-01-01
 summary: Starting point for the vault, with a map of every folder.
 ---
 # HOME
@@ -17,7 +17,7 @@ My reference vault. Start here, open a topic's starting notes, then follow its l
 | Reference Cards | Pictures of my four engraved wallet cards, with links to the notes on each subject | [[Physics and Math]], [[Engineering]], [[Chemistry]], [[Biology]], [[Astronomy]], [[Philosophy]], [[Music]], [[Computation]] |
 | Astronomy | Stars, planets, and the size and expansion of the universe | [[Astronomy - Stars\|Stars]], [[Astronomy - Planets\|Planets]], [[Astronomy - Distances and Expansion\|Distances and Expansion]] |
 | Biology | The history of life, DNA, and how living things are classified | [[Biology - Timeline of Life\|Timeline of Life]], [[Biology - Geologic Periods and Mass Extinctions\|Geologic Periods and Mass Extinctions]], [[Biology - DNA and RNA\|DNA and RNA]], [[Biology - Classification\|Classification]] |
-| Books | Notes on books and their adaptations, starting with Dune | [[Dune - Books vs Part Three\|Dune: Books vs Part Three]], [[Dune - The Rest of the Series\|Dune: The Rest of the Series]] |
+| Books | Notes on books and their adaptations, starting with Dune, and a to-be-read list | [[Dune - Books vs Part Three\|Dune: Books vs Part Three]], [[Dune - The Rest of the Series\|Dune: The Rest of the Series]], [[TBR]] |
 | Chemistry | Elements, bonds, acids, and nuclear reactions | [[Chemistry - Periodic Table and Bonds\|Periodic Table and Bonds]], [[Chemistry - pH Scale\|pH Scale]], [[Chemistry - Nuclide Chart and Decay\|Nuclide Chart and Decay]], [[Chemistry - Fusion\|Fusion]], [[Chemistry - Fission\|Fission]] |
 | Computation | Logic gates, encryption, QR codes, computing history and machine learning | [[Computation - Logic Gates\|Logic Gates]], [[Computation - Big O and Computing Limits\|Big O and Computing Limits]], [[Computation - Encryption\|Encryption]], [[Computation - QR Codes\|QR Codes]], [[Computation - Equations\|Equations]], [[Computation - Timeline\|Timeline]], [[Computation - Machine Learning\|Machine Learning]], [[Computation - ResNet\|ResNet]] |
 | Engineering | Structures, materials, failure modes, thermodynamics, engines and units | [[Engineering - Structures\|Structures]], [[Engineering - Materials\|Materials]], [[Engineering - Failure Modes\|Failure Modes]], [[Engineering - Physics Equations\|Physics Equations]], [[Engineering - Thermodynamics\|Thermodynamics]], [[Engineering - Engine Cycles\|Engine Cycles]], [[Engineering - Units and Reference Values\|Units and Reference Values]] |
