@@ -25,7 +25,7 @@ Notes and topics to add to the vault later.
 - [ ] States of matter
 - [ ] Spectroscopy
 - [ ] Batteries (all the types that exist, and which are being developed now)
-- [ ] Fireworks colors (what makes each color)
+- [x] Fireworks colors: [[Chemistry - Fireworks Colors]]
 
 ## Computation
 
