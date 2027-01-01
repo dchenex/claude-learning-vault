@@ -1,6 +1,6 @@
 ---
 tags: [index]
-updated: 2026-12-30
+updated: 2027-01-01
 summary: Checklist of notes and topics to add to the vault later.
 written_by: ai
 ---
@@ -25,6 +25,7 @@ Notes and topics to add to the vault later.
 - [ ] States of matter
 - [ ] Spectroscopy
 - [ ] Batteries (all the types that exist, and which are being developed now)
+- [ ] Fireworks colors (what makes each color)
 
 ## Computation
 
