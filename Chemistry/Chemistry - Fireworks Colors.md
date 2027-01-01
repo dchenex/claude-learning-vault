@@ -14,14 +14,14 @@ Firework light comes from two sources: atoms and molecules in the flame, which e
 
 Heat lifts an atom's or molecule's electrons to higher energy levels. As they fall back, each drop gives off light whose wavelength depends on its size, so each substance has its own color.
 
-| Color | Metal | What glows | Wavelength<br>(nm) |
-|---|---|---|--:|
-| Red | Strontium | SrCl | 617–646 |
-| Orange | Calcium | CaCl | 591–608 |
-| Yellow | Sodium | Na atoms | 589 |
-| Green | Barium | BaCl | 511–533 |
-| Blue | Copper | CuCl | 403–456, weaker to 530 |
-| Purple | Strontium and copper | SrCl and CuCl | Red and blue together |
+| Color | Metal | What glows | Wavelength<br>(nm) | Mnemonic |
+|---|---|---|--:|---|
+| Red | Strontium | SrCl | 617–646 | **Str**ontium, **str**awberry |
+| Orange | Calcium | CaCl | 591–608 | **Cal**cium, **Cal**ifornia oranges |
+| Yellow | Sodium | Na atoms | 589 | Sodium street lamps glow yellow |
+| Green | Barium | BaCl | 511–533 | **Bar**ium, limes at the **bar** |
+| Blue | Copper | CuCl | 403–456, weaker to 530 | **Cop**per, **cop**s in blue |
+| Purple | Strontium and copper | SrCl and CuCl | Red and blue together | Strawberry and cop: red and blue mix to purple |
 
 **Most colors need chlorine.** The glowing molecules are too unstable to pack into a firework, so they form in the flame from a metal compound and a chlorine source. Without chlorine, barium nitrate burns white.
 
