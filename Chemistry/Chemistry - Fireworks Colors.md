@@ -16,12 +16,12 @@ Heat lifts an atom's or molecule's electrons to higher energy levels. As they fa
 
 | Color | Metal | What glows | Wavelength<br>(nm) | Mnemonic |
 |---|---|---|--:|---|
-| Red | Strontium | SrCl | 617–646 | **Str**ontium, **str**awberry |
-| Orange | Calcium | CaCl | 591–608 | **Cal**cium, **Cal**ifornia oranges |
-| Yellow | Sodium | Na atoms | 589 | Sodium street lamps glow yellow |
-| Green | Barium | BaCl | 511–533 | **Bar**ium, limes at the **bar** |
-| Blue | Copper | CuCl | 403–456, weaker to 530 | **Cop**per, **cop**s in blue |
-| Purple | Strontium and copper | SrCl and CuCl | Red and blue together | Strawberry and cop: red and blue mix to purple |
+| Red | Strontium | SrCl | 617–646 | "Strong red" |
+| Orange | Calcium | CaCl | 591–608 | |
+| Yellow | Sodium | Na atoms | 589 | Old orange-yellow streetlights are sodium lamps |
+| Green | Barium | BaCl | 511–533 | "Bright green barium" |
+| Blue | Copper | CuCl | 403–456, weaker to 530 | The Statue of Liberty's blue-green copper |
+| Purple | Strontium and copper | SrCl and CuCl | Red and blue together | |
 
 **Most colors need chlorine.** The glowing molecules are too unstable to pack into a firework, so they form in the flame from a metal compound and a chlorine source. Without chlorine, barium nitrate burns white.
 
